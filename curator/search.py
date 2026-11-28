@@ -93,7 +93,8 @@ PLAN = """Someone wants good articles about: "{q}"
 {context}
 Write 5 web search queries that will find in-depth, well-written articles (explainers, features, research
 coverage, history) on exactly what they mean, not on other things that share the name. Make the queries
-specific (add the place, field or proper names that pin it down). Return JSON: {{"meaning": "one line on what
+specific (add the place, field or proper names that pin it down). If no likely subject is given and
+you're not sure what the words refer to, keep the queries close to their exact words rather than guessing. Return JSON: {{"meaning": "one line on what
 they're after", "queries": ["...", "..."]}}"""
 
 RANK = """Someone searched for: "{q}"
@@ -113,21 +114,32 @@ CANDIDATES:
 """
 
 
+GENERIC = re.compile(r"\b(archa?eology|archa?eological|history|historical|analysis|research|science|news|latest|"
+                     r"current|theories|theory|explained|significance|facts|study|studies)\b", re.I)
+
+
 def _wiki_background(q: str) -> dict | None:
+    """Find the Wikipedia article the search is most likely about (full-text, not just title prefixes)."""
     from .smarter import get
-    try:
-        hits = get("https://en.wikipedia.org/w/api.php", params={
-            "action": "opensearch", "format": "json", "limit": 1, "search": q}).json()
-        if len(hits) < 2 or not hits[1]:
-            return None
-        t = hits[1][0]
-        r = get(f"https://en.wikipedia.org/api/rest_v1/page/summary/{up.quote(t)}").json()
-        if r.get("type") == "disambiguation" or not r.get("extract"):
-            return None
-        return {"title": r.get("title", t), "text": r["extract"],
-                "url": (r.get("content_urls") or {}).get("mobile", {}).get("page") or f"https://en.wikipedia.org/wiki/{up.quote(t)}"}
-    except Exception:
-        return None
+    tries = [q]
+    core = " ".join(GENERIC.sub(" ", q).split())
+    if core and core.lower() != q.lower():
+        tries.append(core)
+    for t in tries:
+        try:
+            hits = get("https://en.wikipedia.org/w/api.php", params={
+                "action": "query", "list": "search", "srsearch": t, "srlimit": 3, "format": "json"}).json()
+            for h in (hits.get("query") or {}).get("search", []):
+                title = h["title"]
+                r = get(f"https://en.wikipedia.org/api/rest_v1/page/summary/{up.quote(title.replace(' ', '_'))}").json()
+                if r.get("type") == "disambiguation" or not r.get("extract"):
+                    continue
+                return {"title": r.get("title", title), "text": r["extract"],
+                        "url": (r.get("content_urls") or {}).get("mobile", {}).get("page")
+                        or f"https://en.wikipedia.org/wiki/{up.quote(title)}"}
+        except Exception:
+            continue
+    return None
 
 
 SKIP_REF = re.compile(r"(archive\.org|books\.google|worldcat|doi\.org/10\.\d+/\w+$|jstor\.org/stable|wikipedia\.org|"
@@ -152,7 +164,9 @@ def _plan(q: str, bg: dict | None, llm) -> tuple[str, list[str]]:
         res = llm.json(PLAN.format(q=q, context=context)) or {}
         qs = [str(x)[:140] for x in res.get("queries") or [] if str(x).strip()]
         if qs:
-            return str(res.get("meaning") or q), [q] + qs[:5]
+            core = " ".join(GENERIC.sub(" ", q).split())
+            extra = [core] if core and core.lower() != q.lower() else []
+            return str(res.get("meaning") or q), [q] + extra + qs[:5]
     qs = [q]
     if bg and bg["title"].lower() != q.lower():
         qs += [f"{q} {bg['title']}", bg["title"]]
