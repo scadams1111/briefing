@@ -1,0 +1,39 @@
+{
+ "q": "Crystal maiden",
+ "slug": "crystal-maiden",
+ "when": "2026-11-28T23:35+00:00",
+ "background": {
+  "title": "Actun Tunichil Muknal",
+  "text": "Actun Tunichil Muknal, also known locally as ATM, is a cave in Belize, near San Ignacio, Cayo District, notable as a Maya archaeological site that includes skeletons, ceramics, and stoneware. There are several areas with skeletal remains in the main chamber. The best known is \"The Crystal Maiden\", the skeleton of what is believed to be a 17-year-old boy, possibly a sacrifice victim, whose bones have been calcified to a sparkling, crystallized appearance.",
+  "url": "https://en.wikipedia.org/wiki/Actun_Tunichil_Muknal"
+ },
+ "results": [
+  {
+   "id": "e1cb466a544b",
+   "url": "https://www.gosugamers.net/dota2/news/62172-battle-pass-part-ii-is-out-and-brings-with-it-diretide-and-the-crystal-maiden-persona",
+   "title": "Battle Pass Part II is out and brings with it Diretide and the Crystal Maiden Persona",
+   "headline": "Valve releases second phase of Dota 2 Battle Pass featuring seasonal game mode",
+   "source": "gosugamers.net",
+   "topic": "search",
+   "topic_name": "Search",
+   "minutes": 2,
+   "bullets": [
+    {
+     "point": "Valve has launched the second part of its 2022 Battle Pass, introducing the seasonal Diretide game mode and new cosmetic rewards.",
+     "detail": "Following the conclusion of The International 2022, which was won by Tundra Esports, Valve released the second phase of its Battle Pass to maintain player engagement. The update centers on the return of the popular Diretide game mode, where players compete to collect candy from greevils to earn Battle Pass points and exclusive rewards. This phase also introduces the Candyworks, a second Cavern Crawl map, and the Conduit of the Blueheart Crystal Maiden persona, which features unique voice lines and visual effects. The update is scheduled to run until January 12, providing players with a limited window to participate in the festivities and unlock the remaining content, including the upcoming Voidstorm Asylum arcana for the hero Razor."
+    },
+    {
+     "point": "The update includes the release of Immortal Treasure II, featuring new cosmetic items for seven specific Dota 2 heroes.",
+     "detail": "Immortal Treasure II introduces new cosmetic immortals for Broodmother, Huskar, Necrophos, Dark Seer, Dragon Knight, Disruptor, and Queen of Pain. The rarity distribution within the treasure includes golden versions for Huskar and Necrophos, which are classified as 'very rare' items. The Queen of Pain receives the 'ultra rare' immortal item. These additions are part of the broader reward structure intended to sustain interest in the game during the off-season period following the professional circuit's conclusion. Players can acquire these items through the Battle Pass progression system, which also includes custom Versus screens and a Cave Johnson announcer pack."
+    },
+    {
+     "point": "Valve structured the 2022 Battle Pass as a two-part release to bridge the gap between major competitive seasons.",
+     "detail": "Valve designed the 2022 Battle Pass to span two distinct periods, with the first part focused on the lead-up to The International 2022. The second part was explicitly intended to fill the vacuum left by the conclusion of the professional Dota 2 season. By transitioning from the high-stakes environment of the tournament to the more casual, seasonal theme of Diretide, Valve aims to keep the community active during the winter months. The current phase provides a structured path for players to earn rewards through gameplay, with the event concluding on January 12. This strategy reflects a deliberate effort to manage player retention by balancing competitive milestones with recurring, festive content updates."
+    }
+   ],
+   "room_line": "Valve is clearly using the two-part Battle Pass structure to sustain player engagement and monetization throughout the post-International off-season.",
+   "image": "https://static.gosugamers.net/b0/8b/6e/be1669598cb31379ef4d426251cfb532fec41c78b8253602ba1d24a7c9.jpg",
+   "ai": true
+  }
+ ]
+}
