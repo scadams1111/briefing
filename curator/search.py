@@ -119,27 +119,40 @@ GENERIC = re.compile(r"\b(archa?eology|archa?eological|history|historical|analys
 
 
 def _wiki_background(q: str) -> dict | None:
-    """Find the Wikipedia article the search is most likely about (full-text, not just title prefixes)."""
+    """Find the Wikipedia article the search is most likely about.
+    Searches article text for the exact phrase, then scores candidates on how well they match every word."""
     from .smarter import get
-    tries = [q]
-    core = " ".join(GENERIC.sub(" ", q).split())
-    if core and core.lower() != q.lower():
-        tries.append(core)
+    core = " ".join(GENERIC.sub(" ", q).split()) or q
+    extra = [w.lower() for w in GENERIC.findall(q)]
+    tries = [f'"{core}" ' + " ".join(extra), f'"{core}"', q]
+    seen, best = set(), None
     for t in tries:
         try:
             hits = get("https://en.wikipedia.org/w/api.php", params={
-                "action": "query", "list": "search", "srsearch": t, "srlimit": 3, "format": "json"}).json()
-            for h in (hits.get("query") or {}).get("search", []):
-                title = h["title"]
-                r = get(f"https://en.wikipedia.org/api/rest_v1/page/summary/{up.quote(title.replace(' ', '_'))}").json()
-                if r.get("type") == "disambiguation" or not r.get("extract"):
-                    continue
-                return {"title": r.get("title", title), "text": r["extract"],
-                        "url": (r.get("content_urls") or {}).get("mobile", {}).get("page")
-                        or f"https://en.wikipedia.org/wiki/{up.quote(title)}"}
+                "action": "query", "list": "search", "srsearch": t.strip(), "srlimit": 4, "format": "json"}).json()
         except Exception:
             continue
-    return None
+        for h in (hits.get("query") or {}).get("search", []):
+            title = h["title"]
+            if title in seen:
+                continue
+            seen.add(title)
+            try:
+                r = get(f"https://en.wikipedia.org/api/rest_v1/page/summary/{up.quote(title.replace(' ', '_'))}").json()
+            except Exception:
+                continue
+            if r.get("type") == "disambiguation" or not r.get("extract"):
+                continue
+            text = (title + " " + r["extract"] + " " + re.sub("<[^>]+>", "", h.get("snippet", ""))).lower()
+            score = (4 if core.lower() in text else 0) + sum(w in text for w in core.lower().split()) \
+                + sum(w[:6] in text for w in extra) - (3 if core.lower() not in text and title.lower() != core.lower() else 0)
+            if best is None or score > best[0]:
+                best = (score, {"title": r.get("title", title), "text": r["extract"],
+                                "url": (r.get("content_urls") or {}).get("mobile", {}).get("page")
+                                or f"https://en.wikipedia.org/wiki/{up.quote(title)}"})
+        if best and best[0] >= 5:
+            break
+    return best[1] if best and best[0] >= 2 else None
 
 
 SKIP_REF = re.compile(r"(archive\.org|books\.google|worldcat|doi\.org/10\.\d+/\w+$|jstor\.org/stable|wikipedia\.org|"
