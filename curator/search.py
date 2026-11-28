@@ -89,9 +89,20 @@ def build_index(topic_names: dict) -> None:
 
 
 # ── fresh search ───────────────────────────────────────────────────────
-RANK = """Someone searched for: "{q}"
+PLAN = """Someone wants good articles about: "{q}"
+{context}
+Write 5 web search queries that will find in-depth, well-written articles (explainers, features, research
+coverage, history) on exactly what they mean, not on other things that share the name. Make the queries
+specific (add the place, field or proper names that pin it down). Return JSON: {{"meaning": "one line on what
+they're after", "queries": ["...", "..."]}}"""
 
-Score each candidate 0-10: how relevant it is to that search AND how good it is to read
+RANK = """Someone searched for: "{q}"
+What they mean: {meaning}
+
+Score each candidate 0-10: how relevant it is to THAT meaning AND how good it is to read.
+Give 0 to anything about a different subject that merely shares words with the search
+(e.g. a video game character, product or band with the same name).
+Then judge quality
 (original reporting, real analysis, clear explanation, strong writing). Penalize press releases,
 thin news rewrites, listicles, promos, and duplicates of the same story.
 
@@ -119,18 +130,56 @@ def _wiki_background(q: str) -> dict | None:
         return None
 
 
+SKIP_REF = re.compile(r"(archive\.org|books\.google|worldcat|doi\.org/10\.\d+/\w+$|jstor\.org/stable|wikipedia\.org|"
+                      r"wikidata|wikimedia|geohack|google\.com/maps|openstreetmap|\.pdf($|\?))", re.I)
+
+
+def _wiki_refs(title: str, limit: int = 15) -> list[str]:
+    """Outside sources the Wikipedia article itself cites: often the best long reads on a topic."""
+    from .smarter import get
+    try:
+        j = get("https://en.wikipedia.org/w/api.php", params={
+            "action": "parse", "page": title, "prop": "externallinks", "format": "json", "formatversion": 2}).json()
+        links = [u if u.startswith("http") else "https:" + u for u in (j.get("parse") or {}).get("externallinks", [])]
+        return [u for u in links if not SKIP_REF.search(u)][:limit]
+    except Exception:
+        return []
+
+
+def _plan(q: str, bg: dict | None, llm) -> tuple[str, list[str]]:
+    context = f'Likely subject (from Wikipedia): {bg["title"]}: {bg["text"][:400]}' if bg else ""
+    if llm.available:
+        res = llm.json(PLAN.format(q=q, context=context)) or {}
+        qs = [str(x)[:140] for x in res.get("queries") or [] if str(x).strip()]
+        if qs:
+            return str(res.get("meaning") or q), [q] + qs[:5]
+    qs = [q]
+    if bg and bg["title"].lower() != q.lower():
+        qs += [f"{q} {bg['title']}", bg["title"]]
+    return (f"{bg['title']}: {bg['text'][:200]}" if bg else q), qs
+
+
 def run(q: str, cfg: dict, who: str, n: int = 6) -> Path:
     q = " ".join(q.split())[:120]
     s = slug(q)
     llm = LLM(cfg)
+    bg = _wiki_background(q)
+    meaning, queries = _plan(q, bg, llm)
+    log.info("search plan for %r: %s | %s", q, meaning, queries)
     cands: dict[str, Candidate] = {}
-    for query in (q, f"{q} analysis"):
-        url = f"https://www.bing.com/news/search?q={up.quote_plus(query)}&format=rss"
-        try:
-            for c in _parse_feed(url, {"id": "search"}, 1.0, None):
-                cands.setdefault(normalize_url(c.url), c)
-        except Exception as ex:
-            log.warning("news search failed: %s", ex)
+    for query in queries:
+        # the wider web finds explainers and history; news finds what's new
+        for url in (f"https://www.bing.com/search?q={up.quote_plus(query)}&format=rss&count=20",
+                    f"https://www.bing.com/news/search?q={up.quote_plus(query)}&format=rss"):
+            try:
+                for c in _parse_feed(url, {"id": "search"}, 1.0, None):
+                    cands.setdefault(normalize_url(c.url), c)
+            except Exception as ex:
+                log.warning("search failed (%s): %s", url[:60], ex)
+    if bg:
+        for u in _wiki_refs(bg["title"]):
+            cands.setdefault(normalize_url(u), Candidate(url=u, title="", source=domain(u), topic="search",
+                                                         published=time.time(), summary=""))
     # things already collected
     idx = json.loads((DOCS / "search-index.json").read_text()) if (DOCS / "search-index.json").exists() else []
     toks = {w for w in re.findall(r"[a-z0-9]+", q.lower()) if len(w) > 2}
@@ -140,24 +189,29 @@ def run(q: str, cfg: dict, who: str, n: int = 6) -> Path:
     for r in sorted((r for r in idx if hit(r) >= max(1, len(toks) // 2 + (len(toks) > 1))), key=hit, reverse=True)[:20]:
         cands.setdefault(normalize_url(r["u"]), Candidate(url=r["u"], title=r["t"], source=r["s"], topic="search",
                                                           published=time.time(), summary=r.get("x", "")))
-    pool = list(cands.values())[:40]
+    pool = [c for c in cands.values() if not re.search(r"wikipedia\.org|youtube\.com|tripadvisor\.", c.url)][:60]
 
     def grab(c):
         try:
             c.text, meta = fetch_article(c.url)
             c.extra["image"] = meta.get("image") or ""
-            if meta.get("sitename") and "bing" in c.source.lower():
+            if meta.get("sitename") and ("bing" in c.source.lower() or "." in c.source):
                 c.source = meta["sitename"]
+            if not c.title:
+                c.title = meta.get("title") or c.url
         except Exception:
             c.text = ""
         c.words = len(c.text.split())
     with ThreadPoolExecutor(8) as ex:
         list(ex.map(grab, pool))
     pool = [c for c in pool if c.words >= 350 and is_english(c.text)]
+    if not llm.available and bg:  # no AI to judge relevance: require the subject's name in the text
+        key = [w for w in re.findall(r"[a-z]+", bg["title"].lower()) if len(w) > 3]
+        pool = [c for c in pool if sum(w in c.text.lower() for w in key) >= max(1, len(key) // 2)]
     if llm.available and pool:
         items = "\n".join(f"[{i}] ({c.source}, {c.words} words) {c.title}\n    {' '.join(c.text.split()[:80])}"
                           for i, c in enumerate(pool))
-        res = llm.json(RANK.format(q=q, items=items)) or {}
+        res = llm.json(RANK.format(q=q, meaning=meaning, items=items)) or {}
         for x in res.get("scores", []):
             try:
                 pool[int(x["id"])].llm_score = float(x["score"])
@@ -183,7 +237,7 @@ def run(q: str, cfg: dict, who: str, n: int = 6) -> Path:
                         "bullets": summ["bullets"], "room_line": summ.get("room_line", ""),
                         "image": c.extra.get("image", ""), "ai": summ.get("ai", False)})
     data = {"q": q, "slug": s, "when": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-            "background": _wiki_background(q), "results": results}
+            "background": bg, "results": results}
     (DATA / "searches").mkdir(parents=True, exist_ok=True)
     (DATA / "searches" / f"{s}.json").write_text(json.dumps(data, indent=1))
     from . import web

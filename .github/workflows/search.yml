@@ -6,6 +6,11 @@ name: Search
 on:
   issues:
     types: [opened]
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "What to search for"
+        required: true
 
 permissions:
   contents: write
@@ -17,7 +22,7 @@ concurrency:
 
 jobs:
   search:
-    if: github.event.issue.author_association == 'OWNER' && startsWith(github.event.issue.title, 'search:')
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.author_association == 'OWNER' && startsWith(github.event.issue.title, 'search:'))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -32,7 +37,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           READER_PROFILE: ${{ secrets.READER_PROFILE }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          QUERY: ${{ github.event.issue.title }}
+          QUERY: "${{ github.event.issue.title || format('search: {0}', inputs.query) }}"
         run: python -m curator search "$QUERY"
       - name: Publish
         run: |
@@ -43,11 +48,12 @@ jobs:
           git pull --rebase
           git push
         env:
-          QUERY: ${{ github.event.issue.title }}
+          QUERY: "${{ github.event.issue.title || format('search: {0}', inputs.query) }}"
       - name: Close the issue with a link
+        if: github.event_name == 'issues'
         env:
           GH_TOKEN: ${{ github.token }}
-          QUERY: ${{ github.event.issue.title }}
+          QUERY: "${{ github.event.issue.title || format('search: {0}', inputs.query) }}"
         run: |
           S=$(python3 -c "import re,os;q=os.environ['QUERY'][7:].strip();print(re.sub(r'[^a-z0-9]+','-',' '.join(q.split())[:120].lower()).strip('-')[:60] or 'search')")
           OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
