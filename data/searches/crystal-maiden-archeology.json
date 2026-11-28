@@ -1,7 +1,11 @@
 {
  "q": "Crystal maiden archeology",
  "slug": "crystal-maiden-archeology",
- "when": "2026-11-28T23:44+00:00",
- "background": null,
+ "when": "2026-11-28T23:46+00:00",
+ "background": {
+  "title": "Swan maiden",
+  "text": "The \"swan maiden\" is a tale classified as ATU 400, \"The Swan Maiden\" or \"The Man on a Quest for His Lost Wife\", in which a man makes a pact with, or marries, a supernatural female being who later departs. The wife shapeshifts from human to bird form with the use of a feathered cloak. The discussion is sometimes limited to cases in which the wife is specifically a swan, a goose, or at least some other kind of bird, as in Enzyklop\u00e4die des M\u00e4rchens.",
+  "url": "https://en.wikipedia.org/wiki/Swan_maiden"
+ },
  "results": []
 }
