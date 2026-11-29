@@ -1,0 +1,80 @@
+[
+ {
+  "id": "28732130cc30",
+  "url": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
+  "title": "Looking for the Formula to Stop an Apocalypse",
+  "headline": "Developing Mathematical Safeguards to Maintain Human Control Over Artificial Intelligence",
+  "takeaway": "Researchers are racing to create mathematical frameworks to prevent AI existential risk, highlighting the urgent need for technical governance in rapidly advancing autonomous systems.",
+  "source": "The New York Times",
+  "topic_name": "Magazine",
+  "date": "2026-11-29",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "ec0b6ff36051",
+  "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+  "title": "\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics",
+  "headline": "Mark Cuban on Entrepreneurship, Healthcare, and the Current AI Landscape",
+  "takeaway": "Mark Cuban argues that despite political and technological shifts, the current environment remains exceptionally favorable for entrepreneurs looking to innovate in healthcare and AI.",
+  "source": "The New York Times",
+  "topic_name": "Business",
+  "date": "2026-11-29",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 8.0
+ },
+ {
+  "id": "c7906c2ef824",
+  "url": "https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html",
+  "title": "Don\u2019t Buy the A.I. Bubble Talk. This Is How Markets Should Work.",
+  "headline": "Why Market Volatility Is Essential for Nurturing New Technology Companies",
+  "takeaway": "While AI investment may involve significant waste, this market volatility is a necessary, albeit messy, component of the innovation cycle required to foster transformative new technologies.",
+  "source": "The New York Times",
+  "topic_name": "Opinion",
+  "date": "2026-11-29",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 8.0
+ },
+ {
+  "id": "1c1d0b4552f1",
+  "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+  "title": "A.I. Companies Race for Space in New York, a City That Doesn\u2019t Have Much of It",
+  "headline": "AI Firms Drive Manhattan Office Market Recovery Through Creative Real Estate Solutions",
+  "takeaway": "The AI boom is revitalizing Manhattan\u2019s commercial real estate sector, forcing companies to adopt innovative spatial strategies to secure office space in a tightening market.",
+  "source": "The New York Times",
+  "topic_name": "Business",
+  "date": "2026-11-29",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "1eb7cf006b42",
+  "url": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
+  "title": "My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.",
+  "headline": "Reflecting on the Human Capacity for Inhumanity at Auschwitz",
+  "takeaway": "This piece contrasts the mundane lives of SS officers with the horrors of the Holocaust, serving as a sobering reminder of the human capacity for extreme cruelty.",
+  "source": "The New York Times",
+  "topic_name": "Opinion",
+  "date": "2026-11-29",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "923d2dcc7fa8",
+  "url": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/?utm_source=feed",
+  "title": "How Trump Is Shifting America\u2019s Alliances",
+  "headline": "Analyzing How Trump\u2019s Foreign Policy Shifts Impact American Alliances",
+  "takeaway": "This piece examines the strategic changes in U.S. foreign policy under the Trump administration and discusses how incoming Democrats might respond to these evolving international relationships.",
+  "source": "The Atlantic",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-11-29",
+  "subscriber": true,
+  "section": "premium",
+  "score": 5.0
+ }
+]

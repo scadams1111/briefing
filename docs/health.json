@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28",
- "llm": false,
- "candidates": 207,
+ "date": "2026-11-29",
+ "llm": true,
+ "candidates": 150,
  "picked": 10,
  "feeds": {
   "https://www.technologyreview.com/feed/": "ok (10)",
@@ -25,7 +25,7 @@
   "https://www.economist.com/finance-and-economics/rss.xml": "ok (40)",
   "https://www.theatlantic.com/feed/channel/business/": "ok (25)",
   "https://feeds.npr.org/1001/rss.xml": "ok (10)",
-  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (24)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (21)",
   "https://www.economist.com/international/rss.xml": "ok (40)",
   "https://www.foreignaffairs.com/rss.xml": "ok (20)",
   "https://www.propublica.org/feeds/propublica/main": "ok (20)",
@@ -39,13 +39,13 @@
   "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (9)",
   "https://www.bing.com/news/search?q=new+approach+methodologies+animal+testing&format=rss": "ok (10)",
   "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (12)",
-  "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (9)",
+  "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (7)",
   "http://www.aaronsw.com/2002/feeds/pgessays.rss": "ok (40)",
   "https://www.lennysnewsletter.com/feed": "ok (20)",
   "https://www.bing.com/news/search?q=solo+consulting+business&format=rss": "ok (3)",
   "https://lethain.com/feeds.xml": "ok (12)",
   "https://charity.wtf/feed/": "ok (20)",
-  "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (10)",
   "https://www.outsideonline.com/feed/": "ok (10)",
   "https://www.adventure-journal.com/feed/": "ok (10)",
   "https://www.backpacker.com/feed/": "ok (10)",
@@ -65,14 +65,14 @@
   "https://daily.jstor.org/feed/": "ok (10)",
   "https://publicdomainreview.org/rss.xml": "ok (40)",
   "https://www.bing.com/news/search?q=historians+discover&format=rss": "ok (5)",
-  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (7)",
-  "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (1)",
+  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (10)",
+  "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (2)",
   "https://magazine.atavist.com/feed": "ok (10)",
   "https://crimereads.com/feed/": "ok (10)",
   "https://www.bing.com/news/search?q=cold+case+solved&format=rss": "ok (9)",
   "https://www.bing.com/news/search?q=true+crime+longread&format=rss": "ok (1)",
-  "https://www.bing.com/news/search?q=infamous+heist&format=rss": "ok (9)",
-  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (12)",
+  "https://www.bing.com/news/search?q=infamous+heist&format=rss": "ok (6)",
+  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (11)",
   "https://parentdata.org/feed/": "ok (16)",
   "https://www.afterbabel.com/feed": "ok (20)",
   "https://www.theatlantic.com/feed/channel/family/": "ok (25)",
@@ -87,20 +87,16 @@
  },
  "sources": {
   "Adafruit Industries \u2013 Makers, hackers, artists, designers and engineers!": {
-   "fetched": 3,
+   "fetched": 2,
    "full_text": 0
   },
   "Axios": {
-   "fetched": 4,
-   "full_text": 0
+   "fetched": 2,
+   "full_text": 1
   },
   "BBC News": {
-   "fetched": 15,
-   "full_text": 10
-  },
-  "Backpacker": {
-   "fetched": 3,
-   "full_text": 3
+   "fetched": 12,
+   "full_text": 6
   },
   "Blog \u2013 Hackaday": {
    "fetched": 7,
@@ -110,87 +106,67 @@
    "fetched": 18,
    "full_text": 1
   },
-  "Irrational Exuberance": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "JSTOR Daily": {
-   "fetched": 1,
-   "full_text": 1
-  },
   "NPR Topics: News": {
-   "fetched": 2,
+   "fetched": 6,
    "full_text": 2
   },
-  "Nature": {
-   "fetched": 7,
-   "full_text": 1
-  },
   "Nautilus": {
-   "fetched": 1,
-   "full_text": 0
+   "fetched": 2,
+   "full_text": 1
   },
   "Noahpinion": {
    "fetched": 1,
    "full_text": 1
   },
   "Outside Online": {
-   "fetched": 7,
-   "full_text": 7
+   "fetched": 5,
+   "full_text": 5
   },
   "Paul Graham: Essays": {
    "fetched": 18,
    "full_text": 0
   },
   "PetaPixel": {
-   "fetched": 7,
-   "full_text": 5
-  },
-  "STAT": {
-   "fetched": 3,
-   "full_text": 2
-  },
-  "Simon Willison's Weblog": {
-   "fetched": 1,
-   "full_text": 0
+   "fetched": 2,
+   "full_text": 1
   },
   "Techmeme": {
-   "fetched": 8,
+   "fetched": 10,
    "full_text": 0
   },
   "The Atlantic": {
-   "fetched": 5,
-   "full_text": 5
-  },
-  "The Economist": {
-   "fetched": 1,
-   "full_text": 0
+   "fetched": 6,
+   "full_text": 4
   },
   "The Marginalian": {
+   "fetched": 1,
+   "full_text": 1
+  },
+  "The New Yorker": {
    "fetched": 2,
    "full_text": 2
   },
-  "The New Yorker": {
-   "fetched": 11,
-   "full_text": 8
-  },
-  "Undark Magazine": {
-   "fetched": 7,
-   "full_text": 0
-  },
-  "bouncemarket.minhanhday.com": {
+  "attentionshoppers.net": {
    "fetched": 1,
    "full_text": 0
   },
-  "citroenet.org.uk": {
+  "blog.adafruit.com": {
+   "fetched": 1,
+   "full_text": 0
+  },
+  "blog.jsbarretto.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "courant.com": {
+  "consumerrights.wiki": {
    "fetched": 1,
    "full_text": 1
   },
-  "cr.yp.to": {
+  "earth.com": {
+   "fetched": 1,
+   "full_text": 1
+  },
+  "emailfa.st": {
    "fetched": 1,
    "full_text": 1
   },
@@ -198,37 +174,21 @@
    "fetched": 1,
    "full_text": 0
   },
-  "infohawk.com": {
+  "inquirer.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "neuralnetworksanddeeplearning.com": {
+  "scitechdaily.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "oag.state.va.us": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "research.google": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "theconversation.com": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "theindianalawyer.com": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "unkernel.dev": {
+  "tinysfo.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "yahoo.com": {
+  "twitter.com": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   }
  }
 }

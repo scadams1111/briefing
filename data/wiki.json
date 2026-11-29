@@ -8,6 +8,12 @@
 "addy-osmani": {
 "missing": true
 },
+"affirmative-action-in-the-united-states": {
+"desc": "Policies in the U.S. aimed at redressing systemic discrimination",
+"extract": "In the United States, affirmative action consists of government-mandated, government-approved, and voluntary private programs granting special consideration to groups considered or classified as historically excluded, specifically racial minorities and women. These programs tend to focus on access to education and employment in order to redress the disadvantages associated with past and present discrimination. Another goal of affirmative action policies is to ensure that public institutions, such as universities, hospitals, and police forces, are more representative of the populations they serve.",
+"title": "Affirmative action in the United States",
+"url": "https://en.wikipedia.org/wiki/Affirmative_action_in_the_United_States"
+},
 "ai-alignment": {
 "desc": "Conformance of AI to intended objectives",
 "extract": "In the field of artificial intelligence (AI), alignment aims to steer AI systems toward a person's or group's intended goals, preferences, or ethical principles. An AI system is considered aligned if it advances the intended objectives. A misaligned AI system pursues unintended objectives.",
@@ -64,5 +70,83 @@
 "extract": "Anorexia nervosa (, commonly referred to as anorexia, is an eating disorder characterized by predominant food restriction, body image disturbance, fear of gaining weight, and an overwhelming desire to be thin. These characteristics often mean individuals undergo severe malnutrition as a result of the disorder.",
 "title": "Anorexia",
 "url": "https://en.wikipedia.org/wiki/Anorexia"
+},
+"antalya": {
+"desc": "City in Turkey",
+"extract": "Antalya is one of the largest cities in Turkey and the capital of Antalya Province, the fifth-most populous province. Recognized as the \"capital of tourism\" in Turkey and a pivotal part of the Turkish Riviera, Antalya sits on Anatolia's southwest coast, flanked by the Taurus Mountains. The urban population of the city is around 1.5 million, with a provincial population of 2,722,103.",
+"title": "Antalya",
+"url": "https://en.wikipedia.org/wiki/Antalya"
+},
+"anthropic": {
+"desc": "American artificial intelligence company",
+"extract": "Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised, valuing it around $1.5 trillion, the world's most valuable AI pure play.",
+"title": "Anthropic",
+"url": "https://en.wikipedia.org/wiki/Anthropic"
+},
+"anthropic-company": {
+"missing": true
+},
+"architecture-of-pakistan": {
+"desc": "",
+"extract": "Pakistani architecture is intertwined with the architecture of the broader Indian subcontinent. Major historical architectural styles include Hindu temple, Buddhist, Jain, Indo-Islamic, Mughal and Indo-Saracenic architecture, all of which have many regional varieties. In the mid-3rd millennium BC, the land that is now Pakistan witnessed the rise of the Indus Valley Civilisation\u2014South Asia's first great urban culture\u2014marked by advanced city planning and enduring architectural marvels, some of which survive to this day. This was followed by the Gandhara style of Buddhist architecture that borrowed elements from ancient Greece. These remnants are visible in the Gandhara capital of Taxila.",
+"title": "Pakistani architecture",
+"url": "https://en.wikipedia.org/wiki/Pakistani_architecture"
+},
+"artificial-general-intelligence": {
+"desc": "Type of hypothetical AI with wide-ranging abilities",
+"extract": "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that matches or surpasses human capabilities across most or all cognitive tasks. Unlike artificial narrow intelligence (ANI), whose competence is confined to well\u2011defined tasks, an AGI system can generalise knowledge, transfer skills between domains, and solve novel problems without task\u2011specific reprogramming.",
+"title": "Artificial general intelligence",
+"url": "https://en.wikipedia.org/wiki/Artificial_general_intelligence"
+},
+"artificial-intelligence": {
+"desc": "Intelligence in machines",
+"extract": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+"title": "Artificial intelligence",
+"url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+},
+"artificial-intelligence-in-healthcare": {
+"desc": "",
+"extract": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning, patient monitoring, drug development, and clinical decision support systems.",
+"title": "Artificial intelligence in healthcare",
+"url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
+},
+"asymmetric-warfare": {
+"desc": "War between belligerents whose relative military power differs significantly",
+"extract": "Asymmetric warfare is a type of war between belligerents whose relative military power, strategy or tactics differ significantly. This type of warfare often involves insurgents, terrorist groups, or resistance militias operating within territory mostly controlled by the superior force.",
+"title": "Asymmetric warfare",
+"url": "https://en.wikipedia.org/wiki/Asymmetric_warfare"
+},
+"atom-interferometer": {
+"desc": "Interferometer which uses the wave-like nature of atoms",
+"extract": "An atom interferometer is a type of interferometer that uses the wave-like nature of atoms in order to produce interference. In atom interferometers, the roles of matter and light are reversed compared to the laser based interferometers, i.e. the beam splitter and mirrors are lasers while the source emits matter waves rather than light. In this sense, atom interferometers are the matter wave analog of double-slit, Michelson-Morley, or Mach-Zehnder interferometers typically used for light. Atom interferometers measure the difference in phase acquired by atomic matter waves traversing different paths. Matter waves may be controlled and manipulated using systems of lasers. Atom interferometers ",
+"title": "Atom interferometer",
+"url": "https://en.wikipedia.org/wiki/Atom_interferometer"
+},
+"attention-deficit-hyperactivity-disorder": {
+"desc": "Neurodevelopmental disorder",
+"extract": "Attention deficit hyperactivity disorder (ADHD) is a neurodevelopmental disorder characterised by symptoms of inattention, hyperactivity, impulsivity, and emotional dysregulation that are excessive and pervasive, impairing in multiple contexts, and developmentally inappropriate. ADHD symptoms arise from executive dysfunction.",
+"title": "Attention deficit hyperactivity disorder",
+"url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
+},
+"authoritarianism": {
+"desc": "Political system",
+"extract": "Authoritarianism is a political system characterized by the rejection of political plurality, the use of strong central power to preserve the political status quo, and reductions in democracy, separation of powers, civil liberties, and the rule of law. Authoritarian regimes may be either autocratic or oligarchic and may be based upon the rule of a party, the military, or the concentration of power in a single person. States that have a blurred boundary between democracy and authoritarianism have sometimes been characterized as \"hybrid democracies\", \"hybrid regimes\" or \"competitive authoritarian\" states.",
+"title": "Authoritarianism",
+"url": "https://en.wikipedia.org/wiki/Authoritarianism"
+},
+"autism": {
+"desc": "Condition involving social and behavioral differences",
+"extract": "Autism, also known as autism spectrum disorder (ASD), is a condition characterized by impairment in social communication and interaction, as well as a need or strong preference for predictability and routine, sensory processing differences, focused interests, or repetitive behaviors. Features of autism are present from early childhood and the condition typically persists throughout life. Autism is classified as a neurodevelopmental disorder, and a diagnosis requires professional assessment that these characteristics cause significant challenges in daily life beyond what is expected given a person's age and social environment. Because autism is a spectrum disorder, presentations vary and supp",
+"title": "Autism",
+"url": "https://en.wikipedia.org/wiki/Autism"
+},
+"biosecure-act": {
+"missing": true
+},
+"byd-company": {
+"desc": "Chinese manufacturing company",
+"extract": "BYD Company Limited or BYD is a Chinese multinational manufacturing conglomerate headquartered in Shenzhen, Guangdong, China. It is a vertically integrated company with several major subsidiaries, including BYD Auto which produces automobiles, BYD Electronics which produces electronic parts and assembly, and FinDreams, a brand name of multiple companies that produce automotive components and electric vehicle batteries.",
+"title": "BYD Company",
+"url": "https://en.wikipedia.org/wiki/BYD_Company"
 }
 }
