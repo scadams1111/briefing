@@ -245,11 +245,26 @@
 "title": "BYD Company",
 "url": "https://en.wikipedia.org/wiki/BYD_Company"
 },
+"camera-lens": {
+"desc": "Optical device used with a camera to create images",
+"extract": "A camera lens, photographic lens or photographic objective is an optical lens or assembly of lenses used in conjunction with a camera body and mechanism to make images of objects either on photographic film or on other media capable of storing an image chemically or electronically.",
+"title": "Camera lens",
+"url": "https://en.wikipedia.org/wiki/Camera_lens"
+},
+"capricor-therapeutics": {
+"missing": true
+},
 "car-t-cell": {
 "desc": "Genetically engineered T cell",
 "extract": "Chimeric antigen receptor T cells \u2014also known as chimeric immunoreceptors, chimeric T cell receptors or artificial T cell receptors\u2014are receptor proteins that have been engineered to give T cells the new ability to target a specific antigen. The receptors are chimeric in that they combine both antigen-binding and T cell activating functions into a single receptor.",
 "title": "CAR T cell",
 "url": "https://en.wikipedia.org/wiki/CAR_T_cell"
+},
+"carl-sagan": {
+"desc": "American scientist and science communicator (1934\u20131996)",
+"extract": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan Professor of Astronomy and Space Sciences and directed the Laboratory for Planetary Studies. He played an active role in the Mariner, Viking and Voyager programs. He published more than 600 scientific papers and articles and several popular science books, starting with The Cosmic Connection. He won the Pulitzer Prize for General Nonfiction for The Dragons of Eden.",
+"title": "Carl Sagan",
+"url": "https://en.wikipedia.org/wiki/Carl_Sagan"
 },
 "catl": {
 "desc": "Chinese battery manufacturer",
@@ -262,5 +277,71 @@
 "extract": "A CDK inhibitor is any chemical that inhibits the function of CDKs. They are used to treat cancers by preventing overproliferation of cancer cells. The US FDA approved the first drug of this type, palbociclib (Ibrance), a CDK4/6 inhibitor, in February 2015, for use in postmenopausal women with breast cancer that is estrogen receptor positive and HER2 negative. While there are multiple cyclin/CDK complexes regulating the cell cycle, CDK inhibitors targeting CDK4/6 have been the most successful; four CDK4/6 inhibitors have been FDA approved. No inhibitors targeting other CDKs have been FDA approved, but several compounds are in clinical trials.",
 "title": "CDK inhibitor",
 "url": "https://en.wikipedia.org/wiki/CDK_inhibitor"
+},
+"cell-therapy": {
+"desc": "Therapy in which cellular material is injected into a patient",
+"extract": "Cell therapy is a therapy in which viable cells are injected, grafted or implanted into a patient in order to effectuate a medicinal effect, for example, by transplanting T-cells capable of fighting cancer cells via cell-mediated immunity in the course of immunotherapy, or grafting stem cells to regenerate diseased tissues.",
+"title": "Cell therapy",
+"url": "https://en.wikipedia.org/wiki/Cell_therapy"
+},
+"centers-for-medicare-medicaid-services": {
+"desc": "United States federal agency",
+"extract": "The Centers for Medicare & Medicaid Services (CMS) is a federal agency within the United States Department of Health and Human Services (HHS) that administers the Medicare program and works in partnership with state governments to administer Medicaid, the Children's Health Insurance Program (CHIP), and health insurance portability standards. In addition to these programs, CMS has other responsibilities, including the administrative simplification standards from the Health Insurance Portability and Accountability Act of 1996 (HIPAA), quality standards in long-term care facilities through its survey and certification process, clinical laboratory quality standards under the Clinical Laboratory ",
+"title": "Centers for Medicare & Medicaid Services",
+"url": "https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services"
+},
+"china-united-states-relations": {
+"desc": "Bilateral relations",
+"extract": "The relationship between the People's Republic of China (PRC) and the United States (US) has been complex and at times tense since the establishment of the PRC on 1 October 1949 and the subsequent retreat of the government of the Republic of China to Taiwan. After the normalization of relations in the 1970s, the US\u2013China relationship has been marked by persistent disputes including China's economic policies, the political status of Taiwan and territorial disputes in the South China Sea. Despite these tensions, the two nations have significant economic ties and are deeply interconnected, while also engaging in strategic competition on the global stage. As of 2026, the US and China are the wor",
+"title": "China\u2013United States relations",
+"url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations"
+},
+"cinematography": {
+"desc": "Art of motion picture photography",
+"extract": "Cinematography is the art of motion picture photography.",
+"title": "Cinematography",
+"url": "https://en.wikipedia.org/wiki/Cinematography"
+},
+"civil-rights-act-of-1866": {
+"desc": "U.S. law defining citizenship and equal protection",
+"extract": "The Civil Rights Act of 1866 was the first United States federal law to define citizenship and affirm that all citizens are equally protected by the law. It was mainly intended, in the wake of the American Civil War, to protect the civil rights of persons of African descent born in or brought to the United States.",
+"title": "Civil Rights Act of 1866",
+"url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866"
+},
+"climate-finance": {
+"desc": "Type of investment in the context of climate action",
+"extract": "Climate finance is an umbrella term for financial resources such as loans, grants, or domestic budget allocations for climate change mitigation, adaptation or resiliency. Finance can come from private and public sources. It can be channeled by various intermediaries such as multilateral development banks or other development agencies. Those agencies are particularly important for the transfer of public resources from developed to developing countries in light of UN Climate Convention obligations that developed countries have.",
+"title": "Climate finance",
+"url": "https://en.wikipedia.org/wiki/Climate_finance"
+},
+"clinical-trial": {
+"desc": "Phase of clinical research in medicine",
+"extract": "Clinical trials are prospective biomedical or behavioral research studies on human participants designed to answer specific questions about biomedical or behavioral interventions, including new treatments and known interventions that warrant further study and comparison. Clinical trials generate data on dosage, safety and efficacy. They are conducted only after they have received health authority/ethics committee approval in the country where approval of the therapy is sought. These authorities are responsible for vetting the risk/benefit ratio of the trial\u2014their approval does not mean the therapy is \"safe\" or effective, only that the trial may be conducted.",
+"title": "Clinical trial",
+"url": "https://en.wikipedia.org/wiki/Clinical_trial"
+},
+"clojure": {
+"desc": "Dialect of the Lisp programming language on the Java platform",
+"extract": "Clojure is a dynamic and functional dialect of the programming language Lisp on the Java platform.",
+"title": "Clojure",
+"url": "https://en.wikipedia.org/wiki/Clojure"
+},
+"codeine": {
+"desc": "Opiate and prodrug of morphine used to treat pain",
+"extract": "Codeine is an opiate and prodrug of morphine mainly used to treat pain, coughing, and diarrhea. It is commonly used as a recreational drug. It is found naturally in the sap of the opium poppy, Papaver somniferum. It is typically used to treat mild to moderate degrees of pain. Greater benefit may occur when combined with paracetamol (acetaminophen) as codeine/paracetamol or a nonsteroidal anti-inflammatory drug (NSAID) such as aspirin or ibuprofen. Evidence does not support its use for acute cough suppression in children. In Europe, it is not recommended as a cough medicine for those under 12 years of age. It is generally taken orally. It usually starts working after half an hour, with maximu",
+"title": "Codeine",
+"url": "https://en.wikipedia.org/wiki/Codeine"
+},
+"crispr-gene-editing": {
+"desc": "Gene editing method",
+"extract": "CRISPR gene editing (; is a genetic engineering technique in molecular biology by which the genomes of living organisms may be modified. It is based on a simplified version of the bacterial CRISPR-Cas9 antiviral defense system. By delivering the Cas9 nuclease complexed with a synthetic guide RNA into a cell, the cell's genome can be cut at a desired location, allowing existing genes to be removed or new ones added in vivo.",
+"title": "CRISPR gene editing",
+"url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+},
+"cuda": {
+"desc": "Parallel computing platform and programming model",
+"extract": "CUDA is a proprietary parallel computing platform and application programming interface (API) developed by Nvidia that allows software to use certain types of graphics processing units (GPUs) for accelerated general-purpose processing, significantly broadening their utility in artificial intelligence, scientific and high-performance computing. CUDA was created in 2004 and was officially released in 2007.",
+"title": "CUDA",
+"url": "https://en.wikipedia.org/wiki/CUDA"
 }
 }
