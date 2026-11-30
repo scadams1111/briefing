@@ -5,6 +5,12 @@
 "title": "Abortion in the United States",
 "url": "https://en.wikipedia.org/wiki/Abortion_in_the_United_States"
 },
+"abstract-photography": {
+"desc": "Photography genre",
+"extract": "Abstract photography, sometimes called non-objective, experimental or conceptual photography, is a means of depicting a visual image that does not have an immediate association with the object world and that has been created through the use of photographic equipment, processes or materials. An abstract photograph may isolate a fragment of a natural scene to remove its inherent context from the viewer, it may be purposely staged to create a seemingly unreal appearance from real objects, or it may involve the use of color, light, shadow, texture, shape and/or form to convey a feeling, sensation or impression. The image may be produced using traditional photographic equipment like a camera, dar",
+"title": "Abstract photography",
+"url": "https://en.wikipedia.org/wiki/Abstract_photography"
+},
 "addy-osmani": {
 "missing": true
 },
@@ -26,14 +32,32 @@
 "title": "AI safety",
 "url": "https://en.wikipedia.org/wiki/AI_safety"
 },
+"alberto-n-ez-feij-o": {
+"desc": "Spanish politician (born 1961)",
+"extract": "Alberto N\u00fa\u00f1ez Feij\u00f3o is a Spanish politician who is the leader of the Spanish opposition and president of the People's Party since 2022. He led PP to win the 2026 Spanish General Election.",
+"title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
+"url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+},
 "alliance-for-regenerative-medicine": {
 "missing": true
+},
+"alternating-current": {
+"desc": "Electric current that periodically reverses direction",
+"extract": "Alternating current (AC) is an electric current that periodically reverses direction and changes its magnitude continuously with time, in contrast to direct current (DC), which flows only in one direction. Alternating current is the form in which electric power is delivered to businesses and residences, and it is the form of electrical energy that consumers typically use when they plug kitchen appliances, televisions, fans and electric lamps into a wall socket. The abbreviations AC and DC are often used to mean simply alternating and direct, respectively, as when they modify current or voltage.",
+"title": "Alternating current",
+"url": "https://en.wikipedia.org/wiki/Alternating_current"
 },
 "alternative-for-germany": {
 "desc": "Far-right political party in Germany",
 "extract": "Alternative for Germany is a far-right, right-wing populist,\nnational conservative, and in parts v\u00f6lkisch nationalist political party in Germany. It has 151 members of the Bundestag and 15 members of the European Parliament. It is the largest opposition party in the Bundestag and a member of the Europe of Sovereign Nations Group in the European Parliament.",
 "title": "Alternative for Germany",
 "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+},
+"american-civil-liberties-union": {
+"desc": "Legal advocacy organization in the United States",
+"extract": "The American Civil Liberties Union (ACLU) is an American nonprofit civil rights organization founded in 1920. ACLU affiliates are active in all 50 states, Washington, D.C., and Puerto Rico. As of 2024, the ACLU's budget is $383 million.",
+"title": "American Civil Liberties Union",
+"url": "https://en.wikipedia.org/wiki/American_Civil_Liberties_Union"
 },
 "american-college-of-obstetricians-and-gynecologists": {
 "desc": "US professional association",
@@ -86,6 +110,12 @@
 "anthropic-company": {
 "missing": true
 },
+"antinatalism": {
+"desc": "Value judgment that procreation is unethical",
+"extract": "\n\nAntinatalism or anti-natalism is the view that procreation is morally wrong. Antinatalists thus argue that people should abstain from making children. Some antinatalists consider coming into existence to always be a serious harm. Their views are not necessarily limited only to human beings but may encompass all sentient creatures, arguing that coming into existence is a serious harm for sentient beings in general.",
+"title": "Antinatalism",
+"url": "https://en.wikipedia.org/wiki/Antinatalism"
+},
 "architecture-of-pakistan": {
 "desc": "",
 "extract": "Pakistani architecture is intertwined with the architecture of the broader Indian subcontinent. Major historical architectural styles include Hindu temple, Buddhist, Jain, Indo-Islamic, Mughal and Indo-Saracenic architecture, all of which have many regional varieties. In the mid-3rd millennium BC, the land that is now Pakistan witnessed the rise of the Indus Valley Civilisation\u2014South Asia's first great urban culture\u2014marked by advanced city planning and enduring architectural marvels, some of which survive to this day. This was followed by the Gandhara style of Buddhist architecture that borrowed elements from ancient Greece. These remnants are visible in the Gandhara capital of Taxila.",
@@ -109,6 +139,12 @@
 "extract": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning, patient monitoring, drug development, and clinical decision support systems.",
 "title": "Artificial intelligence in healthcare",
 "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
+},
+"asylum-in-the-united-states": {
+"desc": "",
+"extract": "A specified number of legally defined refugees who are granted refugee status outside the United States are annually admitted under 8\u00a0U.S.C.\u00a0\u00a7\u00a01157 for firm resettlement. Other people enter the United States with or without inspection, and apply for asylum under section 1158.",
+"title": "Asylum in the United States",
+"url": "https://en.wikipedia.org/wiki/Asylum_in_the_United_States"
 },
 "asymmetric-warfare": {
 "desc": "War between belligerents whose relative military power differs significantly",
@@ -140,13 +176,91 @@
 "title": "Autism",
 "url": "https://en.wikipedia.org/wiki/Autism"
 },
+"ballistic-missile": {
+"desc": "Missile that follows a sub-orbital ballistic flightpath",
+"extract": "A ballistic missile is a type of missile that follows a ballistic trajectory and is powered only during a relatively brief initial period\u2014most of the flight is unpowered. Short-range ballistic missiles (SRBM) typically stay within the Earth's atmosphere, while most larger missiles travel outside the atmosphere. The type of ballistic missile with the greatest range is an intercontinental ballistic missile (ICBM). The largest ICBMs are capable of full orbital flight.",
+"title": "Ballistic missile",
+"url": "https://en.wikipedia.org/wiki/Ballistic_missile"
+},
+"base-editing": {
+"desc": "Type of genetic engineering",
+"extract": "Genome editing, or genome engineering, or gene editing, is a type of genetic engineering in which DNA is inserted, deleted, modified or replaced in the genome of a living organism. Unlike early genetic engineering techniques that randomly insert genetic material into a host genome, genome editing targets the insertions to site-specific locations.",
+"title": "Genome editing",
+"url": "https://en.wikipedia.org/wiki/Genome_editing"
+},
+"benjamin-netanyahu": {
+"desc": "Prime Minister of Israel (1996\u20131999; 2009\u20132021; 2022\u2013present)",
+"extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who has served as prime minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
+"title": "Benjamin Netanyahu",
+"url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+},
+"bioethics": {
+"desc": "Study of the ethical issues emerging from advances in biology and medicine",
+"extract": "Bioethics is both a field of study and professional practice, interested in ethical issues related to health, including those emerging from advances in biology, medicine, and technologies. It proposes the discussion about moral discernment in society and it is often related to medical policy and practice, but also to broader questions as environment, well-being and public health. Bioethics is concerned with the ethical questions that arise in the relationships among life sciences, biotechnology, medicine, politics, law, theology and philosophy. It includes the study of values relating to primary care, other branches of medicine, ethical education in science, animal, and environmental ethics,",
+"title": "Bioethics",
+"url": "https://en.wikipedia.org/wiki/Bioethics"
+},
+"biomedical-sciences": {
+"desc": "Application of science to healthcare",
+"extract": "Biomedical sciences are a set of sciences applying portions of natural science or formal science, or both, to develop knowledge, interventions, or technology that are of use in healthcare or public health. Such disciplines as medical microbiology, clinical virology, clinical epidemiology, genetic epidemiology, and biomedical engineering are medical sciences. In explaining physiological mechanisms operating in pathological processes, however, pathophysiology can be regarded as basic science.",
+"title": "Biomedical sciences",
+"url": "https://en.wikipedia.org/wiki/Biomedical_sciences"
+},
 "biosecure-act": {
 "missing": true
+},
+"biotechnology": {
+"desc": "Field of science that uses cells for the creation of products",
+"extract": "Biotechnology is a multidisciplinary field that involves the integration of natural sciences and engineering sciences to achieve the application of organisms and parts thereof for products and services.",
+"title": "Biotechnology",
+"url": "https://en.wikipedia.org/wiki/Biotechnology"
+},
+"bowling-alone": {
+"desc": "2000 nonfiction book by Robert Putnam",
+"extract": "Bowling Alone: The Collapse and Revival of American Community is a 2000 nonfiction book by Robert D. Putnam. It was developed from his 1995 essay entitled \"Bowling Alone: America's Declining Social Capital\" in the Journal of Democracy. Putnam surveys the decline of social capital in the United States since 1950. He has described the reduction in all the forms of in-person social intercourse upon which Americans used to found, educate, and enrich the fabric of their social lives. He argues that this undermines the active civic engagement which a strong democracy requires from its citizens.",
+"title": "Bowling Alone",
+"url": "https://en.wikipedia.org/wiki/Bowling_Alone"
+},
+"brain-metabolism": {
+"desc": "Organ central to the nervous system",
+"extract": "The brain is an organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals. It consists of nervous tissue and is typically located in the head (cephalization), usually near organs for special senses such as vision, hearing, and olfaction. Being the most specialized organ, it is responsible for receiving information from the sensory nervous system, processing that information and the coordination of motor control and the endocrine system.",
+"title": "Brain",
+"url": "https://en.wikipedia.org/wiki/Brain"
+},
+"breastfeeding": {
+"desc": "Feeding of infants with breast milk",
+"extract": "Breastfeeding is the feeding of breast milk to an infant. Infants may suckle directly from the breast, or milk may be extracted with a breast pump and then fed to the infant. The World Health Organization (WHO) recommends that breastfeeding begin within the first hour of a newborn's birth and continue as the baby wants. Health organizations including the WHO recommend exclusively breastfeeding for six months; this means that no other foods or drinks\u2014other than vitamin\u00a0D supplement\u2014are typically given. The WHO recommends then continuing breastfeeding with appropriate complementary foods for up to 2 years, and beyond. Exclusive breastfeeding rose from 37.0% to 47.4% between 2012 and 2024.",
+"title": "Breastfeeding",
+"url": "https://en.wikipedia.org/wiki/Breastfeeding"
+},
+"brexit": {
+"desc": "Withdrawal of the UK from the EU",
+"extract": "Brexit was the withdrawal of the United Kingdom (UK) from the European Union (EU).",
+"title": "Brexit",
+"url": "https://en.wikipedia.org/wiki/Brexit"
 },
 "byd-company": {
 "desc": "Chinese manufacturing company",
 "extract": "BYD Company Limited or BYD is a Chinese multinational manufacturing conglomerate headquartered in Shenzhen, Guangdong, China. It is a vertically integrated company with several major subsidiaries, including BYD Auto which produces automobiles, BYD Electronics which produces electronic parts and assembly, and FinDreams, a brand name of multiple companies that produce automotive components and electric vehicle batteries.",
 "title": "BYD Company",
 "url": "https://en.wikipedia.org/wiki/BYD_Company"
+},
+"car-t-cell": {
+"desc": "Genetically engineered T cell",
+"extract": "Chimeric antigen receptor T cells \u2014also known as chimeric immunoreceptors, chimeric T cell receptors or artificial T cell receptors\u2014are receptor proteins that have been engineered to give T cells the new ability to target a specific antigen. The receptors are chimeric in that they combine both antigen-binding and T cell activating functions into a single receptor.",
+"title": "CAR T cell",
+"url": "https://en.wikipedia.org/wiki/CAR_T_cell"
+},
+"catl": {
+"desc": "Chinese battery manufacturer",
+"extract": "Contemporary Amperex Technology Co., Limited, (CATL) is a Chinese battery manufacturer and technology company founded in 2011 that specializes in the manufacturing of lithium-ion batteries for electric vehicles and energy storage systems, as well as battery management systems (BMS). CATL is the biggest EV and energy storage battery manufacturer in the world, with a global market share of around 37% and 36.8% in 2022 and 2023, respectively. It is headquartered in Ningde, Fujian province, where it maintains its flagship manufacturing hub.",
+"title": "CATL",
+"url": "https://en.wikipedia.org/wiki/CATL"
+},
+"cdk-inhibitor": {
+"desc": "Any chemical that inhibits the function of CDKs",
+"extract": "A CDK inhibitor is any chemical that inhibits the function of CDKs. They are used to treat cancers by preventing overproliferation of cancer cells. The US FDA approved the first drug of this type, palbociclib (Ibrance), a CDK4/6 inhibitor, in February 2015, for use in postmenopausal women with breast cancer that is estrogen receptor positive and HER2 negative. While there are multiple cyclin/CDK complexes regulating the cell cycle, CDK inhibitors targeting CDK4/6 have been the most successful; four CDK4/6 inhibitors have been FDA approved. No inhibitors targeting other CDKs have been FDA approved, but several compounds are in clinical trials.",
+"title": "CDK inhibitor",
+"url": "https://en.wikipedia.org/wiki/CDK_inhibitor"
 }
 }
