@@ -14,6 +14,12 @@
 "addy-osmani": {
 "missing": true
 },
+"advamed": {
+"desc": "American trade association for medical devices",
+"extract": "AdvaMed, or the Advanced Medical Technology Association, is an American medical device trade association, based in Washington, D.C. It is the largest medical device association in the world with U.S. and international members who are medical technology companies that collectively represents 80% of U.S. medical technology firms in the United States, that produce close to 90% of annual health care technology purchases in the United States and more than 40% globally.",
+"title": "AdvaMed",
+"url": "https://en.wikipedia.org/wiki/AdvaMed"
+},
 "affirmative-action-in-the-united-states": {
 "desc": "Policies in the U.S. aimed at redressing systemic discrimination",
 "extract": "In the United States, affirmative action consists of government-mandated, government-approved, and voluntary private programs granting special consideration to groups considered or classified as historically excluded, specifically racial minorities and women. These programs tend to focus on access to education and employment in order to redress the disadvantages associated with past and present discrimination. Another goal of affirmative action policies is to ensure that public institutions, such as universities, hospitals, and police forces, are more representative of the populations they serve.",
@@ -188,6 +194,12 @@
 "title": "Genome editing",
 "url": "https://en.wikipedia.org/wiki/Genome_editing"
 },
+"belt-and-road-initiative": {
+"desc": "Chinese global infrastructure project",
+"extract": "The Belt and Road Initiative, also known as One Belt One Road and sometimes called the New Silk Road, is a global infrastructure and economic development strategy pursued by the government of China since 2013. It includes projects in more than 150 countries spanning ports, railways, highways, power stations, aviation, and telecommunications.",
+"title": "Belt and Road Initiative",
+"url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative"
+},
 "benjamin-netanyahu": {
 "desc": "Prime Minister of Israel (1996\u20131999; 2009\u20132021; 2022\u2013present)",
 "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who has served as prime minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
@@ -251,6 +263,9 @@
 "title": "Camera lens",
 "url": "https://en.wikipedia.org/wiki/Camera_lens"
 },
+"candel-therapeutics": {
+"missing": true
+},
 "capricor-therapeutics": {
 "missing": true
 },
@@ -283,6 +298,12 @@
 "extract": "Cell therapy is a therapy in which viable cells are injected, grafted or implanted into a patient in order to effectuate a medicinal effect, for example, by transplanting T-cells capable of fighting cancer cells via cell-mediated immunity in the course of immunotherapy, or grafting stem cells to regenerate diseased tissues.",
 "title": "Cell therapy",
 "url": "https://en.wikipedia.org/wiki/Cell_therapy"
+},
+"centers-for-medicare-and-medicaid-services": {
+"desc": "United States federal agency",
+"extract": "The Centers for Medicare & Medicaid Services (CMS) is a federal agency within the United States Department of Health and Human Services (HHS) that administers the Medicare program and works in partnership with state governments to administer Medicaid, the Children's Health Insurance Program (CHIP), and health insurance portability standards. In addition to these programs, CMS has other responsibilities, including the administrative simplification standards from the Health Insurance Portability and Accountability Act of 1996 (HIPAA), quality standards in long-term care facilities through its survey and certification process, clinical laboratory quality standards under the Clinical Laboratory ",
+"title": "Centers for Medicare & Medicaid Services",
+"url": "https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services"
 },
 "centers-for-medicare-medicaid-services": {
 "desc": "United States federal agency",
@@ -332,11 +353,92 @@
 "title": "Codeine",
 "url": "https://en.wikipedia.org/wiki/Codeine"
 },
+"cohesin": {
+"desc": "Protein complex that regulates the separation of sister chromatids during cell division",
+"extract": "Cohesin is a protein complex that mediates sister chromatid cohesion, homologous recombination, and DNA looping. Cohesin is formed of SMC3, SMC1, SCC1 and SCC3. Cohesin holds sister chromatids together after DNA replication until anaphase when removal of cohesin leads to separation of sister chromatids. The complex forms a ring-like structure and it is believed that sister chromatids are held together by entrapment inside the cohesin ring. Cohesin is a member of the SMC family of protein complexes which includes Condensin, MukBEF and SMC-ScpAB.",
+"title": "Cohesin",
+"url": "https://en.wikipedia.org/wiki/Cohesin"
+},
+"coma": {
+"desc": "State of unconsciousness",
+"extract": "A coma is a prolonged state of deep unconsciousness in which a person cannot be awakened, fails to respond normally to stimuli, lacks a normal sleep-wake cycle and does not initiate voluntary actions. The person may experience respiratory and circulatory problems due to the body's inability to maintain normal bodily functions. People in a coma often require extensive medical care to maintain their health and prevent complications such as pneumonia or blood clots. Coma patients exhibit a complete absence of wakefulness and are unable to consciously feel, speak or move. Comas can be the result of natural causes, or can be medically induced; for example, during general anesthesia.",
+"title": "Coma",
+"url": "https://en.wikipedia.org/wiki/Coma"
+},
+"common-cause": {
+"desc": "American watchdog group advocating government reform",
+"extract": "Common Cause is a watchdog group based in Washington, D.C., with chapters in 35 US states. It was founded in 1970 by John W. Gardner, a Republican, who was the Secretary of Health, Education, and Welfare in the administration of Lyndon Johnson as well as chair of the National Urban Coalition, an advocacy group for minorities and the working poor in urban areas. In its early days, Common Cause focused its efforts on ending the Vietnam War and lowering the voting age from 21 to 18.",
+"title": "Common Cause",
+"url": "https://en.wikipedia.org/wiki/Common_Cause"
+},
+"computational-theory-of-mind": {
+"desc": "Family of views in the philosophy of mind",
+"extract": "In philosophy of mind, the computational theory of mind (CTM), also known as computationalism, is a family of views that hold that the human mind is an information processing system and that cognition and consciousness together are a form of computation. It is closely related to functionalism, a broader theory that defines mental states by what they do rather than what they are made of.",
+"title": "Computational theory of mind",
+"url": "https://en.wikipedia.org/wiki/Computational_theory_of_mind"
+},
+"computer-programming": {
+"desc": "Process to create executable computer programs",
+"extract": "Computer programming is the composition of sequences of instructions, called programs, that computers can follow to perform tasks. It typically involves designing and implementing algorithms, step-by-step specifications of procedures, by writing code in one or more programming languages.",
+"title": "Computer programming",
+"url": "https://en.wikipedia.org/wiki/Computer_programming"
+},
+"computer-security": {
+"desc": "Protection of computer systems from information disclosure, theft or damage",
+"extract": "Computer security is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.",
+"title": "Computer security",
+"url": "https://en.wikipedia.org/wiki/Computer_security"
+},
+"concert-of-europe": {
+"desc": "European balance of power from 1815 to 1914",
+"extract": "The Concert of Europe was a general agreement between the great powers of 19th-century Europe to maintain the European balance of power, political boundaries, and spheres of influence. Never a perfect unity and subject to disputes and jockeying for position and influence, the Concert was an extended period of relative peace and stability in Europe following the Wars of the French Revolution and the Napoleonic Wars which had consumed the continent since the 1790s. There is considerable scholarly dispute over the exact nature and duration of the Concert. Some scholars argue that it fell apart nearly as soon as it began in the 1820s when the great powers disagreed over the handling of liberal r",
+"title": "Concert of Europe",
+"url": "https://en.wikipedia.org/wiki/Concert_of_Europe"
+},
+"consciousness": {
+"desc": "Awareness of internal and external existence",
+"extract": "Consciousness is being aware of something internal to one's self, or of states or objects in one's external environment. It has been the topic of extensive explanations, analyses, and debate among philosophers, scientists, and theologians for millennia. There is no consensus on what exactly needs to be studied, or whether consciousness can be considered a scientific concept. In some explanations it is synonymous with mind, while in others it is considered an aspect of it.",
+"title": "Consciousness",
+"url": "https://en.wikipedia.org/wiki/Consciousness"
+},
+"conservatism-in-the-united-states": {
+"desc": "",
+"extract": "Conservatism in the United States consists of right-leaning and right-wing ideological traditions that have collectively rivaled the liberal and progressive U.S. political traditions. Since the early 20th century, the American conservative tradition has generally been identified with the Republican Party, as opposed to the predominantly modern liberal orientation of its rival, the Democratic Party. Traditional American conservatism is characterized by a belief in individualism, traditionalism, capitalism, republicanism, and limited federal governmental power in relation to U.S. states. However, developments since 2010 have shifted it towards right-wing populist and national-conservative them",
+"title": "Conservatism in the United States",
+"url": "https://en.wikipedia.org/wiki/Conservatism_in_the_United_States"
+},
+"conviction-integrity-unit": {
+"missing": true
+},
+"craft": {
+"desc": "Skill performed manually",
+"extract": "A craft or trade is a pastime or an occupation that requires particular skills and knowledge of skilled work. In a historical sense, particularly the Middle Ages and earlier, the term is usually applied to people occupied in small scale production of goods, or their maintenance, for example by tinkers. The traditional term craftsman is nowadays often replaced by artisan and by craftsperson.",
+"title": "Craft",
+"url": "https://en.wikipedia.org/wiki/Craft"
+},
+"crimes-against-humanity": {
+"desc": "Concept in international law",
+"extract": "Crimes against humanity are certain crimes committed as part of a large-scale attack against civilians. Unlike war crimes, crimes against humanity can be committed during both peace and war and against a state's own nationals as well as foreign nationals. Together with war crimes, genocide, and the crime of aggression, crimes against humanity are one of the core crimes of international criminal law and, like other crimes against international law, have no temporal or jurisdictional limitations on prosecution.",
+"title": "Crimes against humanity",
+"url": "https://en.wikipedia.org/wiki/Crimes_against_humanity"
+},
+"criminal-justice-reform": {
+"desc": "Reform of criminal justice",
+"extract": "Criminal justice reform is the reform of criminal justice systems. \nStated reasons for criminal justice reform include reducing crime statistics, racial profiling, police brutality, overcriminalization, mass incarceration, under-reporting, and recidivism or improving Victims' rights, Prisoners' rights and crime prevention. Criminal justice reform can take place at any point where the criminal justice system intervenes in citizens\u2019 lives, including lawmaking, policing, and sentencing.",
+"title": "Criminal justice reform",
+"url": "https://en.wikipedia.org/wiki/Criminal_justice_reform"
+},
 "crispr-gene-editing": {
 "desc": "Gene editing method",
 "extract": "CRISPR gene editing (; is a genetic engineering technique in molecular biology by which the genomes of living organisms may be modified. It is based on a simplified version of the bacterial CRISPR-Cas9 antiviral defense system. By delivering the Cas9 nuclease complexed with a synthetic guide RNA into a cell, the cell's genome can be cut at a desired location, allowing existing genes to be removed or new ones added in vivo.",
 "title": "CRISPR gene editing",
 "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+},
+"cryptography": {
+"desc": "Practice and study of secure communication techniques",
+"extract": "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages. Modern cryptography exists at the intersection of the disciplines of mathematics, computer science, information security, electrical engineering, digital signal processing, physics, and others. Core concepts related to information security are also central to cryptography. Practical applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, email encr",
+"title": "Cryptography",
+"url": "https://en.wikipedia.org/wiki/Cryptography"
 },
 "cuda": {
 "desc": "Parallel computing platform and programming model",
