@@ -20,6 +20,9 @@
 "title": "AdvaMed",
 "url": "https://en.wikipedia.org/wiki/AdvaMed"
 },
+"adversarial-legalism": {
+"missing": true
+},
 "affirmative-action-in-the-united-states": {
 "desc": "Policies in the U.S. aimed at redressing systemic discrimination",
 "extract": "In the United States, affirmative action consists of government-mandated, government-approved, and voluntary private programs granting special consideration to groups considered or classified as historically excluded, specifically racial minorities and women. These programs tend to focus on access to education and employment in order to redress the disadvantages associated with past and present discrimination. Another goal of affirmative action policies is to ensure that public institutions, such as universities, hospitals, and police forces, are more representative of the populations they serve.",
@@ -43,6 +46,12 @@
 "extract": "Alberto N\u00fa\u00f1ez Feij\u00f3o is a Spanish politician who is the leader of the Spanish opposition and president of the People's Party since 2022. He led PP to win the 2026 Spanish General Election.",
 "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
 "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+},
+"ali-khamenei": {
+"desc": "Supreme Leader of Iran from 1989 to 2026",
+"extract": "Ali Hosseini Khamenei was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination by Israeli airstrikes in 2026. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989. His 36-year tenure makes him Iran's longest-serving supreme leader.",
+"title": "Ali Khamenei",
+"url": "https://en.wikipedia.org/wiki/Ali_Khamenei"
 },
 "alliance-for-regenerative-medicine": {
 "missing": true
@@ -146,6 +155,12 @@
 "title": "Artificial intelligence in healthcare",
 "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
 },
+"association-of-american-medical-colleges": {
+"desc": "Nonprofit organization",
+"extract": "The Association of American Medical Colleges (AAMC) is a 501(c)(3) nonprofit organization based in Washington, D.C. that was established in June 1876. It represents medical schools, teaching hospitals, and academic and scientific societies, while providing services to its member institutions that include data from medical, education, and health studies, as well as consulting. The AAMC administers the Medical College Admission Test and operates the American Medical College Application Service and the Electronic Residency Application Service. Along with the American Medical Association (AMA), the AAMC co-sponsors the Liaison Committee on Medical Education (LCME), the accrediting body for all U",
+"title": "Association of American Medical Colleges",
+"url": "https://en.wikipedia.org/wiki/Association_of_American_Medical_Colleges"
+},
 "asylum-in-the-united-states": {
 "desc": "",
 "extract": "A specified number of legally defined refugees who are granted refugee status outside the United States are annually admitted under 8\u00a0U.S.C.\u00a0\u00a7\u00a01157 for firm resettlement. Other people enter the United States with or without inspection, and apply for asylum under section 1158.",
@@ -181,6 +196,12 @@
 "extract": "Autism, also known as autism spectrum disorder (ASD), is a condition characterized by impairment in social communication and interaction, as well as a need or strong preference for predictability and routine, sensory processing differences, focused interests, or repetitive behaviors. Features of autism are present from early childhood and the condition typically persists throughout life. Autism is classified as a neurodevelopmental disorder, and a diagnosis requires professional assessment that these characteristics cause significant challenges in daily life beyond what is expected given a person's age and social environment. Because autism is a spectrum disorder, presentations vary and supp",
 "title": "Autism",
 "url": "https://en.wikipedia.org/wiki/Autism"
+},
+"axis-of-resistance": {
+"desc": "Iran-led military coalition in West Asia",
+"extract": "The Axis of Resistance or Resistance Front is an informal Iran-led military coalition that operates across West Asia. It currently unites a variety of armed groups allied with Iran and committed primarily to countering the influence of Iran's rivals in the region: the United States, Israel, Saudi Arabia, and the United Arab Emirates. It was formerly supported by Syria, which hosted both Iranian troops and allied non-Iranian fighters until the fall of the Assad regime in 2024.",
+"title": "Axis of Resistance",
+"url": "https://en.wikipedia.org/wiki/Axis_of_Resistance"
 },
 "ballistic-missile": {
 "desc": "Missile that follows a sub-orbital ballistic flightpath",
@@ -347,6 +368,12 @@
 "title": "Clojure",
 "url": "https://en.wikipedia.org/wiki/Clojure"
 },
+"cloud-computing": {
+"desc": "Form of shared internet-based computing",
+"extract": "Cloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\". It is commonly referred to as \"the cloud\".",
+"title": "Cloud computing",
+"url": "https://en.wikipedia.org/wiki/Cloud_computing"
+},
 "codeine": {
 "desc": "Opiate and prodrug of morphine used to treat pain",
 "extract": "Codeine is an opiate and prodrug of morphine mainly used to treat pain, coughing, and diarrhea. It is commonly used as a recreational drug. It is found naturally in the sap of the opium poppy, Papaver somniferum. It is typically used to treat mild to moderate degrees of pain. Greater benefit may occur when combined with paracetamol (acetaminophen) as codeine/paracetamol or a nonsteroidal anti-inflammatory drug (NSAID) such as aspirin or ibuprofen. Evidence does not support its use for acute cough suppression in children. In Europe, it is not recommended as a cough medicine for those under 12 years of age. It is generally taken orally. It usually starts working after half an hour, with maximu",
@@ -370,6 +397,18 @@
 "extract": "Common Cause is a watchdog group based in Washington, D.C., with chapters in 35 US states. It was founded in 1970 by John W. Gardner, a Republican, who was the Secretary of Health, Education, and Welfare in the administration of Lyndon Johnson as well as chair of the National Urban Coalition, an advocacy group for minorities and the working poor in urban areas. In its early days, Common Cause focused its efforts on ending the Vietnam War and lowering the voting age from 21 to 18.",
 "title": "Common Cause",
 "url": "https://en.wikipedia.org/wiki/Common_Cause"
+},
+"community-health": {
+"desc": "Field of public health",
+"extract": "Community health refers to non-treatment based health services that are delivered outside hospitals and clinics. Community health is a subset of public health that is taught to and practiced by clinicians as part of their normal duties. Community health volunteers and community health workers work with primary care providers to facilitate entry into, exit from and utilization of the formal health system by community members as well as providing supplementary services such as support groups or wellness events that are not offered by medical institutions.",
+"title": "Community health",
+"url": "https://en.wikipedia.org/wiki/Community_health"
+},
+"computational-complexity-theory": {
+"desc": "Inherent difficulty of computational problems",
+"extract": "In theoretical computer science and mathematics, computational complexity theory focuses on classifying computational problems according to their resource usage, and explores the relationships between these classifications. A computational problem is a task solved by a computer and is solvable by mechanical application of mathematical steps, such as an algorithm.",
+"title": "Computational complexity theory",
+"url": "https://en.wikipedia.org/wiki/Computational_complexity_theory"
 },
 "computational-theory-of-mind": {
 "desc": "Family of views in the philosophy of mind",
@@ -407,8 +446,20 @@
 "title": "Conservatism in the United States",
 "url": "https://en.wikipedia.org/wiki/Conservatism_in_the_United_States"
 },
+"constitutional-law": {
+"desc": "Law dealing with structure of a state",
+"extract": "Constitutional law is a body of law which defines the role, powers, and structure of different entities within a state, namely, the executive, the parliament or legislature, and the judiciary; as well as the basic rights of citizens and their relationship with their governments, and in federal countries such as the United States and Canada, the relationship between the central government and state, provincial, or territorial governments.",
+"title": "Constitutional law",
+"url": "https://en.wikipedia.org/wiki/Constitutional_law"
+},
 "conviction-integrity-unit": {
 "missing": true
+},
+"covid-19-pandemic": {
+"desc": "Pandemic caused by SARS-CoV-2",
+"extract": "The global COVID-19 pandemic, caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), began with an outbreak in Wuhan, China, in December 2019. It spread to other parts of Asia and then worldwide in early 2020. The World Health Organization (WHO) declared the outbreak a public health emergency of international concern (PHEIC) on 30 January 2020 and assessed it as having become a pandemic on 11 March. The WHO declared that the public health emergency caused by COVID-19 had ended in May 2023, while noting that COVID-19 continued to be a global health threat.",
+"title": "COVID-19 pandemic",
+"url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
 },
 "craft": {
 "desc": "Skill performed manually",
@@ -445,5 +496,20 @@
 "extract": "CUDA is a proprietary parallel computing platform and application programming interface (API) developed by Nvidia that allows software to use certain types of graphics processing units (GPUs) for accelerated general-purpose processing, significantly broadening their utility in artificial intelligence, scientific and high-performance computing. CUDA was created in 2004 and was officially released in 2007.",
 "title": "CUDA",
 "url": "https://en.wikipedia.org/wiki/CUDA"
+},
+"culture-and-mental-illness": {
+"missing": true
+},
+"cybercrime": {
+"desc": "Type of crime based in computer networks",
+"extract": "Cybercrime or computer crime encompasses a wide range of criminal activities that are carried out using digital devices and/or networks. It has been variously defined as \"a crime committed on a computer network, especially the Internet\". Cybercriminals may exploit vulnerabilities in computer systems and networks to gain unauthorized access, steal sensitive information, disrupt services, and cause financial or reputational harm to individuals, organizations, and governments.",
+"title": "Cybercrime",
+"url": "https://en.wikipedia.org/wiki/Cybercrime"
+},
+"cybersecurity": {
+"desc": "Protection of computer systems from information disclosure, theft or damage",
+"extract": "Computer security is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.",
+"title": "Computer security",
+"url": "https://en.wikipedia.org/wiki/Computer_security"
 }
 }
