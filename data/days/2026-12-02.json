@@ -1,272 +1,230 @@
 [
  {
-  "id": "d4367fbb3652",
-  "url": "https://www.argmin.net/p/cryptopocalypse",
-  "title": "Cryptopocalypse",
-  "headline": "Anthropic's recent cryptography 'bombshell' was a non-event fueled by irresponsible corporate communication",
-  "source": "argmin.net",
-  "topic": "ai",
-  "topic_name": "AI & Tech",
-  "words": 1072,
-  "minutes": 5,
-  "bullets": [
-   {
-    "point": "Anthropic\u2019s recent theoretical breakthrough in cryptography is practically irrelevant, requiring a quantum computer larger than the universe to execute.",
-    "detail": "The author characterizes the recent Anthropic research as a 'nothing result' that has been grossly misrepresented. The paper describes a 'galactic quasipolynomial-time' quantum algorithm targeting a specific post-quantum encryption scheme. In complexity theory, 'galactic' implies the algorithm would require more bits than there are atoms in the universe to function. Furthermore, the algorithm relies on the existence of a functional quantum computer, a technology that remains purely theoretical. Despite 32 years of research since Peter Shor\u2019s original work on integer factorization, engineers have yet to build a quantum computer capable of performing useful tasks, with current systems struggling to factor numbers as small as 15. Consequently, the claim that this research poses an immediate threat to global encryption systems is technically unfounded and ignores the fundamental limitations of both current hardware and the proposed algorithm's efficiency."
-   },
-   {
-    "point": "The author argues that AI companies are weaponizing information hazards and manufacturing panic to inflate their perceived importance and market influence.",
-    "detail": "The controversy began when Scott Aaronson, a quantum computing blogger, fueled a whisper campaign by claiming AI labs were sitting on 'bombshell' cryptography results. This led to widespread speculation, including rumors that 2048-bit RSA had been cracked, which were eventually endorsed by Elon Musk. The author contends that Anthropic intentionally allowed these rumors to circulate after presenting the papers at an MIT conference, despite the company's stated commitment to AI safety and the mitigation of infohazards. By failing to release the findings transparently on platforms like arXiv, Anthropic fostered unnecessary public anxiety. The author suggests this behavior is symptomatic of a broader trend where trillion-dollar corporations\u2014referred to as 'labs' to project a scientific veneer\u2014prioritize hype and market valuation over responsible communication, ultimately positioning these companies themselves as the primary threat to public safety."
-   },
-   {
-    "point": "The incident highlights a growing disconnect between theoretical computer science research and the sensationalist narratives pushed by modern AI corporations.",
-    "detail": "The author contrasts the actual, modest nature of the theoretical result with the 'breathless' media coverage, including reports from the Guardian. The piece notes that while Anthropic employees were generating drama around these four crypto papers, other significant mathematical milestones\u2014such as a proof of the Riemann Hypothesis\u2014were being shared on social media with far less fanfare. The author emphasizes that the industry's tendency to reward childish, attention-seeking behavior is dangerous given the immense power these corporations now wield. By framing the company's actions as a deliberate scare campaign, the author warns that the 'rationalist' community and AI labs are increasingly acting as bad actors. This episode serves as a case study in how corporate PR strategies can distort scientific discourse, turning minor theoretical developments into tools for market manipulation and social disruption."
-   }
-  ],
-  "room_line": "The Anthropic cryptography 'bombshell' was a masterclass in manufactured hype, involving a theoretical algorithm that would require a quantum computer larger than the universe to actually function.",
-  "tags": [
-   "Anthropic",
-   "Quantum computing",
-   "Cryptography",
-   "Scott Aaronson",
-   "RSA (algorithm)",
-   "Computational complexity theory"
-  ],
-  "ai": true,
-  "date": "2026-12-02",
-  "score": 8.0,
-  "image": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg",
-  "author": "Ben Recht"
- },
- {
-  "id": "f72ad6b332d5",
-  "url": "https://www.foreignaffairs.com/iran/irans-dispensable-leaders",
-  "title": "Iran\u2019s Dispensable Leaders",
-  "headline": "The Islamic Republic\u2019s Institutional Resilience Amidst Leadership Decapitation",
+  "id": "60853dd16506",
+  "url": "https://www.foreignaffairs.com/united-states/after-american-primacy",
+  "title": "After American Primacy",
+  "headline": "Foreign Affairs Essay Calls for Democrats to Abandon Primacy and End Forever Wars",
   "source": "Foreign Affairs",
   "topic": "world",
   "topic_name": "World & Politics",
-  "words": 2225,
-  "minutes": 10,
+  "words": 4994,
+  "minutes": 22,
   "bullets": [
    {
-    "point": "The Iranian regime\u2019s survival strategy relies on institutionalized power structures rather than individual leadership, allowing it to withstand the loss of top-tier officials.",
-    "detail": "The author argues that the Islamic Republic has successfully navigated previous leadership crises, such as the 1989 death of Ruhollah Khomeini and the 2020 killing of Qasem Soleimani, by relying on a web of institutions. Following Khomeini\u2019s death, his successor, Ali Khamenei, lacked the same charisma but solidified his control by creating the Supreme National Security Council and restructuring the armed forces. This created a unified Ministry of Defense and expanded the Islamic Revolutionary Guard Corps (IRGC), embedding the regime\u2019s power into the state\u2019s infrastructure. Even after the 2025-2026 assassinations of Ali Khamenei and other senior leaders, the regime\u2019s core apparatus remains functional. The author posits that these established systems, which define roles and responsibilities, allow the government to operate effectively even in the absence of clear, visible leadership, rendering the regime\u2019s survival independent of specific individuals."
+    "point": "The next Democratic platform must definitively end the war on terror by repealing outdated authorizations, restricting unauthorized military actions, and abolishing ICE.",
+    "detail": "To move past decades of interventionism, the author argues Democrats must repeal the 2001 Authorization for Use of Military Force (AUMF) that currently governs operations from North Africa to South Asia. Congress should mandate that any unauthorized presidential military deployment loses funding after 20 days. Beyond overseas operations, the strategy demands dismantling post-9/11 domestic security expansions: specifically abolishing Immigration and Customs Enforcement (ICE) to return immigration enforcement to the Department of Justice, and limiting the Department of Homeland Security (DHS) to protecting borders, infrastructure, and cyberspace. Additionally, the essay advocates ending \"maximum pressure\" sanctions on Iran, scaling back the overall U.S. military presence in the Middle East, and letting regional powers negotiate access through the Strait of Hormuz directly."
    },
    {
-    "point": "Adaptability in proxy management has proven critical to maintaining Iran\u2019s regional influence despite the loss of central architects like Soleimani.",
-    "detail": "When Qasem Soleimani was killed in 2020, many analysts predicted the collapse of Iran\u2019s 'axis of resistance.' However, his successor, Esmail Qaani, successfully adapted by shifting to a more decentralized management style. Qaani delegated more responsibility to local factions and focused resources on the most reliable partners, rather than attempting to maintain the same level of centralized control Soleimani had exercised. This transition made the network more sustainable and less costly for Tehran to maintain. The author notes that while some Iranian proxies have suffered during the current conflict, this is largely due to Israeli military operations against groups like Hezbollah, rather than a failure of Iran\u2019s leadership transition. By allowing proxies increased autonomy and focusing on effective factions, the regime has ensured that its regional power projection remains a persistent threat, even while the central government undergoes a chaotic leadership vacuum."
+    "point": "Democrats should enforce U.S. domestic law on foreign assistance to condition military aid to Israel and fully cooperate with the International Criminal Court.",
+    "detail": "The article asserts that the U.S. policy of maintaining \"no daylight\" with Israel must end by strictly enforcing Sections 502B and 620I of the Foreign Assistance Act alongside the Leahy Law. These statutes prohibit arms transfers to governments suspected of gross human rights violations or blocking civilian aid. Unless Israel reverses its policies in Gaza and the West Bank, U.S. military assistance and arms sales should be withheld, while illegal settlements face sanctions. To rebuild global consensus on international humanitarian law, the next Democratic administration should join key allies in recognizing a Palestinian state. Furthermore, Washington should roll back sanctions against the International Criminal Court (ICC), eliminate statutory bans on ICC cooperation, and execute court-issued arrest warrants for charged war criminals on U.S. soil, correcting past hypocrisies regarding selective ICC support."
    },
    {
-    "point": "The current leadership transition is complicated by wartime conditions, likely forcing the regime toward a more obscure and diffuse command structure.",
-    "detail": "The current transition is uniquely difficult because it involves replacing multiple senior figures\u2014including the supreme leader, the head of the IRGC, and the defense minister\u2014simultaneously during an active war. While the regime\u2019s institutions provide a foundation for stability, the author notes that decision-making has become messy, hindering the government's ability to negotiate or respond to international pressure. The uncertainty surrounding Mojtaba Khamenei, the presumed successor who has not been seen since the attack that killed his father, further complicates the situation. The author suggests that the regime will likely emerge from this period with a more diffuse or hidden command structure to prevent future decapitation strikes by the United States and Israel. While the regime is expected to persist, its future operations will likely be characterized by greater secrecy and a deliberate blurring of its leadership model to ensure long-term survival against external military campaigns."
+    "point": "Retaining U.S. credibility requires dismantling mass surveillance, balancing AI growth against local community concerns, and acknowledging that American hegemony has permanently ended.",
+    "detail": "The essay critiques the post-9/11 surveillance framework, warning that combining bulk data collection with artificial intelligence risks creating a mass surveillance state shared between tech companies and the federal government. While Washington remains credulous of Big Tech arguments that unchecked AI development is required to win a zero-sum race against China, local communities across the U.S. are increasingly rejecting data center expansion. The author argues that both Biden\u2019s continuation of primacy\u2014evidenced by a $95 billion foreign arms package\u2014and Trump's $1.5 trillion defense budget misread a domestic electorate weary of high costs, unregulated technology, and military overreach. Rather than attempting a \"renovation\" of outdated foreign policy consensus, Democrats must accept that the era of U.S. hegemony is over and restructure federal priorities around domestic needs and strict rule of law."
    }
   ],
-  "room_line": "The Iranian regime\u2019s durability isn't about the charisma of its leaders, but the institutionalized, decentralized power structures they built to survive exactly this kind of decapitation.",
+  "room_line": "The real test for a post-Trump Democratic foreign policy isn't just criticizing defense budgets, but whether the party will actually repeal the 2001 AUMF and enforce statutory limits like the Leahy Law on strategic partners.",
   "tags": [
-   "Islamic Republic of Iran",
-   "Ali Khamenei",
-   "Islamic Revolutionary Guard Corps",
-   "Qasem Soleimani",
-   "Esmail Qaani",
-   "Axis of resistance"
+   "Foreign Affairs (magazine)",
+   "Democratic Party (United States)",
+   "Authorization for Use of Military Force Against Terrorists",
+   "U.S. Immigration and Customs Enforcement",
+   "International Criminal Court",
+   "Leahy Law"
   ],
   "ai": true,
   "date": "2026-12-02",
-  "score": 8.0,
-  "image": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/social_share/public/images/2026/11/30/2026-11-04T091936Z_1815394941_RC2UGOA7H2J7_RTRMADP_3_IRAN-CRISIS-TEHRAN-US.JPG?itok=m-mavppg",
-  "author": "Ariane M Tabatabai; Madison Rinder"
+  "score": 8.9,
+  "image": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/social_share/public/images/2026/11/30/Rhodes.jpg?itok=HNdNyNjo",
+  "author": "Ben Rhodes"
  },
  {
-  "id": "8ee007f01884",
-  "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-  "title": "Opinion: Our new research shows there is a path out of distrust in public health",
-  "headline": "Research suggests path to rebuilding public health trust through transparency and institutional humility",
+  "id": "8f2efe2a4eca",
+  "url": "https://www.nature.com/articles/d41586-026-03881-8",
+  "title": "Preprints are surging: how will science deal with the deluge?",
+  "headline": "Biomedical preprints surge to record levels despite lingering debates over reliability and review",
+  "source": "Nature",
+  "topic": "science",
+  "topic_name": "Science & Medicine",
+  "words": 2032,
+  "minutes": 9,
+  "bullets": [
+   {
+    "point": "Preprint volume is surging past 900,000 papers annually, though adoption remains heavily skewed toward physical sciences over biomedical research.",
+    "detail": "Global preprint postings are projected to surpass 900,000 this year across major servers\u2014a 25% increase from last year and double the 2022 total. Preprints now represent over 10% of all published manuscripts. However, enthusiasm varies dramatically by field. Around 65% of surveyed physicists and astronomers plan to post preprints, compared to less than 10% of medical researchers and roughly 20% of life-science scientists. Lower biomedical adoption stems from concerns over publishing unvetted data, potential misinformation, and societal risks, whereas physics papers on servers like arXiv often undergo internal collaboration checks prior to posting. Furthermore, while arXiv growth remains strong, biomedical servers like bioRxiv and medRxiv have seen flatter growth trajectories following their initial COVID-19 pandemic surge."
+   },
+   {
+    "point": "A large-scale analysis indicates that central claims in biomedical preprints rarely change drastically after peer review, usually becoming slightly more cautious.",
+    "detail": "University of Southern California neuroscientist Ruslan Rust used artificial intelligence to evaluate roughly 73,000 biomedical preprints alongside their ultimate peer-reviewed journal versions. Rust found that primary claims in abstracts were substantially revised in only 10% of paired papers, while 50% underwent minor wording changes. When conclusions did shift, authors typically phrased their claims more conservatively in the final publication. Metascience researchers note that while these findings suggest preprints provide a relatively stable early preview of research, caveats exist. Abstract text may mask nuanced data changes, and 20% of bioRxiv and medRxiv preprints are never published in journals. Moreover, experts like openRxiv's Richard Sever argue that preprints remain reliable precisely because authors still prepare them under the expectation of eventual journal peer review."
+   },
+   {
+    "point": "Scientific funders and institutions are pushing a publish-review-curate ecosystem to address rising journal costs and peer-review bottlenecks.",
+    "detail": "Major research organizations, including the Howard Hughes Medical Institute (HHMI), are mandating that funded scientists post preprints and update them post-review. HHMI backs a publish, review, curate framework where manuscripts are publicly posted first, reviewed in the open, and subsequently curated into subject collections. In the Netherlands, university leaders are exploring preprint repositories as alternatives to standard publishing to counter escalating journal fees. Meanwhile, concerns over unvetted research\u2014heightened during COVID-19 by retracted preprints claiming HIV similarities in SARS-CoV-2\u2014have led platforms like medRxiv to institute stricter human moderation regarding ethical approvals, funding disclosures, and potential conspiracy theories. Critics like publishing consultant Kent Anderson warn of societal risks and version confusion, while defenders emphasize that community screening and server moderation effectively mitigate bad science."
+   }
+  ],
+  "room_line": "The data shows preprint claims hold up remarkably well into peer review, but that stability relies heavily on the fact that authors still expect their work to be scrutinized by journals.",
+  "tags": [
+   "Preprint",
+   "Peer review",
+   "Howard Hughes Medical Institute",
+   "bioRxiv",
+   "Metascience"
+  ],
+  "ai": true,
+  "date": "2026-12-02",
+  "score": 8.8,
+  "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03881-8/d41586-026-03881-8_54010906.jpg",
+  "author": "Else; Holly"
+ },
+ {
+  "id": "a4c73c791b20",
+  "url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
+  "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
+  "headline": "US lost measles elimination status, prompting debate over tightening school vaccine exemptions",
   "source": "STAT",
   "topic": "science",
   "topic_name": "Science & Medicine",
-  "words": 1091,
-  "minutes": 5,
-  "bullets": [
-   {
-    "point": "Public health trust is best restored through radical transparency, independent scientific review, and concrete commitments to avoid past mistakes like prolonged school closures.",
-    "detail": "Polling by Patrick Ruffini and J. Stephen Morrison indicates that the traditional FDA approval process ranks lower in building public trust than long-term safety studies (79%), public access to raw data (79%), and independent review by non-government scientists (67%). The authors argue that the public health establishment\u2019s past projection of false certainty and dismissal of dissenting voices eroded credibility. To regain standing, officials must adopt a posture of humility. Their research found that a majority of voters across party lines\u2014including 64% of Republicans\u2014reported increased trust when presented with statements acknowledging specific pandemic-era errors, such as keeping school closures in place too long. Furthermore, trust levels rose to 69% among Republicans when officials provided concrete, binding commitments for future crises, such as ruling out federal employment vaccine mandates and explicitly creating space for scientific disagreement, rather than relying on the vague, often polarizing mantra of 'trust the science.'"
-   },
-   {
-    "point": "A significant segment of the population has shifted toward skepticism of pharmaceutical companies and medical guidance, necessitating a shift in how public health is communicated.",
-    "detail": "The authors identify a sobering reality: approximately one in five voters has largely abandoned the traditional public health compact. This distrust is not merely a result of disinformation but is described by these voters as a rational response to perceived institutional overreach and the censorship of dissenting views. This skepticism has expanded beyond Covid-19 to impact broader medical guidance, including historically accepted flu and measles vaccines. The elevation of figures like Robert F. Kennedy Jr. to high-level health positions has further solidified this divide. The authors caution that while the most hardened skeptics may be unreachable, the 'silent majority' of conservatives\u2014those who are currently influenced by the loudest voices in the room\u2014remain a critical target for engagement. Rebuilding this relationship requires a sustained, long-term commitment to transparency rather than expecting immediate results, as the wounds from pandemic-era policies remain raw for many voters."
-   },
-   {
-    "point": "Global health security initiatives gain bipartisan support when framed as specific, tangible protections for American safety rather than abstract moral imperatives.",
-    "detail": "Despite domestic political fissures, the research suggests that a bipartisan consensus remains achievable regarding global health security. The authors observe that Americans are naturally skeptical of broad, moralizing appeals for international aid, especially when domestic needs are unmet. However, when global health work is communicated through the lens of national security\u2014specifically focusing on disease surveillance, the maintenance of overseas laboratories, and the development of frontline diagnostic tools to contain outbreaks before they reach U.S. borders\u2014support becomes overwhelming. This pragmatic approach shifts the conversation from abstract global commitments to concrete benefits for the average American. By focusing on these specific, security-oriented programs, public health leaders can maintain a functional, bipartisan foundation for international health cooperation, even while the broader domestic landscape remains characterized by significant distrust and a need for institutional reckoning following the pandemic."
-   }
-  ],
-  "room_line": "The data suggests that the public health establishment's path to recovery isn't more messaging, but a fundamental shift toward institutional humility and radical data transparency.",
-  "tags": [
-   "Public health",
-   "COVID-19 pandemic",
-   "Vaccine hesitancy",
-   "Food and Drug Administration",
-   "Robert F. Kennedy Jr",
-   "Public trust"
-  ],
-  "ai": true,
-  "date": "2026-12-02",
-  "score": 8.0,
-  "image": "https://www.statnews.com/wp-content/uploads/2026/11/AdobeStock_2228095549-1024x576.jpeg",
-  "author": "Patrick Ruffini; J Stephen Morrison"
- },
- {
-  "id": "61444d911f5b",
-  "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-  "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-  "headline": "Claude's 5-minute prompt cache TTL significantly inflates coding agent costs compared to GPT",
-  "source": "requesty.ai",
-  "topic": "ai",
-  "topic_name": "AI & Tech",
-  "words": 2660,
-  "minutes": 12,
-  "bullets": [
-   {
-    "point": "Claude's short 5-minute cache expiration causes massive, avoidable billing spikes during standard developer workflows.",
-    "detail": "Analysis of 30 days of coding-agent traffic reveals that Claude models lose 23.1% of their total bill to cache rebuilds after pauses, compared to 9.3% for GPT models. The disparity is driven by Claude's 5-minute Time-To-Live (TTL) versus GPT's 30-minute window. For breaks between 5 and 30 minutes, Claude loses 15.2% of its bill, while GPT loses only 0.8%. On a 210,000-token Claude Opus 5.5 session, an 8-minute break triggers a cache write costing $1.05, whereas a warm read would have cost only $0.04. This creates a 34x cost gap for identical work, as Claude models frequently evict the cache during common human interruptions like reading diffs or grabbing coffee, forcing a full-prefix rewrite at 1.25x the standard input price."
-   },
-   {
-    "point": "Adaptive keep-alive pings can mitigate Claude's cache expiration, reducing coding bills by approximately 8-9%.",
-    "detail": "To circumvent the 5-minute cliff, developers can implement an adaptive keep-alive strategy by sending a dummy request with 'max_tokens: 0' after 4.5 minutes of inactivity. This resets the TTL without incurring output token costs. Live testing across Anthropic API, Bedrock, and Vertex confirmed that this technique maintains cache warmth past 13.5 minutes. However, this approach has limitations: it is incompatible with thinking models, structured outputs, or forced tool choices. Furthermore, the strategy must be carefully managed to avoid excessive ping costs; the authors suggest capping pings based on turn depth to maximize efficiency. While this closes over half of the 14-point cost gap between Claude and GPT, it remains a workaround for a fundamental architectural difference in how providers manage session state."
-   },
-   {
-    "point": "The 1-hour cache option for Claude is often economically inefficient due to its 2.0x upfront write penalty.",
-    "detail": "While Anthropic offers a 1-hour cache option, it requires a 2.0x write fee, which is significantly higher than the standard 1.25x rate. Data shows that 87% to 89% of sessions end up paying more when this option is enabled from the start. Mid-session switches are even more problematic; attempting to upgrade a warm 5-minute cache to 1 hour on the Anthropic API or Vertex often results in a 0-token read followed by a full rewrite at the 2.0x rate. The authors advise that if 1-hour caching is necessary, it should only be applied to static tools or system prompts from the first turn, or switched cold after a 5-minute miss. Relying on the default 5-minute window without active management leads to compounding costs that disproportionately affect long-running, complex coding sessions."
-   }
-  ],
-  "room_line": "The real cost of AI coding agents isn't just the token price, but the hidden 'pause tax' created by aggressive cache TTLs.",
-  "tags": [
-   "Anthropic",
-   "OpenAI",
-   "Prompt engineering",
-   "Cloud computing",
-   "Software engineering"
-  ],
-  "ai": true,
-  "date": "2026-12-02",
-  "score": 7.0,
-  "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
-  "author": "Daniel Van den Berghe"
- },
- {
-  "id": "de1245828f15",
-  "url": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties",
-  "title": "New Evidence Shows Donald Trump Jr.\u2019s Wedding Benefactor Works Closely With Russia\u2019s Security Services",
-  "headline": "ProPublica Report Links Trump Jr.'s Wedding Benefactor to Russian Security Services",
-  "source": "ProPublica",
-  "topic": "world",
-  "topic_name": "World & Politics",
-  "words": 2443,
+  "words": 2626,
   "minutes": 11,
   "bullets": [
    {
-    "point": "Umar Kremlev, who financed Donald Trump Jr.'s wedding, has extensive, documented ties to Russian intelligence and the Kremlin's military apparatus.",
-    "detail": "ProPublica reports that Kremlev, a former associate of the Night Wolves motorcycle gang, was awarded a secret medal by the Russian Ministry of Defense for his role in the 2014 annexation of Crimea. Evidence suggests he functions as a proxy for Russian security services, evidenced by his recent inclusion in high-level diplomatic meetings between Vladimir Putin and Xi Jinping in China. Despite his claims of being a private businessman, Kremlev\u2019s business empire\u2014including a private security firm called Rubezh\u2014is deeply integrated with the Russian military-industrial complex. Rubezh actively recruits combat veterans and drone pilots for operations in occupied Ukrainian territories, while other affiliated organizations provide combat gear and vehicles to the front lines. Experts characterize his career trajectory as a textbook example of an individual activated by Russian security agencies to serve state interests, noting that his access to top-tier government officials is typically reserved for the state's most trusted partners."
+    "point": "The U.S. lost its measles elimination status after recording over 6,000 cases, driven by rising non-medical vaccine exemptions across public school districts.",
+    "detail": "After achieving measles elimination in 2000 following a 33-year public health campaign, the Pan American Health Organization formally recertified that the U.S. has lost that status. The country reported more than 6,000 cases\u2014its worst outbreak since 1991. The surge is heavily concentrated in states with high non-medical exemption rates. Epidemiologists note that measles requires a 95% population vaccination threshold to maintain herd immunity, compared to roughly 80% for diseases like polio or rubella, because the airborne virus infects 90% of susceptible individuals exposed to it. Between 2019 and 2025, the number of states with non-medical exemption rates above 5% expanded from eight to 21. Epicenters like Pennsylvania and South Carolina have seen exemption rates double in recent years, leading to severe localized outbreaks in counties where religious opt-outs exceed 11% among kindergarteners."
    },
    {
-    "point": "Kremlev\u2019s organizations are implicated in the controversial relocation of Ukrainian children and the promotion of paramilitary training for Russian youth.",
-    "detail": "Beyond military logistics, Kremlev is linked to the nonprofit 'Healthy Fatherland,' led by his sister-in-law. The organization is under sanction by the Ukrainian government, which alleges it facilitates the forced relocation and indoctrination of Ukrainian children from occupied territories to camps like Artek\u2014an initiative the International Criminal Court has scrutinized as a potential war crime. Domestically, Healthy Fatherland conducts 'patriotic education' programs that include training Russian children to assemble Kalashnikov rifles and operate drones. The group shares an address and operational resources with Kremlev\u2019s other business entities, further blurring the lines between his private commercial interests and state-sponsored propaganda efforts. While Kremlev\u2019s press office maintains that his activities are philanthropic and humanitarian, the group\u2019s public collaboration with the Russian Ministry of Defense and its involvement in the transfer of minors from occupied zones suggest a direct role in the state's broader information and demographic warfare strategies."
+    "point": "States banning non-medical exemptions saw measurable gains in immunization rates and avoided major outbreaks, though enforcement challenges and legal appeals persist.",
+    "detail": "Five states\u2014California, New York, Maine, Connecticut, and West Virginia\u2014currently prohibit non-medical school vaccine exemptions, and these jurisdictions have remained largely protected from the national resurgence. For example, California reported just 60 measles cases compared to over 500 in neighboring Utah, which has less than one-tenth of California's population. Following the 2015 Disneyland outbreak, California eliminated non-medical exemptions, bringing kindergarten non-medical opt-outs down from 2.5% to 0.1%. A 2025 study found that banning non-medical exemptions increased kindergarten vaccination rates by two to four percentage points within three years. However, compliance issues remain; hundreds of private schools in California failed to report data, and New York faces ongoing legal resistance and Supreme Court appeals from Amish parochial schools fined for non-compliance."
    },
    {
-    "point": "The relationship between Trump Jr. and Kremlev has triggered calls for a formal congressional investigation into potential foreign intelligence infiltration.",
-    "detail": "The financial connection between the two men, specifically Kremlev\u2019s funding of Trump Jr.\u2019s Bahamas wedding, has drawn significant scrutiny from U.S. lawmakers. Incoming House oversight committee chair Rep. Robert Garcia has identified the investigation of this relationship as a top priority, citing concerns over potential foreign intelligence infiltration of the President\u2019s family. The U.S. government has previously demonstrated wariness toward Kremlev, denying him entry visas on at least two occasions, including a recent block on his attendance at a Miami boxing event. Although Trump Jr. and his father have defended the wedding gift as a gesture of friendship, the lack of transparency regarding repayment and the timing of the relationship\u2014coinciding with shifting U.S. policy toward the war in Ukraine\u2014have fueled bipartisan calls for a deeper probe. The situation remains a focal point for intelligence experts who view the proximity of a Russian-linked oligarch to the President\u2019s inner circle as a significant counterintelligence vulnerability."
+    "point": "Advocates fear pushing for tighter state mandates will further energize the medical freedom movement and worsen vaccine hesitancy nationwide.",
+    "detail": "Despite formal support for ending non-medical exemptions from the American Medical Association and the American Academy of Pediatrics, advocacy groups like American Families for Vaccines are tempering legislative pushback. Public health strategists warn that aggressive mandate battles can backfire by transforming fringe anti-vaccine rhetoric into a mainstream 'medical freedom' political movement. Following legislative fights in Texas and California, anti-vaccine groups aligned with conservative political caucuses, shifting arguments from safety concerns to personal rights. Between 2025 and 2026, lawmakers introduced over 80 state bills aimed at weakening vaccine rules. Bioethicists and advocates note that while tighter laws improve population-level statistics, aggressive mandate pushes risk expanding vaccine distrust and creating stronger opposition across state legislatures."
    }
   ],
-  "room_line": "The ProPublica investigation into Umar Kremlev highlights a significant counterintelligence concern regarding the intersection of private business interests and Russian state-sponsored paramilitary operations.",
+  "room_line": "While tightening non-medical exemptions measurably boosts vaccination rates, public health groups are hesitant to push state mandates right now because doing so risks fueling political backlash.",
   "tags": [
-   "Donald Trump Jr",
-   "Umar Kremlev",
-   "Vladimir Putin",
-   "Night Wolves",
-   "Russian invasion of Ukraine",
-   "ProPublica"
+   "Measles",
+   "Vaccine mandate",
+   "Pan American Health Organization",
+   "Herd immunity",
+   "Disneyland measles outbreak"
   ],
   "ai": true,
   "date": "2026-12-02",
-  "score": 7.0,
-  "image": "https://www.propublica.org/wp-content/uploads/2026/12/Kremlev3.png?w=1746",
-  "author": "Joshua Kaplan; Brett Murphy; Justin Elliott; Alex Mierjeski"
+  "score": 8.5,
+  "image": "https://www.statnews.com/wp-content/uploads/2026/11/nick-vaccine2-1024x576.jpg",
+  "author": "Nicholas Florko"
  },
  {
-  "id": "b84467ee8412",
-  "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
-  "title": "Opinion: Doctors in training have to get out of the classroom and into the living room",
-  "headline": "Hackensack Meridian School of Medicine promotes longitudinal community-engaged medical education",
-  "source": "STAT",
-  "topic": "science",
-  "topic_name": "Science & Medicine",
-  "words": 1137,
-  "minutes": 5,
+  "id": "78d38fedb2fd",
+  "url": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
+  "title": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They\u2019re Wrong.",
+  "headline": "Kratom Industry Lobbyists Attack Autopsy Science to Block State-Level Substance Bans",
+  "source": "ProPublica",
+  "topic": "world",
+  "topic_name": "World & Politics",
+  "words": 3451,
+  "minutes": 15,
   "bullets": [
    {
-    "point": "Community-Engaged Medical Education (CEME) integrates social determinants of health directly into the core curriculum through long-term, mandatory partnerships with local families.",
-    "detail": "The Hackensack Meridian School of Medicine utilizes a program called 'The Human Dimension,' where every student is required to engage with underserved families in New Jersey for the first three years of their training. Unlike traditional, short-term volunteer rotations, this model emphasizes longitudinal relationships with 'Voices Program' (VP) participants. Students visit homes to address logistical barriers, health literacy, and social determinants of health, such as food insecurity or mobility issues. By moving beyond the classroom, the school aims to foster cultural humility and a proactive approach to patient wellness. The institution currently partners with nearly 800 families and 150 community groups, arguing that this model transforms students into physicians who understand the day-to-day realities of their patients' lives, ultimately leading to better health outcomes through prevention rather than just reactive clinical treatment."
+    "point": "The kratom industry is deploying tobacco- and opioid-style corporate tactics to discredit coroners and block state-level bans on its products.",
+    "detail": "To combat mounting evidence of kratom-related harm and prevent state prohibition, the American Kratom Association (AKA) is waging a systematic campaign to challenge postmortem toxicology reports and medical examiner findings. The industry strategy mirrors tactics pioneered by tobacco and opioid companies: questioning emerging safety research and undermining official cause-of-death determinations. In state legislatures such as Idaho, Tennessee, Rhode Island, and New Jersey, as well as before congressional staffers in Washington, D.C., AKA-affiliated consultants argue that coroners perform incomplete investigations or miss underlying conditions. The CDC reported over 5,200 kratom-involved overdose deaths between 2020 and 2024. While the FDA has not approved kratom, products remain widely accessible in convenience stores and vape shops, marketed as wellness supplements and opioid alternatives despite risks including addiction, liver damage, and seizures."
    },
    {
-    "point": "Institutionalizing CEME requires significant cultural shifts, dedicated faculty support, and new assessment frameworks to evaluate non-traditional competencies like cultural humility.",
-    "detail": "Dean Jeffrey Boscamp acknowledges that shifting away from centuries of medical education tradition is complex. Successfully implementing CEME requires more than just 'parachuting' students into communities; it demands a dedicated interprofessional team of faculty and staff to manage long-term partnerships. Because these programs focus on human-centric outcomes rather than just clinical diagnostics, schools must develop new ways to grade students on metrics like cultural humility and community health engagement. Boscamp emphasizes that this is not an optional add-on but a foundational element that requires institutional commitment to flexibility, as the curriculum must adapt to the evolving needs of the community. The school is currently working with the American Association of Medical Colleges (AAMC) to conduct a national survey to determine the prevalence and efficacy of these community-integrated models across other medical institutions."
+    "point": "Lobbyists target individual death investigations to cast doubt on coroner findings during legislative debates, successfully thwarting local product prohibitions.",
+    "detail": "In Bonneville County, Idaho, coroner Shante Sanchez determined that 23-year-old Kielee Rustici died of accidental mitragynine intoxication based on toxicology screens showing high levels of kratom's primary alkaloid. During legislative hearings on a proposed kratom ban, AKA consultants publicly criticized Sanchez's methodology, claiming she failed to conduct a detailed scene examination or review complete medical records\u2014allegations Sanchez firmly denied, noting public records requests had excluded confidential medical files. Despite her defense, Idaho lawmakers rejected the ban. In Ohio, a 2022 lawsuit backed by the AKA forced a coroner to amend a death certificate from mitragynine intoxication to \"undetermined\" to settle litigation, a result the AKA later cited in Rhode Island to successfully advocate for overturning a decade-old kratom prohibition."
    },
    {
-    "point": "The CEME model is gaining international traction as a strategy to address systemic health disparities and improve the future of medical training.",
-    "detail": "The movement toward community-integrated medical education is expanding beyond New Jersey. The Hackensack Meridian School of Medicine recently participated in an AAMC webinar titled 'Community-Engaged Medical Education That Works,' highlighting that strategies and benefits of this approach are consistent across various regions. Furthermore, the model has garnered international interest; educators presented their findings at the 2024 annual conference of AMEE (The International Association for Health Professions Education) in Vienna. The receptivity from global medical educators suggests a growing consensus that traditional classroom-based learning is insufficient for 21st-century medicine. By focusing on the 'human dimension' of care, these institutions aim to create a global standard where doctors are trained to address the root causes of disease within the home and community environment, rather than viewing medical education as an isolated academic endeavor."
+    "point": "Forensic toxicologists and chief medical examiners defend their methodology, warning that industry deflection undermines public health data and rigorous scientific standards.",
+    "detail": "Medical examiners and toxicologists strongly dispute the industry's allegations of faulty autopsies. Ljubisa Dragovic, chief medical examiner in Oakland County, Michigan, characterized the industry's strategy as an effort to criticize truth when it proves inconvenient for promoters, emphasizing that autopsies undergo strict scrutiny. Donna Papsun, a certified forensic toxicologist at NMS Labs who has authored multiple papers on kratom toxicology, stated that death investigations following established protocols reach sound conclusions. Papsun noted that instead of addressing real scientific data gaps surrounding kratom's active compounds, industry representatives rely on deflection and misinformation to discredit scientists. Though the AKA supports banning highly concentrated derivatives like 7-hydroxymitragynine (7-OH), toxicologists emphasize that standard forensic screenings accurately identify lethal mitragynine levels when protocols are properly followed."
    }
   ],
-  "room_line": "The shift toward longitudinal community-engaged education suggests that medical schools are finally prioritizing social determinants of health as a core clinical competency rather than an elective.",
+  "room_line": "The kratom industry is borrowing the tobacco playbook\u2014attacking postmortem toxicology and coroner methodologies in state capitals to defeat regulatory bans before scientific consensus fully takes hold.",
   "tags": [
-   "Medical education",
-   "Social determinants of health",
-   "Hackensack Meridian School of Medicine",
-   "Association of American Medical Colleges",
-   "Community health"
+   "Kratom",
+   "ProPublica",
+   "American Kratom Association",
+   "Mitragynine",
+   "Forensic pathology"
   ],
   "ai": true,
   "date": "2026-12-02",
-  "score": 7.0,
-  "image": "https://www.statnews.com/wp-content/uploads/2026/11/AdobeStock_617682221-1024x576.jpeg",
-  "author": "Jeffrey Boscamp"
+  "score": 8.3,
+  "image": "https://www.propublica.org/wp-content/uploads/2026/11/kratom_follow-up_illustrtaion_v2-1.jpg?resize=2000,1050",
+  "author": "Anjeanette Damon"
  },
  {
-  "id": "7b6f2a29c64e",
-  "url": "https://www.theatlantic.com/podcasts/2026/12/how-congress-can-check-the-courts/689560/?utm_source=feed",
-  "title": "How Congress Can Check the Courts",
-  "headline": "Harvard Law scholars argue Congress can challenge Supreme Court dominance over constitutional interpretation",
-  "source": "The Atlantic",
-  "topic": "longform",
-  "topic_name": "Longform & Ideas",
-  "words": 6097,
-  "minutes": 27,
+  "id": "e6a98f85383e",
+  "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+  "title": "Warren Buffett has died",
+  "headline": "Warren Buffett dies at 96, leaving a $1.2 trillion legacy at Berkshire Hathaway",
+  "source": "cnbc.com",
+  "topic": "ai",
+  "topic_name": "AI & Tech",
+  "words": 2611,
+  "minutes": 11,
   "bullets": [
    {
-    "point": "Congress possesses historical and constitutional tools to reassert its authority and challenge the Supreme Court's claim of finality.",
-    "detail": "Nikolas Bowie and Daphna Renan argue that the Court\u2019s current 'supremacy' is not explicitly stated in the Constitution but is a result of historical acquiescence. They point to the Reconstruction era as a precedent, where Congress actively debated and utilized mechanisms to protect its legislative agenda from judicial interference. These tools include requiring supermajorities of justices to invalidate federal statutes, designating specific legislative matters as 'political questions' beyond judicial review, and using jurisdictional stripping to prevent the Court from ruling on the constitutionality of landmark laws. By adopting these strategies, Congress could theoretically defend its own interpretations of the Constitution, effectively pushing back against a Court that has systematically expanded executive power and restricted legislative efforts to regulate areas like campaign finance and administrative agency independence."
+    "point": "Warren Buffett has died at age 96, leaving behind a $1.2 trillion conglomerate managed by successor Greg Abel and chairman Howard Buffett.",
+    "detail": "Warren Buffett led Berkshire Hathaway for over six decades, generating a nearly 20% compounded annual return that almost doubled the S&P 500. Under his leadership, Berkshire grew from a struggling textile manufacturer acquired in 1962 into the first non-technology company to surpass a $1 trillion market capitalization, closing recently at $1.2 trillion. Buffett amassed a personal fortune of roughly $160 billion while investing in a vast array of industries, including insurance, railroads, banks, energy, media, and consumer brands like Coca-Cola. He stepped down as CEO at the end of 2025, handing operational control to Greg Abel, who previously served as vice chairman of noninsurance operations. In September of the following year, Buffett transitioned to chairman emeritus, while his son Howard Buffett assumed the role of chairman. Abel praised Buffett as the greatest investor of all time who never stopped learning and teaching, noting his ability to explain simple investment principles in a homespun manner that transformed how the public understood capital markets."
    },
    {
-    "point": "The current Supreme Court has systematically limited Congress's ability to regulate presidential power and address political corruption.",
-    "detail": "According to Bowie and Renan, the Court has consistently undermined legislative attempts to address modern governance issues. For instance, the decision in Citizens United invalidated long-standing congressional efforts to curb the influence of wealth in politics. Similarly, the Court has restricted Congress's ability to check the executive branch, such as by declaring the 'legislative veto' unconstitutional\u2014a tool Congress previously used to oversee delegated powers in war and emergency contexts. The authors note that the Court has also granted the president broad immunity and the authority to remove heads of independent federal agencies, effectively creating a 'monarchical presidency.' They argue that without a fundamental shift in how Congress exercises its constitutional role, any legislative attempt to reform these areas will likely be struck down by the Court, leaving the legislature unable to address pressing national concerns."
+    "point": "Mentored by Benjamin Graham, Buffett pivoted from buying cheap securities to holding quality businesses permanently after partnering with Charlie Munger.",
+    "detail": "Buffett's core investment framework was forged at Columbia University under Benjamin Graham, author of \"The Intelligent Investor,\" who taught him to treat stocks as partial ownership of businesses rather than ticker symbols. Early on, Buffett practiced Graham's value strategy of buying underpriced securities and liquidating or selling them for short-term gains, a method he famously compared to picking up a discarded cigar butt for one last free puff. However, after meeting California lawyer Charlie Munger in 1959, his philosophy fundamentally evolved. Munger convinced Buffett to pivot toward buying excellent companies at fair prices and holding them long-term. Their 1972 acquisition of See's Candies for $25 million\u2014which later produced over $2 billion in pretax earnings\u2014served as a landmark turning point for Berkshire's strategy. Together, Buffett and Munger maintained an argument-free 62-year partnership until Munger's death in November 2023. Buffett became a world-renowned advocate for patient buy-and-hold investing, famously asserting that short-term market timing was unimportant compared to holding productive businesses over multi-decade horizons."
    },
    {
-    "point": "Reasserting legislative power requires a shift in political culture toward a more democratic form of constitutionalism.",
-    "detail": "Bowie and Renan suggest that the American public and elected officials have become accustomed to the idea that the Supreme Court is the sole arbiter of constitutional meaning. They argue that this perception must change if Congress is to function effectively as an equal branch of government. Drawing on the example of the anti-slavery movement, the authors highlight how abolitionists and the Republican Party of the 1850s rejected the Court's interpretation in Dred Scott, asserting that Congress had the authority to interpret the Constitution to align with republican principles. They contend that today\u2019s Congress must similarly embrace its responsibility to advance an alternative vision of the Constitution through federal law. This project, while described as revolutionary, is presented as a necessary evolution to prevent the Court from exercising totalizing control over the American political system."
+    "point": "Buffett donated over $60 billion during his lifetime and planned to distribute his remaining wealth to family-linked foundations by 2034.",
+    "detail": "Beyond his corporate success, Buffett committed 99% of his fortune to philanthropic causes, donating more than $60 billion after pledging his wealth in 2006. In 2010, alongside Bill and Melinda Gates, he co-founded The Giving Pledge to urge the ultra-wealthy to donate most of their fortunes. Over the decades, the Gates Foundation served as the single largest recipient of his contributions, receiving more than $47 billion in Berkshire stock. However, in July 2026, Buffett announced plans to accelerate his giving by distributing all remaining Berkshire wealth by 2034 directly to four family-linked foundations, excluding the Gates Foundation from his annual gifts while denying rumors that Bill Gates' link to Jeffrey Epstein caused the shift. Buffett raised money creatively through annual ukulele performances and his famous annual charity lunch auctions, which concluded in 2022 with a record $19 million bid. His personal living habits remained remarkably modest throughout his life; he resided in the same Omaha home bought in 1958 for $31,500 and drove himself to the office daily."
    }
   ],
-  "room_line": "Bowie and Renan\u2019s argument is that we\u2019ve mistaken judicial supremacy for constitutional necessity, and that Congress has the tools\u2014like jurisdictional stripping\u2014to reclaim its role as a co-equal interpreter of the Constitution.",
+  "room_line": "Buffett's real legacy isn't just compounding capital at nearly 20% for six decades, but demonstrating how a disciplined buy-and-hold strategy built on corporate fundamentals outlasts short-term market noise.",
   "tags": [
-   "Supreme Court of the United States",
-   "United States Congress",
-   "Constitutional law",
-   "Separation of powers in the United States",
-   "Nikolas Bowie",
-   "Daphna Renan"
+   "Warren Buffett",
+   "Berkshire Hathaway",
+   "Charlie Munger",
+   "Greg Abel",
+   "The Giving Pledge"
   ],
   "ai": true,
   "date": "2026-12-02",
-  "score": 9.0,
+  "score": 5.8,
+  "image": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080",
+  "author": "Marty Steinberg; Martin Steinberg"
+ },
+ {
+  "id": "39836442270c",
+  "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+  "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+  "headline": "Frontier AI Labs Renew Calls for Government Regulation as Model Capabilities Advance",
+  "source": "Axios",
+  "topic": "business",
+  "topic_name": "Business & Economy",
+  "words": 636,
+  "minutes": 3,
+  "bullets": [
+   {
+    "point": "Leaders from Anthropic, OpenAI, DeepMind, and Microsoft are urging governments to enact mandatory AI regulations and enforceable limits on frontier models.",
+    "detail": "On the fourth anniversary of ChatGPT, major AI developers coordinated public calls for government oversight. Anthropic CEO Dario Amodei released an essay proposing mandatory risk assessments, independent audits, embedded evaluators, and a mandatory 60- to 90-day pause before deploying a new model to train its successor. Amodei asserted that universal compliance requires federal law, suggesting the government hold authority to block training or releases. OpenAI co-founders Sam Altman and Greg Brockman similarly advocated for shared limits on superintelligence relative to human capabilities, warning that systems beyond human understanding could fall beyond human control. Google DeepMind\u2019s Demis Hassabis supported U.K. Prime Minister Andy Burnham\u2019s call for a global pact ensuring human control over AI, while Microsoft AI CEO Mustafa Suleyman stated there is no viable path forward without regulation. Despite earlier voluntary White House agreements to self-police, labs claim self-regulation is insufficient as models rapidly advance."
+   },
+   {
+    "point": "Critics argue that sweeping regulatory mandates favor dominant tech giants while disproportionately harming smaller startups and open custom enterprise models.",
+    "detail": "Opposition to mandatory federal oversight centers on the burden it places on smaller industry players. David Sacks, co-chair of the President\u2019s Council of Advisors on Science and Technology, characterized Amodei\u2019s proposal as classic regulatory capture. Sacks contended that mandatory risk assessments, audits, and delayed release schedules represent fixed compliance costs that massive labs can easily absorb across a single frontier model family. However, Sacks argued that such requirements are unworkable for the long tail of small, custom models proliferating throughout enterprises. In response, AI safety advocates maintain that smaller, downloadable systems present significant risks precisely because they can be customized without standard guardrails. Meanwhile, internal reporting indicates growing anxiety within the labs themselves; staff at OpenAI and Anthropic reportedly believe their most powerful unreleased models cannot be safely deployed, prompting Anthropic to delay pre-training its next model by six weeks."
+   },
+   {
+    "point": "Anthropic revealed an unreleased Claude model discovered a novel mathematical attack on encryption standards, prompting an emergency cybersecurity review group.",
+    "detail": "Providing a concrete example of frontier model risks, Anthropic disclosed that an unreleased internal version of Claude identified a novel mathematical attack against upcoming encryption standards designed to safeguard digital privacy. Although domain experts noted that executing the attack currently requires impractical amounts of computational power, the theoretical breakthrough alarmed cryptographers. The discovery led directly to the formation of an emergency Cryptography Incident Review Group (CIRG) to assess the implications. The incident underscores growing internal concerns at frontier labs, where employees increasingly report that advanced capabilities are emerging faster than safety protocols can adapt. Reports indicate some staff at OpenAI and Anthropic have advocated for halting model training altogether. Combined with Anthropic's disclosure that it pushed back its release schedule for frontier models, the encryption vulnerability highlights why executives argue self-policing is no longer adequate to manage dual-use risks."
+   }
+  ],
+  "room_line": "The debate over AI oversight has shifted from vague existential fears to a direct clash between frontier labs asking for mandatory cooling-off periods and critics warning of regulatory capture.",
+  "tags": [
+   "Anthropic",
+   "OpenAI",
+   "Dario Amodei",
+   "Sam Altman",
+   "Regulatory capture"
+  ],
+  "ai": true,
+  "date": "2026-12-02",
+  "score": 6.4,
   "image": "",
   "author": ""
  },
@@ -274,7 +232,7 @@
   "id": "0a2c6798f7e4",
   "url": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/?utm_source=feed",
   "title": "How the Law Broke America",
-  "headline": "How Adversarial Legalism and Procedural Fixation Stalled American Governance and Economic Dynamism",
+  "headline": "How 1970s Procedural Reforms Paralyzed American Governance and Entrenched Incumbents",
   "source": "The Atlantic",
   "topic": "longform",
   "topic_name": "Longform & Ideas",
@@ -282,38 +240,69 @@
   "minutes": 19,
   "bullets": [
    {
-    "point": "The rise of 'adversarial legalism' since the 1970s has created a procedural morass that hampers government efficiency and favors incumbent interests over public progress.",
-    "detail": "Nicholas Bagley argues that the U.S. legal system has become uniquely combative and formal, prioritizing process over expert judgment. This regime, which emerged in the 1970s, allows incumbents\u2014such as established businesses and NIMBY homeowners\u2014to leverage procedural hurdles to block competition and change. For instance, the U.S. Forest Service now requires over five years of paperwork to conduct controlled burns, a delay that contributes to catastrophic wildfires. By attempting to wring all discretion out of government agencies through litigation and rigid rules, the system has become 'unfit for purpose.' This fixation on process is not merely a conservative tool to limit government; it is a regressive structure that liberals inadvertently support, ultimately privileging those with the financial resources to navigate the system while stifling the dynamism that characterized the post-WWII era."
+    "point": "Procedural legalism created in the 1970s paralyzes U.S. administrative agencies, favoring entrenched incumbents while causing systemic economic and environmental stagnation.",
+    "detail": "Nicholas Bagley argues that American administrative governance has been crippled by 'adversarial legalism'\u2014a term coined by political scientist Robert Kagan to describe a legal system far more litigious, formal, and punitive than European models based on expert consensus. Designed in the 1970s to curb government overreach, these procedural burdens now heavily favor entrenched interests. Yale law professor David Schleicher terms this the 'incumbents' lament,' as NIMBY homeowners, established corporations, and institutional actors leverage legal friction to block competition and infrastructure. For instance, the U.S. Forest Service, managing 20 million acres in California, often requires over five years of paperwork to approve controlled burns, letting forests burn while studying how to protect them. Bagley notes a bipartisan blind spot: liberals overlook how procedural paralysis acts regressively by protecting wealthy incumbents, while conservatives fail to realize that degrading agency efficiency hampers private-sector dynamism, given how deeply government licensing and permitting are entwined with enterprise."
    },
    {
-    "point": "Post-war infrastructure and technological expansion eventually triggered a public backlash, leading to the institutionalization of skeptical, litigation-heavy oversight.",
-    "detail": "The mid-20th century saw unprecedented growth, including the construction of 47,000 miles of interstate highways and a massive increase in dam building, which fueled desert cities like Phoenix and Las Vegas. However, this rapid development caused significant environmental and social degradation, such as urban blight, river pollution, and the displacement of minority communities. Public trust in government collapsed due to these issues, coupled with the Vietnam War and consumer safety scandals like those exposed in Ralph Nader\u2019s 'Unsafe at Any Speed.' In response, elite-led public-interest organizations, bankrolled by foundations like the Ford Foundation, successfully pushed for legal reforms. These changes made agency decisions presumptively reviewable in court and required exhaustive written responses to public comments, fundamentally shifting the government from a proactive actor to one perpetually entangled in defensive litigation."
+    "point": "The push for legal checks stemmed from post-WWII growth dislocations, environmental disasters, civil rights unrest, and institutional distrust during the Vietnam era.",
+    "detail": "The zeal for legal procedures emerged directly from the rapid post-WWII expansion and its subsequent fallout. Between 1940 and 1960, aggressive state-led growth dramatically reshaped American life: annual housing starts jumped from 114,000 in 1944 to 1.7 million by 1950, dam construction peaked at 1,860 per year in the 1960s, and the 47,000-mile Interstate Highway System transformed commerce. However, rapid growth brought severe dislocations. Cities suffered from unchecked smog, rivers caught fire, and offshore drilling caused catastrophic spills like the 1969 Santa Barbara blowout. Meanwhile, urban planners forced highways through poor neighborhoods, leading critic Lewis Mumford to condemn the destruction of urban centers. Combined with consumer safety revelations in Ralph Nader's Unsafe at Any Speed, racial unrest, and national disillusionment over the Vietnam War, public trust shattered. As historian Paul Sabin observes, citizens concluded government was captive to special interests, sparking a movement to constrain administrative discretion through aggressive legal challenges."
    },
    {
-    "point": "The current legal regime creates a paradox where both liberals and conservatives inadvertently degrade government capacity, harming the public interest.",
-    "detail": "Bagley contends that the current legal framework is failing both sides of the political spectrum. Liberals, who generally support government intervention to aid the disadvantaged, often ignore how excessive procedural requirements act as a regressive tax, favoring the wealthy and established. Conversely, conservatives utilize these hoops to limit government reach, failing to realize that the public sector remains deeply entwined with private enterprise. By making agencies 'clumsier' rather than more efficient, these legal constraints do not stop regulation; they merely ensure it is slower, more expensive, and less effective. This environment of 'adversarial legalism' prevents the government from addressing modern challenges effectively, as the system is designed to preserve the status quo rather than facilitate the necessary adaptations that defined earlier periods of American prosperity and technological advancement."
+    "point": "Elite foundation funding and judicial reform expanded citizen litigation, turning regulatory oversight into a rigid, litigious obstacle course for government agencies.",
+    "detail": "To counter perceived administrative capture, public-interest groups reshaped American administrative law by leveraging judicial review. Funded significantly by elite philanthropies like the Ford Foundation, these law-heavy membership organizations launched targeted litigation campaigns to oversee federal actions. Courts responded by altering procedural norms: making agency actions presumptively reviewable, granting legal standing to plaintiffs with minimal injuries, requiring agencies to answer public comments in exhaustive detail, and applying strict 'hard look' judicial scrutiny to official reasoning. While aimed at democratizing governance, Bagley argues this apparatus stripped necessary discretion from civil servants, forcing agencies into exhaustive risk management. Unlike European regulatory approaches that rely on expert negotiation with affected parties, the American model created a procedural morass. Consequently, modern administrative agencies across local, state, and federal levels spend years generating paperwork to withstand inevitable lawsuits, paralyzing public works, regulatory updates, and proactive policy implementation."
    }
   ],
-  "room_line": "We\u2019ve essentially codified a system of 'adversarial legalism' that prioritizes procedural obstruction over outcomes, which is why we struggle to build or innovate at the pace we once did.",
+  "room_line": "We built an administrative system so obsessed with procedural safeguards that basic government action now takes years of paperwork and litigation, leaving incumbents protected while public projects stall.",
   "tags": [
-   "Adversarial legalism",
-   "Robert Kagan",
-   "Nicholas Bagley",
    "United States Forest Service",
-   "Public interest law",
-   "Infrastructure"
+   "Ford Foundation",
+   "Robert Kagan",
+   "Ralph Nader",
+   "Cadillac Desert"
   ],
   "ai": true,
   "date": "2026-12-02",
-  "score": 9.0,
+  "score": 8.0,
   "image": "",
   "author": ""
+ },
+ {
+  "id": "8f7d4d295ed6",
+  "url": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/treasure-hunting/",
+  "title": "Forrest Fenn Is Dead. Treasure Hunting Is Alive and Weirder than Ever.",
+  "headline": "Forrest Fenn Is Dead. Treasure Hunting Is Alive and Weirder than Ever.",
+  "source": "Outside Online",
+  "topic": "outdoors",
+  "topic_name": "Outdoors & Nature",
+  "words": 4932,
+  "minutes": 21,
+  "bullets": [
+   {
+    "point": "The sun was past its peak in the Arizona sky, and the desert floor, which stretched out for miles in every direction, was like an oven.",
+    "detail": "The sun was past its peak in the Arizona sky, and the desert floor, which stretched out for miles in every direction, was like an oven. It was a scorching June day in 2025, and Gustavo Demetri\u2014Guga, as he\u2019s known to friends\u2014was growing desperate. The four bottles of water he\u2019d packed that morning were long gone. He and his brother-in-law, Paulo, had been hiking for hours. Now, they were trudging up a sandy hill, side by side."
+   },
+   {
+    "point": "It was a scorching June day in 2025, and Gustavo Demetri\u2014Guga, as he\u2019s known to friends\u2014was growing desperate.",
+    "detail": "It was a scorching June day in 2025, and Gustavo Demetri\u2014Guga, as he\u2019s known to friends\u2014was growing desperate. The four bottles of water he\u2019d packed that morning were long gone. He and his brother-in-law, Paulo, had been hiking for hours. Now, they were trudging up a sandy hill, side by side. Guga was so thirsty that he thought about drinking his sunscreen. Suddenly, Paulo passed out on the trail. Just a few minutes later, it was Guga who slumped to the ground, dizzy with dehydration."
+   },
+   {
+    "point": "Guga was so thirsty that he thought about drinking his sunscreen.",
+    "detail": "Guga was so thirsty that he thought about drinking his sunscreen. Suddenly, Paulo passed out on the trail. Just a few minutes later, it was Guga who slumped to the ground, dizzy with dehydration. Both men were lucky\u2014they eventually made it back to their car alive. Over the phone, Guga tells me about the painful slog back to the vehicle."
+   }
+  ],
+  "room_line": "",
+  "tags": [],
+  "ai": false,
+  "date": "2026-12-02",
+  "score": 8.1,
+  "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/treasure-hunting-hero.jpg",
+  "author": "Anna Dimond"
  },
  {
   "id": "cde93bbe1488",
   "url": "https://www.afterbabel.com/p/social-media-car-safety",
   "title": "What if Social Media Companies Competed on Safety, Like Car Companies?",
-  "headline": "Standardizing teen online safety metrics to drive industry accountability",
+  "headline": "What if Social Media Companies Competed on Safety, Like Car Companies?",
   "source": "After Babel",
   "topic": "parenting",
   "topic_name": "Parenting & Family",
@@ -321,70 +310,48 @@
   "minutes": 9,
   "bullets": [
    {
-    "point": "Researchers propose a standardized, independent survey to track teen online harms, mirroring the historical shift in automotive safety regulations.",
-    "detail": "Jon Haidt and Jeff Hancock argue that social media currently lacks the transparent, comparative data necessary to hold platforms accountable for user safety. Drawing a parallel to the 1960s automotive industry, they suggest that just as standardized crash data and safety ratings forced manufacturers to compete on passenger protection, a recurring, independent survey of teen experiences could incentivize tech companies to prioritize safety over engagement. Their pilot study, published in JAMA Pediatrics, surveyed 472 teens and revealed significant disparities between platforms: for instance, 42% of TikTok users reported sleep disruption compared to only 8% on Discord. By establishing a consistent, long-term measurement system\u2014estimated to cost $2 million annually\u2014policymakers and parents could move beyond anecdotal evidence to evaluate whether specific safety features, such as those mandated in recent legal settlements, are actually reducing harm or simply shifting user behavior to less regulated platforms."
-   },
-   {
-    "point": "Platform-specific data reveals that different apps pose distinct risks, with varying levels of exposure to harmful content and unwanted contact.",
-    "detail": "The pilot survey highlights that 'social media' is not a monolith, as different platforms facilitate different types of negative experiences. While TikTok and Instagram were identified as the primary drivers of sleep disruption and exposure to violent or disturbing imagery, other platforms like Snapchat and Discord showed higher concentrations of risky interpersonal interactions, such as unwanted sexual advances or inappropriate use of personal photos. Conversely, platforms like Pinterest and YouTube, which function primarily as content-consumption engines, reported significantly lower rates of these specific harms. Haidt and Hancock emphasize that these nuances are critical; a broad, non-specific survey fails to capture the unique risk profiles of individual apps. By disaggregating data by platform, the researchers provide a roadmap for targeted regulation and parental guidance, proving that external, independent analysis can successfully identify where specific safety interventions are most urgently required."
-   },
-   {
-    "point": "The recent $18 billion Meta settlement presents a funding opportunity to establish a permanent, independent infrastructure for monitoring youth online safety.",
-    "detail": "Following the settlement between Meta and 48 U.S. attorneys general, which includes provisions for an auditor to verify youth-safety measures, the authors argue that the current oversight framework is insufficient. Because the auditor's reports will be largely confidential and limited to Meta\u2019s own platforms, they cannot provide a holistic view of whether teens are safer or if they are simply migrating to other apps. Haidt and Hancock propose that a portion of the settlement funds be redirected to support a comprehensive, multi-year national survey. They contend that the cost of such an initiative\u2014$20 million over a decade\u2014is negligible compared to the multi-billion dollar settlement figures. By institutionalizing this data collection, the government could create a 'Youth Online Safety Index' that provides the public with the same level of transparency that the CDC provided for tracking teen smoking rates, ultimately forcing the industry to compete on safety standards."
+    "point": "Read Time: 7 minutes A version of this essay was originally published on November 24 in The Washington Post , coauthored by Jon Haidt and Jeff Hancock.",
+    "detail": "Read Time: 7 minutes A version of this essay was originally published on November 24 in The Washington Post , coauthored by Jon Haidt and Jeff Hancock. Here, we expanded it to share more of the findings from our JAMA Pediatrics paper on teens&#8217; experiences of online harms across platforms. Jeff and I (Jon) disagree about the effects of social media on teens. I believe that social media is one of the two leading drivers of the teen mental health crisis and should be off-limits to those under 16. Jeff believes that while social media can be harmful to some teens, it is only one of many contributing factors to the crisis and can provide a range of benefits, too. For the past several years, we have engaged in friendly debates on these points in print and over drinks. But we are united in our concern about the lack of independent, reliable, and consistent quality data needed to understand and compare the harms teens experience across social media platforms. Subscribe now Social media companies have detailed data on what their users see and how they respond to it. But they keep these findings largely to themselves, and few independent surveys\u2026"
    }
   ],
-  "room_line": "We need to stop treating social media as a monolith and start mandating the same kind of standardized safety reporting that transformed the automotive industry.",
-  "tags": [
-   "Jonathan Haidt",
-   "Jeff Hancock",
-   "Social media and mental health",
-   "JAMA Pediatrics",
-   "Meta Platforms",
-   "Product safety"
-  ],
-  "ai": true,
+  "room_line": "",
+  "tags": [],
+  "ai": false,
   "date": "2026-12-02",
-  "score": 9.0,
+  "score": 8.5,
   "image": "https://substackcdn.com/image/fetch/$s_!cM5j!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b4db77a-de77-4ac9-be1d-9b3cc5ada91f_2268x1430.png",
   "author": "Jon Haidt; Jeff Hancock; Carmen Lim; Zach Rausch; Ravi Iyer"
  },
  {
-  "id": "6dcb60223431",
-  "url": "https://petapixel.com/2026/12/01/the-fascinating-winners-of-the-royal-society-publishing-photography-competition-2026/",
-  "title": "The Fascinating Winners of the Royal Society Publishing Photography Competition 2026",
-  "headline": "Royal Society Publishing Photography Competition 2026 winners showcase scientific phenomena",
-  "source": "PetaPixel",
-  "topic": "maker",
-  "topic_name": "Maker & Hobbies",
-  "words": 633,
-  "minutes": 3,
+  "id": "0705adea5ab8",
+  "url": "https://www.newyorker.com/news/global-notes/jensen-huang-and-the-risks-of-american-chips-reaching-china",
+  "title": "Jensen Huang and the Risks of American Chips Reaching China",
+  "headline": "Jensen Huang and the Risks of American Chips Reaching China",
+  "source": "The New Yorker",
+  "topic": "longform",
+  "topic_name": "Longform & Ideas",
+  "words": 2136,
+  "minutes": 9,
   "bullets": [
    {
-    "point": "The competition's overall winner highlights the intersection of 3D-printing technology and unexpected structural outcomes in material science.",
-    "detail": "Emily Elizabeth Reynolds, a Target Development Scientist at the Science and Technology Facilities Council, won the 2026 Royal Society Publishing Photography Competition with an image titled '(Dis)order in the Forest.' Captured via scanning electron microscope (SEM), the image depicts 2-micron-wide microwires created through Two-Photon Polymerisation (2PP). While intended to stand as perfectly aligned cylindrical arrays for laser-based energy research, manufacturing miscalculations caused the structures to collapse and entangle. Reynolds noted the aesthetic contrast between the underlying systematic order and the resulting organic chaos, which she compared to storm-felled trees. The work underscores how precision manufacturing techniques, such as 2PP, can yield unintended but visually complex results when parameters deviate from the original design intent."
+    "point": "Before the Nvidia C.E.O., Jensen Huang, went to Washington, D.C., this week, lawmakers said that they would be asking him tough questions.",
+    "detail": "Before the Nvidia C.E.O., Jensen Huang, went to Washington, D.C., this week, lawmakers said that they would be asking him tough questions. Last month, Huang bowed out as the head of the world\u2019s most important chip maker following revelations about his reported extramarital affairs, primarily with an alleged Chinese intelligence asset, Alice Huang. But within a couple of weeks the company\u2019s board returned him to his post with public support and apparent pressure from President Donald Trump. The breathless saga of Huang\u2019s fall and rise has focussed attention in Washington on the overwhelming influence of the tech companies driving A.I., on Trump\u2019s fixations with the stock market and his personal fortunes, and on Huang\u2019s seeming indispensability as the head of one of the world\u2019s most valuable publicly traded companies. Republicans and Democrats both want to grill Huang about whether some of Nvidia\u2019s state-of-the-art Blackwell chips may have potentially made their way to Chinese customers through various arrangements\u2014including through Megaspeed, a Singapore-based company where Alice Huang was serving as a high-ranking executive\u2014in contravention of U.S. export controls on the technology. The Trump Administration, with Jensen Huang\u2019s prodding, had allowed the sale of certain older Nvidia chips to China. But a report\u2026"
    },
    {
-    "point": "Winning entries across five categories document diverse scientific phenomena, ranging from solar physics to ecological vulnerability in the Amazon.",
-    "detail": "The Royal Photographic Society-affiliated competition highlights research through five distinct categories: Astronomy, Behavior, Earth Sciences and Climatology, Ecology and Environmental Science, and the overall winner. The Astronomy entry captured the April 2023 hybrid total solar eclipse in Western Australia, documenting the chromosphere and earthshine. In the Ecology and Environmental Science category, images of aimara fish in drying Amazonian waterholes and Pieridae butterflies puddling in the Brazilian Amazon illustrate the impact of climate change and seasonal water pulses on biodiversity. Additionally, the Earth Sciences and Climatology entry addresses the critical research question of how meltwater behaves within the Greenland Ice Sheet as snow melting reaches higher elevations, specifically investigating whether meltwater refreezes into ice layers or experiences runoff."
+    "point": "Republicans and Democrats both want to grill Huang about whether some of Nvidia\u2019s state-of-the-art Blackwell chips may have potentially made their way to Chinese customers through various arrangements\u2014including through Megaspeed,\u2026",
+    "detail": "Republicans and Democrats both want to grill Huang about whether some of Nvidia\u2019s state-of-the-art Blackwell chips may have potentially made their way to Chinese customers through various arrangements\u2014including through Megaspeed, a Singapore-based company where Alice Huang was serving as a high-ranking executive\u2014in contravention of U.S. export controls on the technology. The Trump Administration, with Jensen Huang\u2019s prodding, had allowed the sale of certain older Nvidia chips to China. But a report in the Times on Tuesday found that three Chinese companies linked to Alice Huang possessed nearly four hundred computer servers equipped with Nvidia chips whose transfer should have been restricted by existing export limits. The sale of such chips to China would amount to \u201cthe equivalent of selling rocket engines to the Soviets during the Space Race,\u201d Senator Chuck Schumer posted last week. He described the status quo as \u201can unfathomable failure of enforcement by the Trump administration.\u201d In an opening statement during a closed-door hearing on Tuesday with representatives from the House Foreign Affairs Committee and Select Committee on China, Jensen Huang told lawmakers that it was his belief that Nvidia broke no laws. \u201cI do not believe that I ever provided sensitive or confidential information about Nvidia\u2026"
    },
    {
-    "point": "The competition serves as a platform for researchers to communicate complex scientific findings through high-quality visual media.",
-    "detail": "The Royal Society Publishing Photography Competition aims to shed new light on hidden scientific phenomena by inviting researchers to submit images that bridge the gap between technical data and visual storytelling. By showcasing work from various fields\u2014including fusion energy research, solar astronomy, and environmental ecology\u2014the competition emphasizes the role of photography in scientific documentation. The entries demonstrate that even failed experiments, such as the collapsed microwires in the overall winning image, can provide significant insights into manufacturing processes and material properties. By providing context for these images, the competition encourages a broader appreciation for the intersection of rigorous scientific methodology and the visual representation of natural and engineered systems."
+    "point": "In an opening statement during a closed-door hearing on Tuesday with representatives from the House Foreign Affairs Committee and Select Committee on China, Jensen Huang told lawmakers that it was\u2026",
+    "detail": "In an opening statement during a closed-door hearing on Tuesday with representatives from the House Foreign Affairs Committee and Select Committee on China, Jensen Huang told lawmakers that it was his belief that Nvidia broke no laws. \u201cI do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\u201d he said, and added that, during his \u201cinteractions\u201d with her, he \u201cdid not believe she was a Chinese-intelligence asset or a spy.\u201d On Thursday, Huang is scheduled to appear before the cameras at a public session of the Senate Banking Committee. It took the salaciousness of Huang\u2019s peccadilloes and the conspicuousness of Trump\u2019s embrace of America\u2019s tech oligarchy to force this week\u2019s showdown. Huang in the past has advocated for the sale of Nvidia chips to the Chinese market in order to make China more dependent on the U.S.-led A.I. technological stack\u2014that is, all the layers of infrastructure, data, and software programming that go into the application of A.I. models. Now that vision seems far less likely amid growing bipartisan support in Congress for a slate of new bills that would tighten export controls on China, further restricting access not only to advanced\u2026"
    }
   ],
-  "room_line": "The Royal Society\u2019s latest photography winners are a great reminder that even in high-precision fields like 2PP 3D-printing, the most compelling data often comes from the 'failed' experiments that reveal unexpected structural behavior.",
-  "tags": [
-   "Royal Society",
-   "Royal Photographic Society",
-   "Two-photon polymerization",
-   "Scanning electron microscope",
-   "Greenland Ice Sheet",
-   "Solar eclipse"
-  ],
-  "ai": true,
+  "room_line": "",
+  "tags": [],
+  "ai": false,
   "date": "2026-12-02",
-  "score": 7.0,
-  "image": "https://petapixel.com/assets/uploads/2026/12/Royal-Society-Publishing-Photography-Competition.jpg",
-  "author": "Matt Growcoot"
+  "score": 7.5,
+  "image": "https://media.newyorker.com/photos/6b0f34369f45f389368c27e2/16:9/w_1280,c_limit/Tharoor-Nvidia.jpg",
+  "author": "Ishaan Tharoor"
  }
 ]

@@ -80,6 +80,9 @@
 "title": "American College of Obstetricians and Gynecologists",
 "url": "https://en.wikipedia.org/wiki/American_College_of_Obstetricians_and_Gynecologists"
 },
+"american-kratom-association": {
+"missing": true
+},
 "andy-burnham": {
 "desc": "Prime Minister of the United Kingdom since 2026",
 "extract": "Andrew Murray Burnham is a British politician who has served as Prime Minister of the United Kingdom and Leader of the Labour Party since July 2026. He has been the member of Parliament (MP) for Makerfield in Greater Manchester since June 2026 and was Mayor of Greater Manchester from 2017 to 2026. He was previously the MP for Leigh from 2001 to 2017 and held several Cabinet positions. Burnham identifies as a socialist and is associated with the Labour Party's soft left; he is also a member of the Co-operative Party, which is allied with Labour. His political ideology has been called \"Manchesterism\".",
@@ -191,6 +194,12 @@
 "title": "Authoritarianism",
 "url": "https://en.wikipedia.org/wiki/Authoritarianism"
 },
+"authorization-for-use-of-military-force-against-terrorists": {
+"desc": "Law authorizing military action",
+"extract": "The Authorization for Use of Military Force is a joint resolution of the United States Congress which became law on September 18, 2001, authorizing the use of the United States Armed Forces against those responsible for the September 11 attacks. The authorization granted the president the authority to use all \"necessary and appropriate force\" against those whom he determined \"planned, authorized, committed or aided\" the September 11 attacks, or who harbored said persons or groups. The act has been identified by historians and other scholars as having enabled the War on Terror, allowing the US president to unilaterally launch military operations across the world without any congressional over",
+"title": "Authorization for Use of Military Force of 2001",
+"url": "https://en.wikipedia.org/wiki/Authorization_for_Use_of_Military_Force_of_2001"
+},
 "autism": {
 "desc": "Condition involving social and behavioral differences",
 "extract": "Autism, also known as autism spectrum disorder (ASD), is a condition characterized by impairment in social communication and interaction, as well as a need or strong preference for predictability and routine, sensory processing differences, focused interests, or repetitive behaviors. Features of autism are present from early childhood and the condition typically persists throughout life. Autism is classified as a neurodevelopmental disorder, and a diagnosis requires professional assessment that these characteristics cause significant challenges in daily life beyond what is expected given a person's age and social environment. Because autism is a spectrum disorder, presentations vary and supp",
@@ -226,6 +235,12 @@
 "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who has served as prime minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
 "title": "Benjamin Netanyahu",
 "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+},
+"berkshire-hathaway": {
+"desc": "American multinational conglomerate holding company",
+"extract": "Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026. Buffett personally owned 38.4% of the Class A voting shares of Berkshire Hathaway, representing a 15.1% overall economic interest in the company.",
+"title": "Berkshire Hathaway",
+"url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
 },
 "bioethics": {
 "desc": "Study of the ethical issues emerging from advances in biology and medicine",
@@ -277,6 +292,12 @@
 "extract": "BYD Company Limited or BYD is a Chinese multinational manufacturing conglomerate headquartered in Shenzhen, Guangdong, China. It is a vertically integrated company with several major subsidiaries, including BYD Auto which produces automobiles, BYD Electronics which produces electronic parts and assembly, and FinDreams, a brand name of multiple companies that produce automotive components and electric vehicle batteries.",
 "title": "BYD Company",
 "url": "https://en.wikipedia.org/wiki/BYD_Company"
+},
+"cadillac-desert": {
+"desc": "1986 nonfiction book by Marc Reisner",
+"extract": "Cadillac Desert: The American West and Its Disappearing Water  is a 1986 American history book by Marc Reisner about land development and water policy in the western United States. The book largely focuses on the history of two federal agencies, the Bureau of Reclamation and the U.S. Army Corps of Engineers, and their struggles to remake the American West in ways to satisfy national settlement and energy generation goals. The book concludes that the development-driven policies, formed when settling the West was the country's main concern, have had serious long-term negative effects on the environment and water quantity.",
+"title": "Cadillac Desert",
+"url": "https://en.wikipedia.org/wiki/Cadillac_Desert"
 },
 "camera-lens": {
 "desc": "Optical device used with a camera to create images",
@@ -331,6 +352,12 @@
 "extract": "The Centers for Medicare & Medicaid Services (CMS) is a federal agency within the United States Department of Health and Human Services (HHS) that administers the Medicare program and works in partnership with state governments to administer Medicaid, the Children's Health Insurance Program (CHIP), and health insurance portability standards. In addition to these programs, CMS has other responsibilities, including the administrative simplification standards from the Health Insurance Portability and Accountability Act of 1996 (HIPAA), quality standards in long-term care facilities through its survey and certification process, clinical laboratory quality standards under the Clinical Laboratory ",
 "title": "Centers for Medicare & Medicaid Services",
 "url": "https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services"
+},
+"charlie-munger": {
+"desc": "American businessman (1924\u20132023)",
+"extract": "Charles Thomas Munger was an American businessman, investor, and philanthropist. He was the vice chairman of Berkshire Hathaway, the conglomerate controlled by Warren Buffett, from 1978 until his death in 2023. Buffett described Munger as his closest partner and right-hand man, and credited him with being the \"architect\" of modern Berkshire Hathaway's business philosophy.",
+"title": "Charlie Munger",
+"url": "https://en.wikipedia.org/wiki/Charlie_Munger"
 },
 "china-united-states-relations": {
 "desc": "Bilateral relations",
@@ -511,5 +538,71 @@
 "extract": "Computer security is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.",
 "title": "Computer security",
 "url": "https://en.wikipedia.org/wiki/Computer_security"
+},
+"cyberwarfare": {
+"desc": "Use of digital attacks against a state",
+"extract": "Cyberwarfare is the use of cyberattacks against an enemy state, causing comparable harm to traditional warfare. Some intended outcomes could be espionage, sabotage, propaganda, manipulation, or economic warfare.",
+"title": "Cyberwarfare",
+"url": "https://en.wikipedia.org/wiki/Cyberwarfare"
+},
+"dario-amodei": {
+"desc": "American businessman (born 1983)",
+"extract": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.",
+"title": "Dario Amodei",
+"url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+},
+"dark-matter": {
+"desc": "Hypothetical invisible cosmic material",
+"extract": "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light. Dark matter is implied by gravitational effects that cannot be explained by general relativity unless more matter is present than can be observed. Such effects occur in the context of formation and evolution of galaxies, gravitational lensing, the observable universe's current structure, mass position in galactic collisions, the motion of galaxies within galaxy clusters, and cosmic microwave background anisotropies. Dark matter is thought to serve as gravitational scaffolding for cosmic structures. After the Big Bang, dark matter clum",
+"title": "Dark matter",
+"url": "https://en.wikipedia.org/wiki/Dark_matter"
+},
+"david-brooks-commentator": {
+"desc": "American journalist, commentator, editor (born 1961)",
+"extract": "David Brooks is a Canadian-born American author and political and cultural commentator. Though he describes himself as a \"moderate Republican\", others have characterised him as centrist, moderate conservative, or conservative, based on his record as contributor to the PBS NewsHour, and as opinion columnist for The New York Times. In addition to his shorter form writing, Brooks has authored seven non-fiction books since 2000, two appearing from Simon and Schuster, and five from Random House, the latter including The Social Animal: The Hidden Sources of Love, Character, and Achievement (2011), and The Road to Character (2015).",
+"title": "David Brooks (commentator)",
+"url": "https://en.wikipedia.org/wiki/David_Brooks_(commentator)"
+},
+"debugging": {
+"desc": "Fixing defects in an engineered system",
+"extract": "In engineering, debugging is the process of finding the root cause, workarounds, and possible fixes for bugs.",
+"title": "Debugging",
+"url": "https://en.wikipedia.org/wiki/Debugging"
+},
+"defense-industry-of-the-united-states": {
+"desc": "",
+"extract": "The Top 100 Contractors Report on the Federal Procurement Data System lists the top 100 defense contractors by sales to the United States Armed Forces and Department of Defense.. The Department of Defense announces contracts valued at $7 million or more each business day at 5 pm. All defense contractors maintain CAGE Codes and are profiled in the System for Award Management (SAM).",
+"title": "List of United States defense contractors",
+"url": "https://en.wikipedia.org/wiki/List_of_United_States_defense_contractors"
+},
+"defensive-medicine": {
+"desc": "Patient lawsuit mitigation by doctors",
+"extract": "Defensive medicine, also called defensive medical decision making, refers to the practice of recommending a diagnostic test or medical treatment that is not necessarily the best option for the patient, but mainly serves to protect the physician against the patient as potential plaintiff. Defensive medicine is a reaction to the rising costs of malpractice insurance premiums and patients\u2019 biases on suing for missed or delayed diagnosis or treatment but not for being overdiagnosed.",
+"title": "Defensive medicine",
+"url": "https://en.wikipedia.org/wiki/Defensive_medicine"
+},
+"democratic-backsliding": {
+"desc": "Drift towards authoritarianism",
+"extract": "Democratic backsliding is a form of autocratization, a process of structural government transition from democracy toward authoritarianism in which the exercise of political power becomes broader, less based on democracy, and more arbitrary and repressive. The process typically restricts the space for public contest and political participation in the process of government selection. Democratic backsliding involves the weakening of democratic institutions, such as when the transition of power becomes less peaceful or elections less free and fair, or when the powers that be violate individual rights that underpin democracies, especially freedom of expression.",
+"title": "Democratic backsliding",
+"url": "https://en.wikipedia.org/wiki/Democratic_backsliding"
+},
+"democratic-party-united-states": {
+"desc": "Political party",
+"extract": "The Democratic Party is a liberal political party in the United States, sitting on the center to center-left of the political spectrum. Founded in 1828, it is the world's oldest active political party. Its main rival is the Republican Party; since the 1850s, both have dominated American politics.",
+"title": "Democratic Party (United States)",
+"url": "https://en.wikipedia.org/wiki/Democratic_Party_(United_States)"
+},
+"democratic-republic-of-the-congo": {
+"desc": "Country in Central Africa",
+"extract": "The Democratic Republic of the Congo (DRC), also known as the DR Congo, Congo-Kinshasa, or simply the Congo, and formerly named Zaire, is a country in Central Africa. By land area, it is the second-largest country in Africa and the eleventh-largest in the world. With a population of about 116\u00a0million people, the Democratic Republic of the Congo is the fourth-most populous country in Africa and the most populous Francophone country in the world. French is the official and most widely spoken language. There are over 200 indigenous languages, of which Lingala is the most widely spoken. The capital, largest city, and economic center is Kinshasa. The DRC is bordered by the Republic of the Congo, ",
+"title": "Democratic Republic of the Congo",
+"url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+},
+"dna-repair": {
+"desc": "Cellular mechanism",
+"extract": "In molecular biology, DNA repair is a collection of processes by which a cell identifies and corrects damage to the DNA molecules that encode its genome. A weakened capacity for DNA repair is a risk factor for the development of cancer. DNA is constantly modified in cells, by internal metabolic by-products, and by external ionizing radiation, ultraviolet light, and medicines, resulting in spontaneous DNA damage involving tens of thousands of individual molecular lesions per cell per day. DNA modifications can also be programmed.",
+"title": "DNA repair",
+"url": "https://en.wikipedia.org/wiki/DNA_repair"
 }
 }

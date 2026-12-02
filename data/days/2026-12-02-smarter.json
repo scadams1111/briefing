@@ -1,101 +1,63 @@
 {
  "date": "2026-12-02",
- "deep": {
-  "field": "Physics",
-  "topic": "The Landauer Principle",
-  "hook": "It establishes the fundamental physical limit of energy consumption required to erase a single bit of information, bridging thermodynamics and computer science.",
-  "headline": "Landauer's Principle: The Fundamental Energy Limits of Computing",
-  "why": "This principle establishes the theoretical minimum energy required to process information in any physical computer. It explains why modern hardware generates heat and defines the ultimate efficiency boundaries for future technology.",
-  "points": [
-   {
-    "point": "Landauer's principle defines the minimum energy required to erase information in a computer.",
-    "detail": "Proposed by Rolf Landauer in 1961, this principle states that any logically irreversible manipulation of information\u2014such as erasing a bit or merging two computational paths\u2014must dissipate a minimum amount of heat into the environment. This heat is not stored in the bit itself, but in the physical hardware or surroundings. The principle establishes a lower theoretical limit on energy consumption for computation. While modern computers currently use about a billion times more energy than this limit, the principle serves as a fundamental physical law governing how information processing interacts with the laws of thermodynamics."
-   },
-   {
-    "point": "The minimum energy cost for erasing a bit is tied to temperature.",
-    "detail": "The energy required to erase one bit of information is proportional to the system's absolute temperature. This limit is calculated using the formula E \u2265 kBT ln 2, where kB is the Boltzmann constant and T is the temperature. At room temperature, this Landauer limit is approximately 0.018 eV, or 2.9\u00d710\u207b\u00b2\u00b9 Joules. This bound applies specifically to the physical system storing the bit, as erasure resets a memory from one of two distinguishable states into a fixed state. Because this cost depends on the physical implementation, the actual heat dissipated varies based on the hardware used to perform the task."
-   },
-   {
-    "point": "Experimental tests have confirmed the Landauer limit in various physical systems.",
-    "detail": "Since its proposal, researchers have successfully measured the tiny amounts of heat released during bit erasure. In 2012, physicists measured heat dissipation during individual bit erasure for the first time. Later, in 2014, a high-precision test using a colloidal particle in a feedback trap confirmed the principle's predictions. By 2016, researchers using a laser probe measured energy dissipation in a nanomagnetic bit, finding it was only 44% above the Landauer minimum. A 2018 experiment at cryogenic temperatures on quantum molecular magnets further extended the principle's validity to the quantum realm, demonstrating that erasure can occur at high speeds while meeting the minimum thermodynamic cost."
-   },
-   {
-    "point": "Operating speed influences the actual energy cost of computation.",
-    "detail": "The standard Landauer limit of kBT ln 2 applies only to erasure performed at an arbitrarily slow pace. In 2020, researchers showed that erasing a bit within a finite time requires additional work. This extra energy cost decreases in proportion to the time taken, meaning the theoretical Landauer limit is only reached in a quasistatic, or extremely slow, process. Consequently, the operating speed of computer hardware directly impacts the minimum energy required for computation. This finding highlights that real-world efficiency is not just a matter of logical operations, but is deeply constrained by the speed at which physical hardware functions."
-   },
-   {
-    "point": "Logical and thermodynamic reversibility are distinct concepts in computing.",
-    "detail": "Recent advances in non-equilibrium statistical physics clarify that logical reversibility\u2014where inputs can be reconstructed from outputs\u2014is not the same as thermodynamic reversibility, which produces no entropy. Logical reversibility is an abstract property of the computation, while thermodynamic reversibility is a property of the physical hardware. A logically reversible computation can still be implemented by a thermodynamically irreversible process, and vice versa. Therefore, using a logically reversible system does not automatically guarantee energy savings. Whether such a system saves energy depends entirely on the specific physical implementation, as the principle is a consequence of the second law of thermodynamics and the entropy changes associated with information."
-   }
-  ],
-  "image": "",
-  "wiki_title": "Landauer's principle",
-  "wiki_url": "https://en.wikipedia.org/wiki/Landauer%27s_principle",
-  "reading": [
-   {
-    "url": "https://nautil.us/how-heat-made-life-1287012/",
-    "title": "How Heat Made Life",
-    "source": "Nautilus"
-   }
-  ]
- },
+ "deep": null,
  "picks": [
   {
-   "id": "78c2a2ff32f4",
-   "url": "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran",
-   "title": "Catwalks and crackdowns",
-   "headline": "Tehran's 'non-movements': How quiet, daily defiance is eroding Iranian state authority",
-   "source": "Aeon",
+   "id": "abfcb376bbab",
+   "url": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+   "title": "What exile was like for the first people called \u2018refugees\u2019",
+   "headline": "What exile was like for the first people called \u2018refugees\u2019",
+   "source": "Psyche",
    "topic": "smarter",
    "topic_name": "Get smarter",
-   "words": 2844,
-   "minutes": 12,
+   "words": 1957,
+   "minutes": 9,
    "bullets": [
     {
-     "point": "Ordinary citizens are challenging the Iranian state through 'the art of presence' rather than organized political protest.",
-     "detail": "Sociologist Asef Bayat defines this phenomenon as a 'non-movement,' where collective actions by non-collective actors\u2014such as women choosing to walk in public without hijabs\u2014gradually force rules to bend. Unlike the explosive 'discharge' of political protests, which the government can suppress with lethal force, this strategy relies on the sheer volume of individuals living as they wish. In Tehran, this has manifested on streets like Iranshahr, where young people congregate in defiance of dress codes. Because these individuals do not view their actions as deliberate political resistance but rather as personal lifestyle choices, the state faces a difficult dilemma: enforcing the law requires constant, expensive, and potentially destabilizing crackdowns, while ignoring the behavior signals a loss of control over the public image of their authority."
+     "point": "One dark night in 1683, a 19-year-old girl from the small town of Saint-Paul-Trois-Ch\u00e2teaux, not far from Grenoble in southeastern France, approached the fire in the hearth of her family\u2026",
+     "detail": "One dark night in 1683, a 19-year-old girl from the small town of Saint-Paul-Trois-Ch\u00e2teaux, not far from Grenoble in southeastern France, approached the fire in the hearth of her family home. This was a time of high religious tension in France, and Blanche Gamond\u2019s Protestant family had been forced to host soldiers in their house whose goal it was to intimidate them into converting to Catholicism. They were not alone in being subjected to this treatment, known as the dragonnades policy, which had been instigated by Louis XIV\u2019s government two years earlier. Over the course of the Sun King\u2019s reign, anti-Protestant measures continually increased. These included restrictions on when and how Protestants could hold funerals, and prohibitions against Protestant women working as midwives; conversions to the religion were also forbidden. Gamond had heard of Antoine Chamier, a man in the nearby town of Mont\u00e9limar, being broken on the wheel for his refusal to renounce his religious beliefs. She admired Chamier\u2019s steadfastness, and wanted to prove to herself that she, too, could endure great suffering for her faith. In approaching the fire, her aim was to test herself, and to prove that she was strong enough to withstand the pain. But\u2026"
     },
     {
-     "point": "The Iranian government is shifting its enforcement tactics from individual street policing to targeting businesses and digital spaces.",
-     "detail": "Following the massive 'Woman, Life, Freedom' protests sparked by the death of Mahsa Jina Amini, the state has largely retreated from direct street-level confrontation to avoid triggering further unrest. Instead, authorities have pivoted to pressuring the infrastructure of social life. In August alone, at least 42 businesses were shuttered for serving women who did not wear the hijab, and over 70 social media accounts were seized or blocked. The state also utilizes plainclothes officers within caf\u00e9s and concert venues to create a climate of surveillance, forcing citizens to self-regulate. Despite these efforts, officials have admitted that 'war conditions'\u2014stemming from regional conflicts and economic instability\u2014have hindered their ability to enforce the compulsory hijab law as strictly as they desire."
+     "point": "Gamond had heard of Antoine Chamier, a man in the nearby town of Mont\u00e9limar, being broken on the wheel for his refusal to renounce his religious beliefs.",
+     "detail": "Gamond had heard of Antoine Chamier, a man in the nearby town of Mont\u00e9limar, being broken on the wheel for his refusal to renounce his religious beliefs. She admired Chamier\u2019s steadfastness, and wanted to prove to herself that she, too, could endure great suffering for her faith. In approaching the fire, her aim was to test herself, and to prove that she was strong enough to withstand the pain. But Gamond could not do this. \u2018As soon as my fingers began to burn,\u2019 she wrote (my translation), \u2018I would immediately withdraw my hand.\u2019 This was no casual test of strength, however, and Gamond was devastated by her inability to tolerate the heat. Though many people today don\u2019t associate exile with western Europeans, the experiences of French Protestants in the early modern period were often fraught with uncertainty and suffering. They departed their homeland in search of security and stability elsewhere, and they often established large communities in the lands in which they settled, with churches catering to their diaspora. When leaving France, they often brought skills in fields such as silk-weaving or watchmaking with them, resulting in what some commentators have labelled as a \u2018brain drain\u2019 in their home kingdom."
     },
     {
-     "point": "Public space and personal appearance have become the primary battlegrounds for demonstrating state power in Iran.",
-     "detail": "For decades, the regulation of women's hair and clothing has served as a visible proxy for the Iranian state's reach. This history dates back to 1936, when Reza Shah forcibly unveiled women to signal modernization, a move later reversed by the 1979 revolution's mandate for the hijab. Today, the state maintains the law on the books because repealing it would be a public declaration of defeat. However, the reality on the ground has shifted significantly. During the 2025-2026 period, while the government organized its own rallies on Vali-Asr Street to project strength, the youth culture on Iranshahr Street continued to ignore these mandates. This creates two competing versions of public life, with the state struggling to maintain its image of absolute control while the population increasingly ignores its dictates in their daily routines."
+     "point": "Though many people today don\u2019t associate exile with western Europeans, the experiences of French Protestants in the early modern period were often fraught with uncertainty and suffering.",
+     "detail": "Though many people today don\u2019t associate exile with western Europeans, the experiences of French Protestants in the early modern period were often fraught with uncertainty and suffering. They departed their homeland in search of security and stability elsewhere, and they often established large communities in the lands in which they settled, with churches catering to their diaspora. When leaving France, they often brought skills in fields such as silk-weaving or watchmaking with them, resulting in what some commentators have labelled as a \u2018brain drain\u2019 in their home kingdom. So, while it may be difficult for those of us who have grown up in stable or safe countries without persecution, and who are part of a majority, to comprehend Gamond\u2019s conviction and the danger with which it was associated, these were very common experiences for many people in history. Today, as well as in the past, humans tend to want to see ourselves as part of something bigger than us, a grand cause, something that will survive us, a religion or a nation or a cause \u2013 and many have sacrificed for the values or ideals they believe it represents."
     }
    ],
-   "room_line": "It is a fascinating study in soft power: the Iranian state is effectively losing its grip not through a revolution, but through the 'art of presence' where thousands of people simply stop complying with the rules in their daily lives.",
-   "ai": true,
-   "image": "https://images.aeonmedia.co/images/aadc8bad-88e2-4670-bc0a-b6a8c5190408/essay-gettyimages-2294390691.jpg?width=1200&quality=75&format=jpeg",
+   "room_line": "",
+   "ai": false,
+   "image": "https://images.aeonmedia.co/images/68ada2f7-60e3-4dde-8222-99fab8ecc80a/sz-rp-p-1896-a-19368-1049.jpg?top=130&left=0&cropWidth=2480&cropHeight=1395&width=1200&quality=75&format=jpeg",
    "date": "2026-12-02"
   },
   {
-   "id": "b5f8700fd805",
-   "url": "https://asteriskmag.com/issues/16/six-gutenberg-revolutions-in-a-row",
-   "title": "Six Gutenberg Revolutions in a Row",
-   "headline": "Historian Ada Palmer and Author Ken Liu on Technology, Agency, and Human Meaning",
-   "source": "Asterisk",
+   "id": "669723177cd2",
+   "url": "https://nautil.us/the-rise-of-the-fire-creatures-1287034/",
+   "title": "The Rise of the Fire Creatures",
+   "headline": "The Rise of the Fire Creatures",
+   "source": "Nautilus",
    "topic": "smarter",
    "topic_name": "Get smarter",
-   "words": 5106,
-   "minutes": 22,
+   "words": 1746,
+   "minutes": 8,
    "bullets": [
     {
-     "point": "Technological revolutions are often misidentified; current AI developments are merely an iteration of the broader, ongoing computer revolution that began decades ago.",
-     "detail": "Ada Palmer argues that Silicon Valley\u2019s tendency to label every decade\u2019s advancement as a new 'Gutenberg revolution' is analytically flawed. She posits that the personal computer, internet, mobile phones, social media, and generative AI are all successive iterations of a single fundamental technological shift. This framing obscures the reality that we are not experiencing six distinct revolutions, but rather the unfolding impact of the computer. Palmer suggests that current analysis often suffers from a narrow focus on the past five years, ignoring the last two decades of development. By treating each iteration as a unique, unprecedented event, observers fail to see the continuity of historical change, often falling into the trap of 'Great Forces' history\u2014a perspective that treats technological shifts as inevitable, grinding gears that strip individuals of agency and responsibility."
+     "point": "The use of fire as a source of energy begins with the evolution of a fire creature\u2014a member of the genus Homo that started to control the use of fire,\u2026",
+     "detail": "The use of fire as a source of energy begins with the evolution of a fire creature\u2014a member of the genus Homo that started to control the use of fire, deliberately setting fires alight and using them for cooking. No one knows when or how these habits started\u2014or if, indeed, they started together. The dawn of the use of fire and the origins of cooking are both hard to trace. Nonetheless, there are clues. Ancient hearths\u2014sites where fires were routinely lit\u2014date back almost 790,000 years, and there are hints that such places may have existed even earlier. Residues of burned plants found in sediments of the Wonderwerk Cave, a vast cavern that lies in the Kuruman Hills in what is now South Africa, indicate that around one million years ago, fire creatures there were tending fires built from dry leaves and grasses. And scant but tantalizing evidence suggests that a community of fire creatures was living on a grassy floodplain in the rift valley of East Africa in the deeper past\u2014around 1.5 million years ago."
     },
     {
-     "point": "The devaluation of human labor and the loss of meaning in work are systemic issues that predate the recent rise of generative AI.",
-     "detail": "Ken Liu and Ada Palmer contend that the current anxiety surrounding AI displacing jobs ignores the fact that industries have been systematically 'mechanizing' human roles for over a century. Liu notes that jobs once considered respected professions, such as customer service, were gradually reduced to scripted, mechanistic processes, making them easy targets for automation. Palmer uses the metaphor of a person hitting a refrigerator with a sledgehammer to describe the current economic climate: society blames the 'new substance' (AI) inside the fridge, while ignoring the decades-long, active dismantling of worker strength, unions, and employee rights. They argue that the pushback against AI is actually an expression of a deeper, long-standing loss of dignity and participation in the workforce, rather than a reaction to the specific capabilities of language models."
+     "point": "No one knows when or how these habits started\u2014or if, indeed, they started together.",
+     "detail": "No one knows when or how these habits started\u2014or if, indeed, they started together. The dawn of the use of fire and the origins of cooking are both hard to trace. Nonetheless, there are clues. Ancient hearths\u2014sites where fires were routinely lit\u2014date back almost 790,000 years, and there are hints that such places may have existed even earlier. Residues of burned plants found in sediments of the Wonderwerk Cave, a vast cavern that lies in the Kuruman Hills in what is now South Africa, indicate that around one million years ago, fire creatures there were tending fires built from dry leaves and grasses. And scant but tantalizing evidence suggests that a community of fire creatures was living on a grassy floodplain in the rift valley of East Africa in the deeper past\u2014around 1.5 million years ago. But earlier traces of deliberate fire are more elusive. It is, after all, hard to tell the difference between a small bushfire and a fire started on purpose, unless the fire burned on the same spot regularly or in an unexpected place, like a cave. Today, sites of small, temporary fires such as campfires are soon erased by rain and wind or the growth\u2026"
     },
     {
-     "point": "Flourishing requires decoupling human identity and economic survival from traditional employment to foster an 'Etsy economy' of meaningful, non-commercial pursuits.",
-     "detail": "Liu and Palmer propose that society should move away from the status quo where employment is the sole source of both economic support and personal meaning. They advocate for a future where individuals are free to pursue vocations that are currently devalued or unpaid, such as caregiving, environmental work, or artistic creation. Palmer introduces the concept of an 'Etsy economy,' a vision where people engage in crafting, teaching, and community-building, purchasing bespoke goods from one another. They cite universal basic income experiments as evidence that when people are freed from the necessity of struggle for survival, they do not become lazy; instead, they become energized, starting businesses and contributing to their communities. They challenge the Cold War-era narrative that human struggle is a prerequisite for progress, suggesting that we can instead build a society that values human contribution beyond traditional, market-driven labor."
+     "point": "But earlier traces of deliberate fire are more elusive.",
+     "detail": "But earlier traces of deliberate fire are more elusive. It is, after all, hard to tell the difference between a small bushfire and a fire started on purpose, unless the fire burned on the same spot regularly or in an unexpected place, like a cave. Today, sites of small, temporary fires such as campfires are soon erased by rain and wind or the growth of plants; finding such places from hundreds of thousands, let alone millions, of years ago is a quixotic quest. And while most modern cooking depends on pots and pans, such equipment is far from necessary. Meat or fish can be placed directly on flames or toasted on a stick; roots and tubers and eggs can be baked in hot ash or sand. Humanlike creatures could, therefore, have been tending fires and cooking ages before clear evidence for these activities appears in the archaeological record. I like to imagine that long before they started cooking, our ancestors were drawn to fire. Some animals are. Birds routinely follow wildfires, often in large numbers, looking to pick off insects and other creatures that are fleeing the flames. And many animals are attracted to areas that have recently burned. Chimpanzees\u2026"
     }
    ],
-   "room_line": "The anxiety over AI is really a distraction from the decades-long, systematic devaluation of human labor and the conflation of economic survival with personal meaning.",
-   "ai": true,
-   "image": "https://asteriskmag.com/media/pages/issues/16/six-gutenberg-revolutions-in-a-row/f5a71cc21a-1792435854/gutenberg-revolutions-erkers-1600x900-crop-sharpen50.png",
+   "room_line": "",
+   "ai": false,
+   "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/Fire-Creatures-HERO.jpg",
    "date": "2026-12-02"
   }
  ]
