@@ -512,6 +512,12 @@
 "title": "CRISPR gene editing",
 "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
 },
+"cryptocurrency": {
+"desc": "Digital asset using a distributed ledger",
+"extract": "Cryptocurrency is a type of digital asset that uses distributed ledger, or blockchain, technology to enable a secure transaction.",
+"title": "Cryptocurrency",
+"url": "https://en.wikipedia.org/wiki/Cryptocurrency"
+},
 "cryptography": {
 "desc": "Practice and study of secure communication techniques",
 "extract": "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages. Modern cryptography exists at the intersection of the disciplines of mathematics, computer science, information security, electrical engineering, digital signal processing, physics, and others. Core concepts related to information security are also central to cryptography. Practical applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, email encr",
@@ -599,10 +605,61 @@
 "title": "Democratic Republic of the Congo",
 "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
 },
+"depth-of-field": {
+"desc": "Length of area in visual focus",
+"extract": "The depth of field (DOF) is the distance between the nearest and the farthest objects that are in acceptably sharp focus in an image captured with a camera. See also the closely related depth of focus.",
+"title": "Depth of field",
+"url": "https://en.wikipedia.org/wiki/Depth_of_field"
+},
+"digital-detox": {
+"desc": "Process of not using digital devices",
+"extract": "A digital detox is a deliberate break from digital devices to mitigate screen overuse and promote offline activities. Emerging in response to increasing technology use, the practice addresses concerns about screen addiction's impact on health and mental well-being. Detox approaches range from setting limits on device usage to complete abstinence, sometimes supported by dedicated retreats or travel packages. Though digital detoxes have shown positive effects on focus, relationships, and overall well-being, they may also raise social pressures and fear of missing out (FOMO).",
+"title": "Digital detox",
+"url": "https://en.wikipedia.org/wiki/Digital_detox"
+},
+"disease-elimination": {
+"missing": true
+},
+"disneyland-measles-outbreak": {
+"desc": "Event at Disneyland Resort, California",
+"extract": "The Disneyland measles outbreak began at the Disneyland Resort, California, in December 2014, and spread to seven states in the United States, Mexico, and Canada, before it was declared over in mid-April 2015.",
+"title": "Disneyland measles outbreak",
+"url": "https://en.wikipedia.org/wiki/Disneyland_measles_outbreak"
+},
 "dna-repair": {
 "desc": "Cellular mechanism",
 "extract": "In molecular biology, DNA repair is a collection of processes by which a cell identifies and corrects damage to the DNA molecules that encode its genome. A weakened capacity for DNA repair is a risk factor for the development of cancer. DNA is constantly modified in cells, by internal metabolic by-products, and by external ionizing radiation, ultraviolet light, and medicines, resulting in spontaneous DNA damage involving tens of thousands of individual molecular lesions per cell per day. DNA modifications can also be programmed.",
 "title": "DNA repair",
 "url": "https://en.wikipedia.org/wiki/DNA_repair"
+},
+"doctor-of-philosophy": {
+"desc": "Postgraduate academic degree",
+"extract": "A Doctor of Philosophy is a terminal degree that usually denotes the highest level of academic achievement in a given discipline and is awarded following a course of graduate study and original research. The name of the degree is most often abbreviated PhD and is pronounced as three separate letters.",
+"title": "Doctor of Philosophy",
+"url": "https://en.wikipedia.org/wiki/Doctor_of_Philosophy"
+},
+"donald-trump": {
+"desc": "President of the United States (2017\u20132021; since 2025)",
+"extract": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
+"title": "Donald Trump",
+"url": "https://en.wikipedia.org/wiki/Donald_Trump"
+},
+"donald-trump-jr": {
+"desc": "American businessman and activist (born 1977)",
+"extract": "Donald John Trump Jr., often nicknamed Don Jr., is an American businessman and political activist. He is the eldest child of Donald Trump, the 45th and 47th president of the United States, and his first wife, Ivana Trump.",
+"title": "Donald Trump Jr.",
+"url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr."
+},
+"downtime": {
+"desc": "Period when a system is unavailable",
+"extract": "In computing and telecommunications, downtime is a period when a system is unavailable. The unavailability is the proportion of a time-span that a system is unavailable or offline.\nThis is usually a result of the system failing to function because of an unplanned event, or because of routine maintenance.",
+"title": "Downtime",
+"url": "https://en.wikipedia.org/wiki/Downtime"
+},
+"drug-development": {
+"desc": "Process of bringing a new pharmaceutical drug to the market",
+"extract": "Drug development is the process of bringing a new pharmaceutical drug to the market once a lead compound has been identified through the process of drug discovery. It includes preclinical research on microorganisms and animals, filing for regulatory status, such as via the United States Food and Drug Administration for an investigational new drug to initiate clinical trials on humans, and may include the step of obtaining regulatory approval with a new drug application to market the drug. The entire process\u2014from concept through preclinical testing in the laboratory to clinical trial development, including Phase I\u2013III trials\u2014to approved vaccine or drug typically takes more than a decade.",
+"title": "Drug development",
+"url": "https://en.wikipedia.org/wiki/Drug_development"
 }
 }
