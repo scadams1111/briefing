@@ -23,6 +23,12 @@
 "adversarial-legalism": {
 "missing": true
 },
+"advisory-committee-on-immunization-practices": {
+"desc": "Centers for Disease Control committee",
+"extract": "The Advisory Committee on Immunization Practices (ACIP) is a committee within the United States Centers for Disease Control and Prevention (CDC) that provides advice and guidance on effective control of vaccine-preventable diseases in the U.S. civilian population. The ACIP develops written recommendations for routine administration of vaccines to the pediatric and adult populations, along with vaccination schedules regarding appropriate timing, dosage, and contraindications of vaccines. ACIP statements are official federal recommendations for using vaccines and immune globulins in the U.S. and are published by the CDC.",
+"title": "Advisory Committee on Immunization Practices",
+"url": "https://en.wikipedia.org/wiki/Advisory_Committee_on_Immunization_Practices"
+},
 "affirmative-action-in-the-united-states": {
 "desc": "Policies in the U.S. aimed at redressing systemic discrimination",
 "extract": "In the United States, affirmative action consists of government-mandated, government-approved, and voluntary private programs granting special consideration to groups considered or classified as historically excluded, specifically racial minorities and women. These programs tend to focus on access to education and employment in order to redress the disadvantages associated with past and present discrimination. Another goal of affirmative action policies is to ensure that public institutions, such as universities, hospitals, and police forces, are more representative of the populations they serve.",
@@ -152,6 +158,9 @@
 "title": "Artificial intelligence",
 "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
 },
+"artificial-intelligence-governance": {
+"missing": true
+},
 "artificial-intelligence-in-healthcare": {
 "desc": "",
 "extract": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning, patient monitoring, drug development, and clinical decision support systems.",
@@ -263,6 +272,12 @@
 "title": "Biotechnology",
 "url": "https://en.wikipedia.org/wiki/Biotechnology"
 },
+"boolean-satisfiability-problem": {
+"desc": "Problem of determining if a Boolean formula could be made true",
+"extract": "In logic and computer science, the Boolean satisfiability problem (sometimes called propositional satisfiability problem and abbreviated SATISFIABILITY, SAT or B-SAT) asks whether there exists an interpretation that satisfies a given Boolean formula. In other words, it asks whether the formula's variables can be consistently replaced by the values TRUE or FALSE to make the formula evaluate to TRUE. If this is the case, the formula is called satisfiable, else unsatisfiable. For example, the formula \"a AND NOT b\" is satisfiable because one can find the values a = TRUE and b = FALSE, which make (a AND NOT b) = TRUE. In contrast, \"a AND NOT a\" is unsatisfiable.",
+"title": "Boolean satisfiability problem",
+"url": "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem"
+},
 "bowling-alone": {
 "desc": "2000 nonfiction book by Robert Putnam",
 "extract": "Bowling Alone: The Collapse and Revival of American Community is a 2000 nonfiction book by Robert D. Putnam. It was developed from his 1995 essay entitled \"Bowling Alone: America's Declining Social Capital\" in the Journal of Democracy. Putnam surveys the decline of social capital in the United States since 1950. He has described the reduction in all the forms of in-person social intercourse upon which Americans used to found, educate, and enrich the fabric of their social lives. He argues that this undermines the active civic engagement which a strong democracy requires from its citizens.",
@@ -286,6 +301,18 @@
 "extract": "Brexit was the withdrawal of the United Kingdom (UK) from the European Union (EU).",
 "title": "Brexit",
 "url": "https://en.wikipedia.org/wiki/Brexit"
+},
+"bullshit-jobs": {
+"desc": "2018 book by David Graeber",
+"extract": "Bullshit Jobs: A Theory is a 2018 book by the American anthropologist David Graeber that postulates the existence of meaningless jobs which cause psychological harm. He contends that over half of societal work is pointless and becomes psychologically destructive because workers are required to pretend their role is not as pointless or harmful as they know it to be. Graeber classifies a job as bullshit if society would be no worse off if such job(s) disappeared, and names five classes of meaningless jobs: flunkies, goons, duct tapers, box tickers, and taskmasters. He argues that the association of labor with virtuous suffering is recent in human history and proposes universal basic income as ",
+"title": "Bullshit Jobs",
+"url": "https://en.wikipedia.org/wiki/Bullshit_Jobs"
+},
+"business-model": {
+"desc": "Description of how businesses operate",
+"extract": "A business model describes how a business organization creates, delivers, and captures value, in economic, social, cultural or other contexts. The model describes the specific way in which the business conducts itself, spends, and earns money in a way that generates profit. The process of business model construction and modification is also called business model innovation and forms a part of business strategy.",
+"title": "Business model",
+"url": "https://en.wikipedia.org/wiki/Business_model"
 },
 "byd-company": {
 "desc": "Chinese manufacturing company",
@@ -323,6 +350,12 @@
 "title": "Carl Sagan",
 "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
 },
+"cartagena-protocol-on-biosafety": {
+"desc": "2003 international agreement on biosafety",
+"extract": "The Cartagena Protocol on Biosafety to the Convention on Biological Diversity is an international agreement on biosafety as a supplement to the Convention on Biological Diversity (CBD) effective since 2003. The Biosafety Protocol seeks to protect biological diversity from the potential risks posed by genetically modified organisms resulting from modern biotechnology.",
+"title": "Cartagena Protocol on Biosafety",
+"url": "https://en.wikipedia.org/wiki/Cartagena_Protocol_on_Biosafety"
+},
 "catl": {
 "desc": "Chinese battery manufacturer",
 "extract": "Contemporary Amperex Technology Co., Limited, (CATL) is a Chinese battery manufacturer and technology company founded in 2011 that specializes in the manufacturing of lithium-ion batteries for electric vehicles and energy storage systems, as well as battery management systems (BMS). CATL is the biggest EV and energy storage battery manufacturer in the world, with a global market share of around 37% and 36.8% in 2022 and 2023, respectively. It is headquartered in Ningde, Fujian province, where it maintains its flagship manufacturing hub.",
@@ -340,6 +373,12 @@
 "extract": "Cell therapy is a therapy in which viable cells are injected, grafted or implanted into a patient in order to effectuate a medicinal effect, for example, by transplanting T-cells capable of fighting cancer cells via cell-mediated immunity in the course of immunotherapy, or grafting stem cells to regenerate diseased tissues.",
 "title": "Cell therapy",
 "url": "https://en.wikipedia.org/wiki/Cell_therapy"
+},
+"centers-for-disease-control-and-prevention": {
+"desc": "United States government public health agency",
+"extract": "The Centers for Disease Control and Prevention (CDC) is the national public health agency of the United States. It is a United States federal agency under the Department of Health and Human Services (HHS), and is headquartered in Atlanta, Georgia.",
+"title": "Centers for Disease Control and Prevention",
+"url": "https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention"
 },
 "centers-for-medicare-and-medicaid-services": {
 "desc": "United States federal agency",
@@ -377,11 +416,20 @@
 "title": "Civil Rights Act of 1866",
 "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866"
 },
+"climate-change": {
+"desc": "Human-caused changes to climate on Earth",
+"extract": "Present-day climate change includes both global warming\u2014the ongoing increase in global average temperature\u2014and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate. The modern-day rise in global temperatures is driven by human activities, especially fossil fuel burning since the Industrial Revolution. Fossil fuel use, deforestation, and some agricultural and industrial practices release greenhouse gases. These gases absorb some of the heat that the Earth radiates after it warms from sunlight, warming the lower atmosphere. Earth's atmosphere now has roughly 50% more carbon dioxide, the main gas driving glob",
+"title": "Climate change",
+"url": "https://en.wikipedia.org/wiki/Climate_change"
+},
 "climate-finance": {
 "desc": "Type of investment in the context of climate action",
 "extract": "Climate finance is an umbrella term for financial resources such as loans, grants, or domestic budget allocations for climate change mitigation, adaptation or resiliency. Finance can come from private and public sources. It can be channeled by various intermediaries such as multilateral development banks or other development agencies. Those agencies are particularly important for the transfer of public resources from developed to developing countries in light of UN Climate Convention obligations that developed countries have.",
 "title": "Climate finance",
 "url": "https://en.wikipedia.org/wiki/Climate_finance"
+},
+"climate-impact-lab": {
+"missing": true
 },
 "clinical-trial": {
 "desc": "Phase of clinical research in medicine",
@@ -424,6 +472,12 @@
 "extract": "Common Cause is a watchdog group based in Washington, D.C., with chapters in 35 US states. It was founded in 1970 by John W. Gardner, a Republican, who was the Secretary of Health, Education, and Welfare in the administration of Lyndon Johnson as well as chair of the National Urban Coalition, an advocacy group for minorities and the working poor in urban areas. In its early days, Common Cause focused its efforts on ending the Vietnam War and lowering the voting age from 21 to 18.",
 "title": "Common Cause",
 "url": "https://en.wikipedia.org/wiki/Common_Cause"
+},
+"common-security-and-defence-policy": {
+"desc": "Defence policy of the European Union",
+"extract": "The Common Security and Defence Policy (CSDP) is the European Union's (EU) course of action in the fields of defence and crisis management, and a main component of the EU's Common Foreign and Security Policy (CFSP).",
+"title": "Common Security and Defence Policy",
+"url": "https://en.wikipedia.org/wiki/Common_Security_and_Defence_Policy"
 },
 "community-health": {
 "desc": "Field of public health",
@@ -545,6 +599,12 @@
 "title": "Computer security",
 "url": "https://en.wikipedia.org/wiki/Computer_security"
 },
+"cybersecurity-and-infrastructure-security-agency": {
+"desc": "Agency of the United States Department of Homeland Security",
+"extract": "The Cybersecurity and Infrastructure Security Agency (CISA) is a component of the United States Department of Homeland Security (DHS) responsible for cybersecurity and information technology infrastructure protection. It oversees all levels of the federal government and coordinates with U.S. states to improve cybersecurity against private and nation-state hackers. The CISA is headquartered in Arlington, Virginia.",
+"title": "Cybersecurity and Infrastructure Security Agency",
+"url": "https://en.wikipedia.org/wiki/Cybersecurity_and_Infrastructure_Security_Agency"
+},
 "cyberwarfare": {
 "desc": "Use of digital attacks against a state",
 "extract": "Cyberwarfare is the use of cyberattacks against an enemy state, causing comparable harm to traditional warfare. Some intended outcomes could be espionage, sabotage, propaganda, manipulation, or economic warfare.",
@@ -661,5 +721,140 @@
 "extract": "Drug development is the process of bringing a new pharmaceutical drug to the market once a lead compound has been identified through the process of drug discovery. It includes preclinical research on microorganisms and animals, filing for regulatory status, such as via the United States Food and Drug Administration for an investigational new drug to initiate clinical trials on humans, and may include the step of obtaining regulatory approval with a new drug application to market the drug. The entire process\u2014from concept through preclinical testing in the laboratory to clinical trial development, including Phase I\u2013III trials\u2014to approved vaccine or drug typically takes more than a decade.",
 "title": "Drug development",
 "url": "https://en.wikipedia.org/wiki/Drug_development"
+},
+"drug-discovery": {
+"desc": "Pharmaceutical discovery procedure",
+"extract": "In the fields of medicine, biotechnology, and pharmacology, drug discovery is the process by which new candidate medications are discovered.",
+"title": "Drug discovery",
+"url": "https://en.wikipedia.org/wiki/Drug_discovery"
+},
+"dual-use-technology": {
+"desc": "Technology that can be used for both peaceful and military purposes",
+"extract": "In politics, diplomacy and export control, dual-use items refer to equipment, machines, goods and technology that can be used for both civilian and military applications.",
+"title": "Dual-use technology",
+"url": "https://en.wikipedia.org/wiki/Dual-use_technology"
+},
+"duchenne-muscular-dystrophy": {
+"desc": "Type of muscular dystrophy",
+"extract": "Duchenne muscular dystrophy (DMD) is a severe type of muscular dystrophy predominantly affecting males. The onset of muscle weakness typically begins around age four, with rapid progression. Initially, muscle loss occurs in the thighs and pelvis, extending to the arms, which can lead to difficulties in standing up. By the age of 12, most individuals with Duchenne muscular dystrophy are unable to walk. Affected muscles may appear larger due to an increase in fat content, and scoliosis is common. Some individuals may experience intellectual disability, and females carrying a single copy of the mutated gene may show mild symptoms.",
+"title": "Duchenne muscular dystrophy",
+"url": "https://en.wikipedia.org/wiki/Duchenne_muscular_dystrophy"
+},
+"dupilumab": {
+"desc": "Drug used to treat allergic diseases",
+"extract": "Dupilumab, sold under the brand name Dupixent, is a monoclonal antibody blocking interleukin 4 and interleukin 13 receptor signalling, used for allergic diseases such as atopic dermatitis (eczema), asthma and nasal polyps which result in chronic sinusitis. It is also used for the treatment of eosinophilic esophagitis, prurigo nodularis and chronic obstructive pulmonary disease.",
+"title": "Dupilumab",
+"url": "https://en.wikipedia.org/wiki/Dupilumab"
+},
+"dutch-disease": {
+"desc": "Theory in economics",
+"extract": "In economics, Dutch disease is the apparent causal relationship between the increase in the economic development of a specific sector and a decline in other sectors. The term was coined in 1977 by The Economist to describe the decline of the manufacturing sector in the Netherlands after the discovery of the large Groningen gas field in 1959.",
+"title": "Dutch disease",
+"url": "https://en.wikipedia.org/wiki/Dutch_disease"
+},
+"eating-disorder": {
+"desc": "Mental illness",
+"extract": "An eating disorder (ED) is a mental disorder defined by abnormal eating behaviors that adversely affect a person's physical or mental health. These behaviors may include eating too much food or too little food, as well as body image issues. Types of eating disorders include anorexia, where the person has an intense fear of gaining weight, thus restricts food and/or over exercises to manage this fear; bulimia, where individuals eat a large quantity (binging) then try to rid themselves of the food (purging), in an attempt to not gain any weight; binge eating disorder, where the person suffering keeps eating large amounts in a short period of time typically while not being hungry, often leading",
+"title": "Eating disorder",
+"url": "https://en.wikipedia.org/wiki/Eating_disorder"
+},
+"ebola": {
+"desc": "Hemorrhagic fever caused by ebolaviruses",
+"extract": "Ebola, also known as Ebola virus disease (EVD) and Ebola hemorrhagic fever (EHF), is a zoonotic viral hemorrhagic fever in humans and other primates, caused by four of the six known ebolaviruses. Symptoms typically start anywhere between two days and three weeks after infection. The first symptoms are usually fever, sore throat, muscle pain, and headaches. These are usually followed by vomiting, diarrhoea, rash, hepatic and renal dysfunction, at which point some people begin to bleed both internally and externally. Outbreaks of the disease have had a mortality rate of between 25 and 90%, averaging out at approximately 50%. The viral species involved and timing of treatment play a critical ro",
+"title": "Ebola",
+"url": "https://en.wikipedia.org/wiki/Ebola"
+},
+"economic-bubble": {
+"desc": "Temporary spike in asset prices",
+"extract": "An economic bubble is a period when current asset prices greatly exceed their intrinsic valuation, where the valuation is justified by underlying long-term fundamentals of the asset. Bubbles can be caused by overly optimistic projections about the scale and sustainability of growth, and/or by the belief that intrinsic valuation is no longer relevant when making an investment. They have appeared in most asset classes, including stocks, commodities, real estate, and even esoteric assets. Bubbles usually form as a result of either excess liquidity in markets, and/or changed investor psychology. Large multi-asset bubbles are attributed to central banking liquidity.",
+"title": "Economic bubble",
+"url": "https://en.wikipedia.org/wiki/Economic_bubble"
+},
+"economic-voting": {
+"desc": "Political science perspective emphasizing the role of the economy in voting decisions",
+"extract": "In political science, economic voting is a theoretical perspective which argues that voter behavior is heavily influenced by the economic conditions in their country at the time of the election. According to the classical form of this perspective, voters tend to vote more in favor of the incumbent candidate and party when the economy is doing well than when it is doing poorly. This view has been supported by considerable empirical evidence. There is a substantial literature which shows that across the world's democracies, economic conditions shape electoral outcomes. Economic voting is less likely when it is harder for voters to attribute economic performance to specific parties and candidat",
+"title": "Economic voting",
+"url": "https://en.wikipedia.org/wiki/Economic_voting"
+},
+"economy-of-the-united-kingdom": {
+"desc": "",
+"extract": "The United Kingdom has a highly developed social market economy. In 2026, the United Kingdom is the fifth-largest national economy in the world measured by nominal gross domestic product (GDP), ninth-largest by purchasing power parity (PPP), and about 21st by nominal GDP per capita, constituting 3.33% of world GDP and 2.13% by purchasing power parity (PPP).",
+"title": "Economy of the United Kingdom",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_United_Kingdom"
+},
+"economy-of-the-united-states": {
+"desc": "",
+"extract": "The United States has a highly developed and diversified market-oriented economy. It is the world's largest economy by nominal GDP, generating 26% of global economic output. It is the second-largest by purchasing power parity (PPP). On a per capita basis, the U.S. ranks ninth-highest nominal GDP per capita and 10th-highest GDP per capita by PPP. The U.S. dollar is the world's foremost reserve currency with widespread international usage and serve as reference standard for the petrodollar and eurodollar. Since the end of World War II, the U.S. economy has achieved relatively steady growth, low unemployment and inflation, along with rapid advances in technology. The American economy is fueled ",
+"title": "Economy of the United States",
+"url": "https://en.wikipedia.org/wiki/Economy_of_the_United_States"
+},
+"ectopic-pregnancy": {
+"desc": "Attachment of an embryo outside the uterus",
+"extract": "\n\t\nEctopic pregnancy is a complication of pregnancy in which the embryo attaches outside the uterus. This complication has also been referred to as an extrauterine pregnancy. Signs and symptoms classically include abdominal pain and vaginal bleeding, but fewer than 50 percent of affected women have both of these symptoms. The pain may be described as sharp, dull, or crampy. Pain may also spread to the shoulder if bleeding into the abdomen has occurred. Severe bleeding may result in a fast heart rate, fainting, or shock. With very rare exceptions, the fetus is unable to survive, and the risk of maternal death is high.",
+"title": "Ectopic pregnancy",
+"url": "https://en.wikipedia.org/wiki/Ectopic_pregnancy"
+},
+"eduardo-marb-n": {
+"desc": "Cuban-American cardiologist",
+"extract": "Eduardo Marb\u00e1n is a Cuban-American cardiologist and medical researcher. He is executive director of the Smidt Heart Institute at Cedars-Sinai Medical Center in Los Angeles, where he has led research and implementation of cardiac stem-cell therapy and regenerative medicine.",
+"title": "Eduardo Marb\u00e1n",
+"url": "https://en.wikipedia.org/wiki/Eduardo_Marb%C3%A1n"
+},
+"edward-blum": {
+"missing": true
+},
+"effective-altruism": {
+"desc": "Philosophical and social movement",
+"extract": "Effective altruism (EA) is a 21st-century philosophical and social movement that advocates impartially calculating benefits and prioritizing causes to provide the greatest good. Proponents describe the movement as \"using evidence and reason to figure out how to benefit others as much as possible, and taking action on that basis\".\nPeople who pursue the goals of effective altruism, who are sometimes called effective altruists, follow a variety of approaches, such as donating to charities and choosing careers, with the goal of maximising positive impact. The movement has spurred the creation of research centers, advisory organizations, and charities, which have collectively directed billions of",
+"title": "Effective altruism",
+"url": "https://en.wikipedia.org/wiki/Effective_altruism"
+},
+"el-ni-o-southern-oscillation": {
+"desc": "Global climate phenomenon",
+"extract": "El Ni\u00f1o\u2013Southern Oscillation (ENSO) is a global climate phenomenon that manifests as fluctuations in sea surface temperatures over the tropical Pacific Ocean. The warming phase of the sea surface temperature is known as \"El Ni\u00f1o\" and the cooling phase as \"La Ni\u00f1a\". It affects the climate of much of the tropics and subtropics, and has links (teleconnections) to higher-latitude regions of the world. The Southern Oscillation is the accompanying atmospheric oscillation, which is coupled with the sea temperature change. Numerous atmospheric characteristics respond to the oscillation including wind, surface air pressure and cloudiness.",
+"title": "El Ni\u00f1o\u2013Southern Oscillation",
+"url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+},
+"election-administration": {
+"desc": "Preparing and implementing elections",
+"extract": "\nElection administration is the process of preparing for and then implementing an election. Elections may be administered in either democracies or autocracies, and some countries or jurisdictions have more experienced and effective election administrations than others. Factors that affect the quality and legitimacy of election administration include the institutional rules of a country and the size of the election jurisdiction, while election administration can in turn determine the legitimacy of the election and shape voters' confidence in election results.",
+"title": "Election administration",
+"url": "https://en.wikipedia.org/wiki/Election_administration"
+},
+"electroencephalography": {
+"desc": "Electrophysiological method to record electrical activity of the brain",
+"extract": "Electroencephalography (EEG)\nis a method to record an electrogram of the spontaneous electrical activity of the brain. The bio signals detected by EEG have been shown to represent the postsynaptic potentials of pyramidal neurons in the neocortex and allocortex. It is typically non-invasive, with the EEG electrodes placed along the scalp using the International 10\u201320 system, or variations of it. Electrocorticography, involving surgical placement of electrodes, is sometimes called \"intracranial EEG\". EEG is widely used both as a clinical diagnostic tool, particularly in epilepsy, and as a research tool in neuroscience. Clinical interpretation of EEG recordings is performed by visual inspection",
+"title": "Electroencephalography",
+"url": "https://en.wikipedia.org/wiki/Electroencephalography"
+},
+"electronic-arts": {
+"desc": "American video game company",
+"extract": "Electronic Arts Inc. (EA) is an American video game company headquartered in Redwood City, California, United States. Founded in May 1982 by former Apple employee Trip Hawkins, the company was a pioneer of the early home computer game industry and promoted the designers and programmers responsible for its games as \"software artists\". EA published numerous games and some productivity software for personal computers, all of which were developed by external individuals or groups until 1987's Skate or Die! The company shifted toward internal game studios, often through acquisitions, such as Distinctive Software becoming EA Canada in 1991.",
+"title": "Electronic Arts",
+"url": "https://en.wikipedia.org/wiki/Electronic_Arts"
+},
+"elliptic-curve-cryptography": {
+"desc": "Approach to public-key cryptography",
+"extract": "Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. ECC allows smaller keys to provide equivalent security, compared to cryptosystems based on modular exponentiation in finite fields, such as the RSA cryptosystem and ElGamal cryptosystem. Elliptic curves are applicable for key agreement, digital signatures, pseudo-random generators and other tasks. Indirectly, they can be used for encryption by combining the key agreement with a symmetric encryption scheme. They are also used in several integer factorization algorithms that have applications in cryptography, such as Lenstra elliptic-curve factoriz",
+"title": "Elliptic-curve cryptography",
+"url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+},
+"elon-musk": {
+"desc": "Industrialist (born 1971)",
+"extract": "Elon Reeve Musk is an industrialist. He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, briefly becoming the only trillionaire in June 2026; as of November 2026, Forbes estimates his net worth to be $849.7 billion.",
+"title": "Elon Musk",
+"url": "https://en.wikipedia.org/wiki/Elon_Musk"
+},
+"emergency-medical-services": {
+"desc": "Services providing acute medical care",
+"extract": "Emergency medical services (EMS), also known as ambulance services, pre-hospital care, or paramedic services, are emergency services that provide urgent pre-hospital treatment and stabilisation for serious illness and injuries and transport to definitive care. They may also be known as a first aid squad, FAST squad, emergency squad, ambulance squad, ambulance corps, life squad or by other initialisms such as EMAS or EMARS.",
+"title": "Emergency medical services",
+"url": "https://en.wikipedia.org/wiki/Emergency_medical_services"
+},
+"european-union": {
+"desc": "Supranational political and economic union",
+"extract": "The European Union (EU) is a political and economic union of 27 member states that are located primarily in Europe. A supranational union with a total area of 4,233,255\u00a0km2 (1,634,469\u00a0sq\u00a0mi) and an estimated population of just under 452\u00a0million as of 2026, its member states generated a nominal gross domestic product (GDP) of around \u20ac18.802 trillion in 2025, accounting for approximately one sixth of global economic output. The EU is often described as a sui generis political entity combining characteristics of both a federation and a confederation.",
+"title": "European Union",
+"url": "https://en.wikipedia.org/wiki/European_Union"
 }
 }
