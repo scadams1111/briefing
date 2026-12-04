@@ -173,6 +173,12 @@
 "title": "Association of American Medical Colleges",
 "url": "https://en.wikipedia.org/wiki/Association_of_American_Medical_Colleges"
 },
+"association-of-southeast-asian-nations": {
+"desc": "Intergovernmental forum of Southeast Asian nations",
+"extract": "The Association of Southeast Asian Nations is an intergovernmental forum of all 11 states in Southeast Asia. ASEAN primarily focuses on Southeast Asian economic development, peaceful coexistence and adherence to international norms. ASEAN operates on the principle of consensus and respecting national sovereignty, meaning that ASEAN as a whole cannot force another member state to change its domestic laws.",
+"title": "ASEAN",
+"url": "https://en.wikipedia.org/wiki/ASEAN"
+},
 "asylum-in-the-united-states": {
 "desc": "",
 "extract": "A specified number of legally defined refugees who are granted refugee status outside the United States are annually admitted under 8\u00a0U.S.C.\u00a0\u00a7\u00a01157 for firm resettlement. Other people enter the United States with or without inspection, and apply for asylum under section 1158.",
@@ -214,6 +220,12 @@
 "extract": "Autism, also known as autism spectrum disorder (ASD), is a condition characterized by impairment in social communication and interaction, as well as a need or strong preference for predictability and routine, sensory processing differences, focused interests, or repetitive behaviors. Features of autism are present from early childhood and the condition typically persists throughout life. Autism is classified as a neurodevelopmental disorder, and a diagnosis requires professional assessment that these characteristics cause significant challenges in daily life beyond what is expected given a person's age and social environment. Because autism is a spectrum disorder, presentations vary and supp",
 "title": "Autism",
 "url": "https://en.wikipedia.org/wiki/Autism"
+},
+"automation": {
+"desc": "Use of various control systems for operating equipment",
+"extract": "Automation describes a wide range of technologies that reduce human intervention in processes, mainly by predetermining decision criteria, subprocess relationships, and related actions, as well as embodying those predeterminations in machines. Automation has been achieved by various means including mechanical, hydraulic, pneumatic, electrical, electronic devices, and computers, usually in combination. Complicated systems, such as modern factories, airplanes, and ships typically use combinations of all of these techniques. The benefits of automation includes labor savings, reducing waste, savings in electricity costs, savings in material costs, and improvements to quality, accuracy, and preci",
+"title": "Automation",
+"url": "https://en.wikipedia.org/wiki/Automation"
 },
 "axis-of-resistance": {
 "desc": "Iran-led military coalition in West Asia",
@@ -265,6 +277,12 @@
 },
 "biosecure-act": {
 "missing": true
+},
+"biosecurity": {
+"desc": "Preventive measures designed to reduce the risk of infectious disease transmission",
+"extract": "Biosecurity refers to measures aimed at preventing the introduction or spread of harmful organisms intentionally or unintentionally outside their native range or within new environments. In agriculture, these measures are aimed at protecting food crops and livestock from pests, invasive species, and other organisms not conducive to the welfare of the human population. The term includes biological threats to people, including those from pandemic diseases and bioterrorism. The definition has sometimes been broadened to embrace other concepts, and it is used for different purposes in different contexts.",
+"title": "Biosecurity",
+"url": "https://en.wikipedia.org/wiki/Biosecurity"
 },
 "biotechnology": {
 "desc": "Field of science that uses cells for the creation of products",
@@ -398,6 +416,12 @@
 "title": "Charlie Munger",
 "url": "https://en.wikipedia.org/wiki/Charlie_Munger"
 },
+"china": {
+"desc": "Country in East Asia",
+"extract": "China, officially the People's Republic of China (PRC), is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions. Beijing is the capital, while Shanghai is the most populous city by urban area. Its geography features the Central Plain, major rivers such as the Yangtze and Yellow River, deserts, subtropical and temperate forests, plateaus, and mountain ranges such as the Himalayas. It is the world's second-most populous country after India, with a population exceeding 1.4\u00a0billion. Covering 9.6\u00a0million square kilometers (3,700,000\u00a0sq\u00a0mi), it is the third largest country by area.",
+"title": "China",
+"url": "https://en.wikipedia.org/wiki/China"
+},
 "china-united-states-relations": {
 "desc": "Bilateral relations",
 "extract": "The relationship between the People's Republic of China (PRC) and the United States (US) has been complex and at times tense since the establishment of the PRC on 1 October 1949 and the subsequent retreat of the government of the Republic of China to Taiwan. After the normalization of relations in the 1970s, the US\u2013China relationship has been marked by persistent disputes including China's economic policies, the political status of Taiwan and territorial disputes in the South China Sea. Despite these tensions, the two nations have significant economic ties and are deeply interconnected, while also engaging in strategic competition on the global stage. As of 2026, the US and China are the wor",
@@ -449,11 +473,23 @@
 "title": "Cloud computing",
 "url": "https://en.wikipedia.org/wiki/Cloud_computing"
 },
+"cloudflare": {
+"desc": "American technology company",
+"extract": "Cloudflare, Inc., is an American technology company headquartered in San Francisco, California, that provides a range of internet services, including content delivery network (CDN) services, cloud cybersecurity, DDoS mitigation, and ICANN-accredited domain registration. The company's services act primarily as a reverse proxy between website visitors and a customer's hosting provider, improving performance and protecting against malicious traffic.",
+"title": "Cloudflare",
+"url": "https://en.wikipedia.org/wiki/Cloudflare"
+},
 "codeine": {
 "desc": "Opiate and prodrug of morphine used to treat pain",
 "extract": "Codeine is an opiate and prodrug of morphine mainly used to treat pain, coughing, and diarrhea. It is commonly used as a recreational drug. It is found naturally in the sap of the opium poppy, Papaver somniferum. It is typically used to treat mild to moderate degrees of pain. Greater benefit may occur when combined with paracetamol (acetaminophen) as codeine/paracetamol or a nonsteroidal anti-inflammatory drug (NSAID) such as aspirin or ibuprofen. Evidence does not support its use for acute cough suppression in children. In Europe, it is not recommended as a cough medicine for those under 12 years of age. It is generally taken orally. It usually starts working after half an hour, with maximu",
 "title": "Codeine",
 "url": "https://en.wikipedia.org/wiki/Codeine"
+},
+"cognitive-psychology": {
+"desc": "Subdiscipline of psychology",
+"extract": "Cognitive psychology is the scientific study of human mental processes such as attention, language use, memory, perception, problem solving, creativity, and reasoning. It deals with the perception of information, understanding, thoughts, and formulation and production of answers. Cognitive psychology originated in the 1960s in a break from behaviorism, which held from the 1920s to 1950s that unobservable mental processes were outside the realm of empirical science. This break came as researchers in linguistics, cybernetics, and applied psychology used models of mental processing to explain human behavior. Work derived from cognitive psychology was integrated into other branches of psychology",
+"title": "Cognitive psychology",
+"url": "https://en.wikipedia.org/wiki/Cognitive_psychology"
 },
 "cohesin": {
 "desc": "Protein complex that regulates the separation of sister chromatids during cell division",
@@ -496,6 +532,12 @@
 "extract": "In philosophy of mind, the computational theory of mind (CTM), also known as computationalism, is a family of views that hold that the human mind is an information processing system and that cognition and consciousness together are a form of computation. It is closely related to functionalism, a broader theory that defines mental states by what they do rather than what they are made of.",
 "title": "Computational theory of mind",
 "url": "https://en.wikipedia.org/wiki/Computational_theory_of_mind"
+},
+"computer-aided-design": {
+"desc": "Constructing product by means of computer",
+"extract": "Computer-aided design (CAD) is the use of computers to aid in the creation, modification, analysis, or optimization of a design. This software is used to increase the productivity of the designer, improve the quality of design, improve communications through documentation, and to create a database for manufacturing. Designs made through CAD software help protect products and inventions when used in patent applications. CAD output is often in the form of electronic files for print, machining, or other manufacturing operations. The terms computer-aided drafting (CAD) and computer-aided design and drafting (CADD) are also used.",
+"title": "Computer-aided design",
+"url": "https://en.wikipedia.org/wiki/Computer-aided_design"
 },
 "computer-programming": {
 "desc": "Process to create executable computer programs",
@@ -671,11 +713,23 @@
 "title": "Depth of field",
 "url": "https://en.wikipedia.org/wiki/Depth_of_field"
 },
+"diabetes-obesity-and-metabolism": {
+"desc": "Academic journal",
+"extract": "Diabetes, Obesity and Metabolism is a monthly peer-reviewed medical journal established in 1999 covering research on diabetes, obesity, and metabolism. The journal has a 2024 Clarivate impact factor of 5.7.",
+"title": "Diabetes, Obesity and Metabolism",
+"url": "https://en.wikipedia.org/wiki/Diabetes%2C_Obesity_and_Metabolism"
+},
 "digital-detox": {
 "desc": "Process of not using digital devices",
 "extract": "A digital detox is a deliberate break from digital devices to mitigate screen overuse and promote offline activities. Emerging in response to increasing technology use, the practice addresses concerns about screen addiction's impact on health and mental well-being. Detox approaches range from setting limits on device usage to complete abstinence, sometimes supported by dedicated retreats or travel packages. Though digital detoxes have shown positive effects on focus, relationships, and overall well-being, they may also raise social pressures and fear of missing out (FOMO).",
 "title": "Digital detox",
 "url": "https://en.wikipedia.org/wiki/Digital_detox"
+},
+"diplomacy": {
+"desc": "Practice of conducting negotiations between representatives of groups or states",
+"extract": "Diplomacy is the communication by representatives of state, intergovernmental, or non-governmental institutions intended to influence events in the international system.",
+"title": "Diplomacy",
+"url": "https://en.wikipedia.org/wiki/Diplomacy"
 },
 "disease-elimination": {
 "missing": true
@@ -851,10 +905,34 @@
 "title": "Emergency medical services",
 "url": "https://en.wikipedia.org/wiki/Emergency_medical_services"
 },
+"entrepreneurship": {
+"desc": "Taking financial risks in the hope of profit",
+"extract": "Entrepreneurship is the creation or extraction of economic value through identification and commercialization of opportunities to deliver products or services, a process that typically requires considerable innovation, initiative, and risk-taking to establish and grow an enterprise.",
+"title": "Entrepreneurship",
+"url": "https://en.wikipedia.org/wiki/Entrepreneurship"
+},
 "european-union": {
 "desc": "Supranational political and economic union",
 "extract": "The European Union (EU) is a political and economic union of 27 member states that are located primarily in Europe. A supranational union with a total area of 4,233,255\u00a0km2 (1,634,469\u00a0sq\u00a0mi) and an estimated population of just under 452\u00a0million as of 2026, its member states generated a nominal gross domestic product (GDP) of around \u20ac18.802 trillion in 2025, accounting for approximately one sixth of global economic output. The EU is often described as a sui generis political entity combining characteristics of both a federation and a confederation.",
 "title": "European Union",
 "url": "https://en.wikipedia.org/wiki/European_Union"
+},
+"evan-gershkovich": {
+"desc": "American journalist (born 1991)",
+"extract": "Evan Gershkovich is an American journalist and reporter at The Wall Street Journal covering Russia.",
+"title": "Evan Gershkovich",
+"url": "https://en.wikipedia.org/wiki/Evan_Gershkovich"
+},
+"existential-risk": {
+"desc": "Hypothetical global-scale disaster risk",
+"extract": "A global catastrophic risk or a doomsday scenario is a hypothetical event that could damage human well-being on a global scale, endangering or even destroying modern civilization. Existential risk is a related term limited to events that could cause full-blown human extinction or permanently and drastically curtail humanity's existence or potential.",
+"title": "Global catastrophic risk",
+"url": "https://en.wikipedia.org/wiki/Global_catastrophic_risk"
+},
+"existential-risk-from-artificial-general-intelligence": {
+"desc": "Hypothesized risk to human existence",
+"extract": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values.",
+"title": "Existential risk from artificial intelligence",
+"url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
 }
 }
