@@ -62,6 +62,12 @@
 "alliance-for-regenerative-medicine": {
 "missing": true
 },
+"alphafold": {
+"desc": "Artificial intelligence program by DeepMind",
+"extract": "AlphaFold is an artificial intelligence (AI) program developed by DeepMind, a subsidiary of Alphabet, which performs predictions of protein structure. It is designed using deep learning techniques.",
+"title": "AlphaFold",
+"url": "https://en.wikipedia.org/wiki/AlphaFold"
+},
 "alternating-current": {
 "desc": "Electric current that periodically reverses direction",
 "extract": "Alternating current (AC) is an electric current that periodically reverses direction and changes its magnitude continuously with time, in contrast to direct current (DC), which flows only in one direction. Alternating current is the form in which electric power is delivered to businesses and residences, and it is the form of electrical energy that consumers typically use when they plug kitchen appliances, televisions, fans and electric lamps into a wall socket. The abbreviations AC and DC are often used to mean simply alternating and direct, respectively, as when they modify current or voltage.",
@@ -145,6 +151,12 @@
 "extract": "Pakistani architecture is intertwined with the architecture of the broader Indian subcontinent. Major historical architectural styles include Hindu temple, Buddhist, Jain, Indo-Islamic, Mughal and Indo-Saracenic architecture, all of which have many regional varieties. In the mid-3rd millennium BC, the land that is now Pakistan witnessed the rise of the Indus Valley Civilisation\u2014South Asia's first great urban culture\u2014marked by advanced city planning and enduring architectural marvels, some of which survive to this day. This was followed by the Gandhara style of Buddhist architecture that borrowed elements from ancient Greece. These remnants are visible in the Gandhara capital of Taxila.",
 "title": "Pakistani architecture",
 "url": "https://en.wikipedia.org/wiki/Pakistani_architecture"
+},
+"arctic-national-wildlife-refuge": {
+"desc": "Protected area in Alaska",
+"extract": "The Arctic National Wildlife Refuge or Arctic Refuge is a national wildlife refuge in northeastern Alaska, United States, on traditional I\u00f1upiaq and Gwich'in lands. The refuge covers an area of 19,286,722 acres (78,050.59\u00a0km2) in the Alaska North Slope region, with a northern coastline and vast inland forest, taiga, and tundra regions. ANWR is the largest national wildlife refuge in the country, slightly larger than the Yukon Delta National Wildlife Refuge. The refuge is administered from offices in Fairbanks. ANWR is home to a diverse range of endemic mammal species; notably, it is one of the few North American locations with all three endemic American bears, the polar bear, grizzly bear, a",
+"title": "Arctic National Wildlife Refuge",
+"url": "https://en.wikipedia.org/wiki/Arctic_National_Wildlife_Refuge"
 },
 "artificial-general-intelligence": {
 "desc": "Type of hypothetical AI with wide-ranging abilities",
@@ -245,6 +257,12 @@
 "title": "Genome editing",
 "url": "https://en.wikipedia.org/wiki/Genome_editing"
 },
+"bears-ears-national-monument": {
+"desc": "Protected area in Utah",
+"extract": "Bears Ears National Monument is a United States national monument located in San Juan County in southeastern Utah, established by President Barack Obama by presidential proclamation on December 28, 2016. The monument currently protects roughly 121,000 acres of public land surrounding the Bears Ears\u2014a pair of buttes\u2014and the Indian Creek corridor rock climbing area. The Native American names for the buttes have the same meaning in each of the languages represented in the region. The names are listed in the presidential proclamation as \"Hoon\u2019Naqvut, Shash J\u00e1a [sic], Kwiyaghat\u0289 N\u00fckavachi/Kwiyagatu Nukavachi, Ansh An Lashokdiwe\"\u2014all four mean \"Bears Ears\".",
+"title": "Bears Ears National Monument",
+"url": "https://en.wikipedia.org/wiki/Bears_Ears_National_Monument"
+},
 "belt-and-road-initiative": {
 "desc": "Chinese global infrastructure project",
 "extract": "The Belt and Road Initiative, also known as One Belt One Road and sometimes called the New Silk Road, is a global infrastructure and economic development strategy pursued by the government of China since 2013. It includes projects in more than 150 countries spanning ports, railways, highways, power stations, aviation, and telecommunications.",
@@ -296,6 +314,18 @@
 "title": "Boolean satisfiability problem",
 "url": "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem"
 },
+"bortle-scale": {
+"desc": "Scale for measuring the brightness of the night sky",
+"extract": "The Bortle dark-sky scale is a nine-level numeric scale that measures the night sky's brightness of a particular location. It characterizes the observability of celestial objects, taking into account the interference caused by light pollution. Amateur astronomer John E. Bortle created the scale and published it in the February 2001 edition of Sky & Telescope magazine to help skywatchers evaluate and compare the darkness of night-sky observing sites.",
+"title": "Bortle scale",
+"url": "https://en.wikipedia.org/wiki/Bortle_scale"
+},
+"boundary-waters-canoe-area-wilderness": {
+"desc": "Wilderness area in Minnesota, United States",
+"extract": "The Boundary Waters Canoe Area Wilderness is a vast wilderness in the Superior National Forest of northeastern Minnesota. It comprises 1,090,000 acres (440,000\u00a0ha) of pristine forests, glacial lakes, and streams. Located at the Boundary Waters, it is administered by the United States Forest Service.",
+"title": "Boundary Waters Canoe Area Wilderness",
+"url": "https://en.wikipedia.org/wiki/Boundary_Waters_Canoe_Area_Wilderness"
+},
 "bowling-alone": {
 "desc": "2000 nonfiction book by Robert Putnam",
 "extract": "Bowling Alone: The Collapse and Revival of American Community is a 2000 nonfiction book by Robert D. Putnam. It was developed from his 1995 essay entitled \"Bowling Alone: America's Declining Social Capital\" in the Journal of Democracy. Putnam surveys the decline of social capital in the United States since 1950. He has described the reduction in all the forms of in-person social intercourse upon which Americans used to found, educate, and enrich the fabric of their social lives. He argues that this undermines the active civic engagement which a strong democracy requires from its citizens.",
@@ -325,6 +355,12 @@
 "extract": "Bullshit Jobs: A Theory is a 2018 book by the American anthropologist David Graeber that postulates the existence of meaningless jobs which cause psychological harm. He contends that over half of societal work is pointless and becomes psychologically destructive because workers are required to pretend their role is not as pointless or harmful as they know it to be. Graeber classifies a job as bullshit if society would be no worse off if such job(s) disappeared, and names five classes of meaningless jobs: flunkies, goons, duct tapers, box tickers, and taskmasters. He argues that the association of labor with virtuous suffering is recent in human history and proposes universal basic income as ",
 "title": "Bullshit Jobs",
 "url": "https://en.wikipedia.org/wiki/Bullshit_Jobs"
+},
+"bureau-of-land-management": {
+"desc": "Agency within the US Department of the Interior",
+"extract": "The Bureau of Land Management (BLM) is an agency within the United States Department of the Interior responsible for administering U.S. federal lands, including all lands in the public domain. Headquartered in Washington, D.C., the BLM oversees more than 247.3\u00a0million acres (1,001,000\u00a0km2) of land, or one-eighth of the United States's total landmass.",
+"title": "Bureau of Land Management",
+"url": "https://en.wikipedia.org/wiki/Bureau_of_Land_Management"
 },
 "business-model": {
 "desc": "Description of how businesses operate",
@@ -409,6 +445,12 @@
 "extract": "The Centers for Medicare & Medicaid Services (CMS) is a federal agency within the United States Department of Health and Human Services (HHS) that administers the Medicare program and works in partnership with state governments to administer Medicaid, the Children's Health Insurance Program (CHIP), and health insurance portability standards. In addition to these programs, CMS has other responsibilities, including the administrative simplification standards from the Health Insurance Portability and Accountability Act of 1996 (HIPAA), quality standards in long-term care facilities through its survey and certification process, clinical laboratory quality standards under the Clinical Laboratory ",
 "title": "Centers for Medicare & Medicaid Services",
 "url": "https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services"
+},
+"chaco-culture-national-historical-park": {
+"desc": "U.S. national park in New Mexico",
+"extract": "Chaco Culture National Historical Park is a United States National Historical Park in the American Southwest hosting a large concentration of pre-Columbian Indigenous ruins of pueblos. The park is in northwestern New Mexico, between Albuquerque and Farmington, in a remote canyon cut by the Chaco Wash. Containing the most sweeping collection of ancient ruins north of Mexico, the park preserves one of the most important cultural and historical areas in the United States.",
+"title": "Chaco Culture National Historical Park",
+"url": "https://en.wikipedia.org/wiki/Chaco_Culture_National_Historical_Park"
 },
 "charlie-munger": {
 "desc": "American businessman (1924\u20132023)",
@@ -590,6 +632,12 @@
 "title": "Craft",
 "url": "https://en.wikipedia.org/wiki/Craft"
 },
+"creatine-kinase": {
+"desc": "Class of enzymes",
+"extract": "Creatine kinase (CK), also known as creatine phosphokinase (CPK) or phosphocreatine kinase, is an enzyme expressed by various tissues and cell types. CK catalyses the conversion of creatine and uses adenosine triphosphate (ATP) to create phosphocreatine (PCr) and adenosine diphosphate (ADP). This CK enzyme reaction is reversible and thus ATP can be generated from PCr and ADP.",
+"title": "Creatine kinase",
+"url": "https://en.wikipedia.org/wiki/Creatine_kinase"
+},
 "crimes-against-humanity": {
 "desc": "Concept in international law",
 "extract": "Crimes against humanity are certain crimes committed as part of a large-scale attack against civilians. Unlike war crimes, crimes against humanity can be committed during both peace and war and against a state's own nationals as well as foreign nationals. Together with war crimes, genocide, and the crime of aggression, crimes against humanity are one of the core crimes of international criminal law and, like other crimes against international law, have no temporal or jurisdictional limitations on prosecution.",
@@ -607,6 +655,12 @@
 "extract": "CRISPR gene editing (; is a genetic engineering technique in molecular biology by which the genomes of living organisms may be modified. It is based on a simplified version of the bacterial CRISPR-Cas9 antiviral defense system. By delivering the Cas9 nuclease complexed with a synthetic guide RNA into a cell, the cell's genome can be cut at a desired location, allowing existing genes to be removed or new ones added in vivo.",
 "title": "CRISPR gene editing",
 "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+},
+"cryobiology": {
+"desc": "Study of effects of extreme low temperatures on life",
+"extract": "Cryobiology is the branch of biology that studies the effects of low temperatures on living things within Earth's cryosphere or in science. The word cryobiology is derived from the Greek words \u03ba\u03c1\u1fe7\u03bf\u03c2 [kryos], \"cold\", \u03b2\u03af\u03bf\u03c2 [bios], \"life\", and \u03bb\u03cc\u03b3\u03bf\u03c2 [logos], \"word\". In practice, cryobiology is the study of biological material or systems at temperatures below normal. Materials or systems studied may include proteins, cells, tissues, organs, or whole organisms. Temperatures may range from moderately hypothermic conditions to cryogenic temperatures.",
+"title": "Cryobiology",
+"url": "https://en.wikipedia.org/wiki/Cryobiology"
 },
 "cryptocurrency": {
 "desc": "Digital asset using a distributed ledger",
@@ -664,6 +718,12 @@
 "extract": "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light. Dark matter is implied by gravitational effects that cannot be explained by general relativity unless more matter is present than can be observed. Such effects occur in the context of formation and evolution of galaxies, gravitational lensing, the observable universe's current structure, mass position in galactic collisions, the motion of galaxies within galaxy clusters, and cosmic microwave background anisotropies. Dark matter is thought to serve as gravitational scaffolding for cosmic structures. After the Big Bang, dark matter clum",
 "title": "Dark matter",
 "url": "https://en.wikipedia.org/wiki/Dark_matter"
+},
+"dark-sky-preserve": {
+"desc": "Area that restricts artificial light pollution",
+"extract": "A dark-sky preserve (DSP) is an area, usually surrounding a park or observatory, that restricts or reduces light pollution or maintains and protects naturally dark night skies. Different terms have been used to describe these areas as national organizations and governments have worked independently to create programs. DarkSky International (DarkSky) uses \"International Dark Sky Reserve\" (IDSR) and \"International Dark Sky Park\" (IDSP) among others when certifying Dark Sky Places.",
+"title": "Dark-sky preserve",
+"url": "https://en.wikipedia.org/wiki/Dark-sky_preserve"
 },
 "david-brooks-commentator": {
 "desc": "American journalist, commentator, editor (born 1961)",
@@ -887,6 +947,12 @@
 "title": "Electronic Arts",
 "url": "https://en.wikipedia.org/wiki/Electronic_Arts"
 },
+"elizabeth-warren": {
+"desc": "American politician (born 1949)",
+"extract": "Elizabeth Ann Warren is an American politician and former law professor serving as the senior United States senator from Massachusetts, a seat she has held since 2013. A member of the Democratic Party and regarded as a progressive, Warren has focused on consumer protection, equitable economic opportunity, and the social safety net while in the Senate. Warren was also a candidate in the 2020 Democratic Party presidential primaries, ultimately finishing third after Joe Biden and Bernie Sanders.",
+"title": "Elizabeth Warren",
+"url": "https://en.wikipedia.org/wiki/Elizabeth_Warren"
+},
 "elliptic-curve-cryptography": {
 "desc": "Approach to public-key cryptography",
 "extract": "Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. ECC allows smaller keys to provide equivalent security, compared to cryptosystems based on modular exponentiation in finite fields, such as the RSA cryptosystem and ElGamal cryptosystem. Elliptic curves are applicable for key agreement, digital signatures, pseudo-random generators and other tasks. Indirectly, they can be used for encryption by combining the key agreement with a symmetric encryption scheme. They are also used in several integer factorization algorithms that have applications in cryptography, such as Lenstra elliptic-curve factoriz",
@@ -923,6 +989,12 @@
 "title": "Evan Gershkovich",
 "url": "https://en.wikipedia.org/wiki/Evan_Gershkovich"
 },
+"evolutionary-biology": {
+"desc": "Study of the evolution of life",
+"extract": "Evolutionary biology is a subfield of biology that analyzes the four mechanisms of evolution: natural selection, mutation, genetic drift, and gene flow. Natural selection was independently discovered as the engine of evolution by Charles Darwin and Alfred Russel Wallace, based on patterns in the geographic distribution of species. Gregor Mendel discovered the laws of heredity. R. A. Fisher unified Darwin and Mendel in the modern synthesis.",
+"title": "Evolutionary biology",
+"url": "https://en.wikipedia.org/wiki/Evolutionary_biology"
+},
 "existential-risk": {
 "desc": "Hypothetical global-scale disaster risk",
 "extract": "A global catastrophic risk or a doomsday scenario is a hypothetical event that could damage human well-being on a global scale, endangering or even destroying modern civilization. Existential risk is a related term limited to events that could cause full-blown human extinction or permanently and drastically curtail humanity's existence or potential.",
@@ -934,5 +1006,95 @@
 "extract": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values.",
 "title": "Existential risk from artificial intelligence",
 "url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
+},
+"expertise": {
+"desc": "Person with broad and profound competence in a particular field",
+"extract": "An expert is somebody who has a broad and deep understanding and competence in terms of knowledge, skill, and experience in a particular field or area of study, derived from both practice and education. Informally, an expert is someone widely recognized as a reliable source of technique or skill whose faculty for judging or deciding rightly, justly, or wisely is accorded authority and status by peers or the public in a specific well-distinguished domain. An expert, more generally, is a person with extensive knowledge or ability based on research, experience, or occupation and in a particular area of study. Experts are called in for advice on their respective subject, but they do not always a",
+"title": "Expert",
+"url": "https://en.wikipedia.org/wiki/Expert"
+},
+"export-control": {
+"desc": "Legislation regulating the export of harmful items",
+"extract": "Export control is legislation that regulates the export of goods, software and technology. Some items could potentially be useful for purposes that are contrary to the interest of the exporting country. These items are considered to be controlled. The export of controlled item is regulated to restrict the harmful use of those items. Many governments implement export controls. Typically, legislation lists and classifies the controlled items, classifies the destinations, and requires exporters to apply for a licence to a local government department.",
+"title": "Export control",
+"url": "https://en.wikipedia.org/wiki/Export_control"
+},
+"ezekiel-emanuel": {
+"desc": "American oncologist and bioethicist (born 1957)",
+"extract": "Ezekiel Jonathan \"Zeke\" Emanuel is an American oncologist and bioethicist. He is a senior fellow at the Center for American Progress. He is the current Vice Provost for Global Initiatives at the University of Pennsylvania and chair of the Department of Medical Ethics and Health Policy. Previously, Emanuel served as the Diane and Robert Levy University Professor at Penn. He holds a joint appointment at the University of Pennsylvania School of Medicine and the Wharton School and was formerly an associate professor at the Harvard Medical School until 1998 when he joined the National Institutes of Health.",
+"title": "Ezekiel Emanuel",
+"url": "https://en.wikipedia.org/wiki/Ezekiel_Emanuel"
+},
+"fair-division": {
+"desc": "Problem of sharing resources",
+"extract": "Fair division is an optimisation problem in game theory of dividing a set of resources among several parties who have an entitlement to them so that each party receives their due share. The central tenet of fair division is that such a division should be performed by the players themselves, without the need for external arbitration, as only the players themselves really know how they value the goods.",
+"title": "Fair division",
+"url": "https://en.wikipedia.org/wiki/Fair_division"
+},
+"false-confession": {
+"desc": "Admission of guilt for a crime one did not commit",
+"extract": "\nA false confession is an admission of guilt for a crime which the individual did not commit. Although such confessions seem counterintuitive, they can be made voluntarily, perhaps to protect a third party, or induced through coercive interrogation techniques. When some degree of coercion is involved, studies have found that subjects with low intelligence or with mental disorders are more likely to make such confessions. Young people are particularly vulnerable to confessing, especially when stressed, tired, or traumatized, and have a significantly higher rate of false confessions than adults. Many people have been convicted and punished for crimes they did not commit.",
+"title": "False confession",
+"url": "https://en.wikipedia.org/wiki/False_confession"
+},
+"far-right-politics-in-europe": {
+"missing": true
+},
+"fearless-fund": {
+"missing": true
+},
+"federal-reserve": {
+"desc": "Central banking system of the US",
+"extract": "The Federal Reserve System is the central banking system of the United States. It was created on December 23, 1913, with the enactment of the Federal Reserve Act, after a series of financial panics led to the desire for central control of the American monetary system. Although an instrument of the U.S. government, the Federal Reserve System is considered an independent central bank due to its structural insulation from political interference. Over the years, events such as the Great Depression in the 1930s and the Great Recession during the 2000s have led to the expansion of central bank's remit.",
+"title": "Federal Reserve",
+"url": "https://en.wikipedia.org/wiki/Federal_Reserve"
+},
+"federal-security-service": {
+"desc": "Principal security agency of Russia",
+"extract": "The Federal Security Service of the Russian Federation (FSB) is the principal security agency of Russia and the main successor agency to the Soviet Union's KGB; its immediate predecessor was the Federal Counterintelligence Service (FSK), which was reorganized into the FSB in 1995. The three major structural successor components of the former KGB that remain administratively independent of the FSB are the Foreign Intelligence Service (SVR), the Federal Protective Service (FSO), and the Main Directorate of Special Programs of the President of the Russian Federation (GUSP).",
+"title": "Federal Security Service",
+"url": "https://en.wikipedia.org/wiki/Federal_Security_Service"
+},
+"ferdinand-marcos-jr": {
+"desc": "President of the Philippines since 2022",
+"extract": "Ferdinand \"Bongbong\" Romualdez Marcos Jr., commonly referred to by the initials BBM or PBBM, is a Filipino politician who has served as the 17th president of the Philippines since 2022. He is the second child and only son of 10th president Ferdinand Marcos and former first lady Imelda Marcos.",
+"title": "Bongbong Marcos",
+"url": "https://en.wikipedia.org/wiki/Bongbong_Marcos"
+},
+"fertility-rate": {
+"desc": "Average lifetime number of children per woman",
+"extract": "The total fertility rate (TFR) of a population is the average number of children that are born to a biological female over their lifetime, if they were to experience the exact current age-specific fertility rates (ASFRs) through their lifetime, and they were to live from birth until the end of their reproductive life.",
+"title": "Total fertility rate",
+"url": "https://en.wikipedia.org/wiki/Total_fertility_rate"
+},
+"financial-action-task-force": {
+"desc": "Intergovernmental organization to combat money laundering and terrorism financing",
+"extract": "The Financial Action Task Force (FATF), also known by its French name, Groupe d'action financi\u00e8re (GAFI), is an intergovernmental organisation founded in 1989 on the initiative of the G7 to develop policies to combat money laundering and to maintain certain interest. In 2001, its mandate was expanded to include terrorism financing. The FATF Secretariat is administratively hosted at the OECD in Paris, but the two organisations are separate.",
+"title": "Financial Action Task Force",
+"url": "https://en.wikipedia.org/wiki/Financial_Action_Task_Force"
+},
+"fine-motor-skill": {
+"desc": "Coordination of small muscles, particularly of the hands and fingers, with the eyes",
+"extract": "\nFine motor skill or dexterity is the coordination of small muscles in movement with the eyes, hands and fingers. The complex levels of manual dexterity that humans exhibit can be related to the nervous system. Fine motor skills aid in the growth of intelligence and develop continuously throughout the stages of human development.",
+"title": "Fine motor skill",
+"url": "https://en.wikipedia.org/wiki/Fine_motor_skill"
+},
+"food-and-drug-administration": {
+"desc": "Federal agency of the United States Department of Health and Human Services",
+"extract": "The Food and Drug Administration (FDA) is a federal agency of the United States Department of Health and Human Services (HHS). The FDA is responsible for protecting and promoting public health through the control and supervision of food safety, tobacco products, caffeine products, dietary supplements, prescription and over-the-counter pharmaceutical drugs (medications), vaccines, biopharmaceuticals, blood transfusions, medical devices, electromagnetic radiation emitting devices (ERED), cosmetics, animal foods & feed, and veterinary products.",
+"title": "Food and Drug Administration",
+"url": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
+},
+"ford-foundation": {
+"desc": "American private foundation",
+"extract": "The Ford Foundation is an American private foundation with the stated goal of advancing human welfare. Created in 1936 by Edsel Ford and his father Henry Ford, it was originally funded by a $25,000 gift from Edsel Ford. By 1947, after the death of the two founders, the foundation owned 90% of the non-voting shares of the Ford Motor Company; the Ford family retained the voting shares. Between 1955 and 1974, the foundation sold its Ford Motor Company holdings and now plays no role in the automobile company.",
+"title": "Ford Foundation",
+"url": "https://en.wikipedia.org/wiki/Ford_Foundation"
+},
+"foreign-affairs": {
+"desc": "American academic journal",
+"extract": "Foreign Affairs is an American journal of international relations and U.S. foreign policy, published by the Council on Foreign Relations, a nonprofit, nonpartisan, membership organization and think tank specializing in U.S. foreign policy and international affairs. Founded on 15 September 1922, the print magazine is published every two months, while the website publishes articles daily and anthologies every other month.",
+"title": "Foreign Affairs",
+"url": "https://en.wikipedia.org/wiki/Foreign_Affairs"
 }
 }
