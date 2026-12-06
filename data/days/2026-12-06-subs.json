@@ -1,0 +1,93 @@
+[
+ {
+  "id": "4a27227bfaf2",
+  "url": "https://www.nytimes.com/2026/12/06/opinion/ai-regulation-science-fda.html",
+  "title": "A.I. Companies Are Doing Science Experiments. Regulate Them That Way.",
+  "headline": "Regulating AI Like Scientific Experiments Through the FDA",
+  "takeaway": "This piece argues that the FDA provides the most appropriate regulatory framework for overseeing the development and safety of AI technologies in scientific contexts.",
+  "source": "The New York Times",
+  "topic_name": "Opinion",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "aee323eded04",
+  "url": "https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html",
+  "title": "\u2018The Revolution Against Death\u2019 by Joshua Oppenheimer",
+  "headline": "Exploring the Quest for Immortality at a San Diego Conference",
+  "takeaway": "Joshua Oppenheimer examines the human desire for life extension through the lens of a recent conference held in San Diego.",
+  "source": "The New York Times",
+  "topic_name": "Opinion",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 8.0
+ },
+ {
+  "id": "c33c7743948b",
+  "url": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
+  "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
+  "headline": "The Ethical Dilemma of Managing Unused Embryos in Cryobanks",
+  "takeaway": "The author reflects on the complex personal and ethical challenges involved in deciding the fate of leftover embryos stored in cryobanks.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 8.0
+ },
+ {
+  "id": "6dd612a80b26",
+  "url": "https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html",
+  "title": "Planning for a Retirement They Didn\u2019t Think They\u2019d Live to See",
+  "headline": "Navigating Retirement After Outliving a Terminal Diagnosis",
+  "takeaway": "This story highlights the unique life planning challenges faced by individuals like Brandon Wright who survive beyond their original medical life expectancy.",
+  "source": "The New York Times",
+  "topic_name": "Business",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "ef90944f43a6",
+  "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+  "title": "Trump Waived the Pollution Rules at a Texas Plant. It\u2019s Spewing Carcinogens.",
+  "headline": "Regulatory Waivers Lead to Increased Carcinogen Emissions in Texas",
+  "takeaway": "The article details how industry lobbying for regulatory exemptions has resulted in significant environmental and public health concerns at a specific chemical plant.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "4bed970ac9b0",
+  "url": "https://www.theatlantic.com/national/2026/12/huang-hearing-washington-week/689688/?utm_source=feed",
+  "title": "What Jensen Huang\u2019s Hearing May Have Revealed",
+  "headline": "Insights from Jensen Huang\u2019s Recent Congressional Testimony",
+  "takeaway": "Bipartisan questioning of Nvidia\u2019s CEO provides a window into how policymakers are scrutinizing the leadership and influence of major AI hardware companies.",
+  "source": "The Atlantic",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "premium",
+  "score": 8.0
+ },
+ {
+  "id": "eab703c8c619",
+  "url": "https://www.newyorker.com/magazine/2026/12/14/divided-by-one-forrest-gander-poem",
+  "title": "\u201cDivided by One,\u201d by Forrest Gander",
+  "headline": "A Literary Exploration of Infidelity and Digital Distraction",
+  "takeaway": "This piece examines the intersection of personal betrayal and the pervasive, isolating nature of constant smartphone usage in modern relationships.",
+  "source": "The New Yorker",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-12-06",
+  "subscriber": true,
+  "section": "premium",
+  "score": 2.0
+ }
+]

@@ -1,4 +1,10 @@
 {
+"1973-chilean-coup-d-tat": {
+"desc": "Overthrow of President Salvador Allende",
+"extract": "The 1973 Chilean coup d'\u00e9tat was a military overthrow of the socialist president of Chile Salvador Allende and his Popular Unity coalition government. Allende, who was the first Marxist to be democratically elected president in a Latin American liberal democracy, faced significant social unrest and political tension with the opposition-controlled National Congress of Chile. On 11 September 1973, a group of military officers, led by General Augusto Pinochet, seized power in a coup, ending civilian rule.",
+"title": "1973 Chilean coup d'\u00e9tat",
+"url": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d'%C3%A9tat"
+},
 "abortion-in-the-united-states": {
 "desc": "",
 "extract": "In the United States, abortion is a divisive issue in politics and culture wars. Prior to the mid-19th century, English common law formed the basis of abortion law in the colonies and the early Republic.",
@@ -34,6 +40,12 @@
 "extract": "In the United States, affirmative action consists of government-mandated, government-approved, and voluntary private programs granting special consideration to groups considered or classified as historically excluded, specifically racial minorities and women. These programs tend to focus on access to education and employment in order to redress the disadvantages associated with past and present discrimination. Another goal of affirmative action policies is to ensure that public institutions, such as universities, hospitals, and police forces, are more representative of the populations they serve.",
 "title": "Affirmative action in the United States",
 "url": "https://en.wikipedia.org/wiki/Affirmative_action_in_the_United_States"
+},
+"agentic-ai": {
+"desc": "Autonomous artificial intelligence agent",
+"extract": "An AI agent is an artificial intelligence system that can autonomously pursue goals, make decisions and take actions. Agentic AI contrasts with tool-like AI, which performs narrow, specific tasks. Examples of tool-like AI include non-agentic question-answering chatbots, which were common in 2023, and traditional machine learning algorithms.",
+"title": "AI agent",
+"url": "https://en.wikipedia.org/wiki/AI_agent"
 },
 "ai-alignment": {
 "desc": "Conformance of AI to intended objectives",
@@ -158,6 +170,12 @@
 "title": "Arctic National Wildlife Refuge",
 "url": "https://en.wikipedia.org/wiki/Arctic_National_Wildlife_Refuge"
 },
+"ariel-dorfman": {
+"desc": "Argentine-Chilean writer and human rights activist (born 1942)",
+"extract": "Vladimiro Ariel Dorfman is an Argentine and American novelist, playwright, essayist, academic and human rights activist. A citizen of the United States since 2004, he has been a professor of literature and Latin American studies at Duke University, in Durham, North Carolina, since 1985.",
+"title": "Ariel Dorfman",
+"url": "https://en.wikipedia.org/wiki/Ariel_Dorfman"
+},
 "artificial-general-intelligence": {
 "desc": "Type of hypothetical AI with wide-ranging abilities",
 "extract": "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that matches or surpasses human capabilities across most or all cognitive tasks. Unlike artificial narrow intelligence (ANI), whose competence is confined to well\u2011defined tasks, an AGI system can generalise knowledge, transfer skills between domains, and solve novel problems without task\u2011specific reprogramming.",
@@ -190,6 +208,12 @@
 "extract": "The Association of Southeast Asian Nations is an intergovernmental forum of all 11 states in Southeast Asia. ASEAN primarily focuses on Southeast Asian economic development, peaceful coexistence and adherence to international norms. ASEAN operates on the principle of consensus and respecting national sovereignty, meaning that ASEAN as a whole cannot force another member state to change its domestic laws.",
 "title": "ASEAN",
 "url": "https://en.wikipedia.org/wiki/ASEAN"
+},
+"astrometry": {
+"desc": "Branch of astronomy involving positioning and movements of celestial bodies",
+"extract": "Astrometry is a branch of astronomy that involves precise measurements of the positions and movements of stars and other celestial bodies. It provides the kinematics and physical origin of the Solar System and this galaxy, the Milky Way.",
+"title": "Astrometry",
+"url": "https://en.wikipedia.org/wiki/Astrometry"
 },
 "asylum-in-the-united-states": {
 "desc": "",
@@ -275,11 +299,23 @@
 "title": "Benjamin Netanyahu",
 "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
 },
+"benq": {
+"desc": "Taiwanese multinational company",
+"extract": "BenQ Corporation is a Taiwanese multinational company that sells and markets technology products, consumer electronics, computing and communications devices under the brand name BenQ. BenQ's principal product areas include monitors, projectors, interactive displays, lighting, esports equipment, remote work and learning, wireless presentation, and other peripherals.",
+"title": "BenQ",
+"url": "https://en.wikipedia.org/wiki/BenQ"
+},
 "berkshire-hathaway": {
 "desc": "American multinational conglomerate holding company",
 "extract": "Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026. Buffett personally owned 38.4% of the Class A voting shares of Berkshire Hathaway, representing a 15.1% overall economic interest in the company.",
 "title": "Berkshire Hathaway",
 "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+},
+"big-bend-national-park": {
+"desc": "U.S. national park located in West Texas, bordering Mexico",
+"extract": "Big Bend National Park is a national park of the United States located in West Texas, bordering Mexico. The park has national significance as the largest protected area of Chihuahuan Desert topography and ecology in the United States, and was named after a large bend in the Rio Grande/R\u00edo Bravo. The park protects more than 1,200 species of plants, more than 450 species of birds, 56 species of reptiles, and 75 species of mammals.",
+"title": "Big Bend National Park",
+"url": "https://en.wikipedia.org/wiki/Big_Bend_National_Park"
 },
 "bioethics": {
 "desc": "Study of the ethical issues emerging from advances in biology and medicine",
@@ -307,6 +343,12 @@
 "extract": "Biotechnology is a multidisciplinary field that involves the integration of natural sciences and engineering sciences to achieve the application of organisms and parts thereof for products and services.",
 "title": "Biotechnology",
 "url": "https://en.wikipedia.org/wiki/Biotechnology"
+},
+"black-hole": {
+"desc": "Compact astronomical body",
+"extract": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the curvature of spacetime, predicts that any sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon. In general relativity, crossing a black hole's event horizon traps an object inside but produces no locally detectable change. General relativity also predicts that every black hole should have a central singularity, where the curvature of spacetime is infinite.",
+"title": "Black hole",
+"url": "https://en.wikipedia.org/wiki/Black_hole"
 },
 "boolean-satisfiability-problem": {
 "desc": "Problem of determining if a Boolean formula could be made true",
@@ -446,6 +488,12 @@
 "title": "Centers for Medicare & Medicaid Services",
 "url": "https://en.wikipedia.org/wiki/Centers_for_Medicare_%26_Medicaid_Services"
 },
+"central-intelligence-agency": {
+"desc": "U.S. intelligence and covert action agency",
+"extract": "The Central Intelligence Agency is a civilian foreign intelligence service of the federal government of the United States tasked with advancing national security through collecting and analyzing intelligence from around the world and conducting covert operations. The agency is headquartered in the George Bush Center for Intelligence in Langley, Virginia, and is sometimes metonymously called \"Langley\". A major member of the United States Intelligence Community (IC), the CIA has reported to the director of national intelligence since 2004, and is focused on providing intelligence for the president and the Cabinet, though it also provides intelligence for a variety of other entities including t",
+"title": "Central Intelligence Agency",
+"url": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency"
+},
 "chaco-culture-national-historical-park": {
 "desc": "U.S. national park in New Mexico",
 "extract": "Chaco Culture National Historical Park is a United States National Historical Park in the American Southwest hosting a large concentration of pre-Columbian Indigenous ruins of pueblos. The park is in northwestern New Mexico, between Albuquerque and Farmington, in a remote canyon cut by the Chaco Wash. Containing the most sweeping collection of ancient ruins north of Mexico, the park preserves one of the most important cultural and historical areas in the United States.",
@@ -539,6 +587,12 @@
 "title": "Cohesin",
 "url": "https://en.wikipedia.org/wiki/Cohesin"
 },
+"color-management": {
+"desc": "Controlled data conversion between the color representations of various devices",
+"extract": "Color management is the process of ensuring consistent and accurate colors across various devices, such as monitors, printers, and cameras. It involves the use of color profiles, which are standardized descriptions of how colors should be displayed or reproduced.",
+"title": "Color management",
+"url": "https://en.wikipedia.org/wiki/Color_management"
+},
 "coma": {
 "desc": "State of unconsciousness",
 "extract": "A coma is a prolonged state of deep unconsciousness in which a person cannot be awakened, fails to respond normally to stimuli, lacks a normal sleep-wake cycle and does not initiate voluntary actions. The person may experience respiratory and circulatory problems due to the body's inability to maintain normal bodily functions. People in a coma often require extensive medical care to maintain their health and prevent complications such as pneumonia or blood clots. Coma patients exhibit a complete absence of wakefulness and are unable to consciously feel, speak or move. Comas can be the result of natural causes, or can be medically induced; for example, during general anesthesia.",
@@ -580,6 +634,12 @@
 "extract": "Computer-aided design (CAD) is the use of computers to aid in the creation, modification, analysis, or optimization of a design. This software is used to increase the productivity of the designer, improve the quality of design, improve communications through documentation, and to create a database for manufacturing. Designs made through CAD software help protect products and inventions when used in patent applications. CAD output is often in the form of electronic files for print, machining, or other manufacturing operations. The terms computer-aided drafting (CAD) and computer-aided design and drafting (CADD) are also used.",
 "title": "Computer-aided design",
 "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+},
+"computer-monitor": {
+"desc": "Computer output device",
+"extract": "A computer monitor is an output device that displays information in pictorial or textual form. A discrete monitor comprises a visual display, support electronics, power supply, housing, electrical connectors, and external user controls.",
+"title": "Computer monitor",
+"url": "https://en.wikipedia.org/wiki/Computer_monitor"
 },
 "computer-programming": {
 "desc": "Process to create executable computer programs",
@@ -800,6 +860,12 @@
 "title": "Disneyland measles outbreak",
 "url": "https://en.wikipedia.org/wiki/Disneyland_measles_outbreak"
 },
+"divorce": {
+"desc": "Termination of a marital union",
+"extract": "Divorce is the process of terminating a marriage. Divorce usually entails canceling or reorganising the legal duties and responsibilities of marriage according to the law of the particular country or state.",
+"title": "Divorce",
+"url": "https://en.wikipedia.org/wiki/Divorce"
+},
 "dna-repair": {
 "desc": "Cellular mechanism",
 "extract": "In molecular biology, DNA repair is a collection of processes by which a cell identifies and corrects damage to the DNA molecules that encode its genome. A weakened capacity for DNA repair is a risk factor for the development of cancer. DNA is constantly modified in cells, by internal metabolic by-products, and by external ionizing radiation, ultraviolet light, and medicines, resulting in spontaneous DNA damage involving tens of thousands of individual molecular lesions per cell per day. DNA modifications can also be programmed.",
@@ -842,6 +908,9 @@
 "title": "Drug discovery",
 "url": "https://en.wikipedia.org/wiki/Drug_discovery"
 },
+"drug-shortage": {
+"missing": true
+},
 "dual-use-technology": {
 "desc": "Technology that can be used for both peaceful and military purposes",
 "extract": "In politics, diplomacy and export control, dual-use items refer to equipment, machines, goods and technology that can be used for both civilian and military applications.",
@@ -853,6 +922,12 @@
 "extract": "Duchenne muscular dystrophy (DMD) is a severe type of muscular dystrophy predominantly affecting males. The onset of muscle weakness typically begins around age four, with rapid progression. Initially, muscle loss occurs in the thighs and pelvis, extending to the arms, which can lead to difficulties in standing up. By the age of 12, most individuals with Duchenne muscular dystrophy are unable to walk. Affected muscles may appear larger due to an increase in fat content, and scoliosis is common. Some individuals may experience intellectual disability, and females carrying a single copy of the mutated gene may show mild symptoms.",
 "title": "Duchenne muscular dystrophy",
 "url": "https://en.wikipedia.org/wiki/Duchenne_muscular_dystrophy"
+},
+"due-process": {
+"desc": "Requirement that courts respect all legal rights owed to people",
+"extract": "Due process of law is application by the state of all legal rules and principles pertaining to a case so all legal rights that are owed to a person are respected. Due process balances the power of law of the land and protects the individual person from it. When a government harms a person without following the exact course of the law, this constitutes a due process violation, which offends the rule of law.",
+"title": "Due process",
+"url": "https://en.wikipedia.org/wiki/Due_process"
 },
 "dupilumab": {
 "desc": "Drug used to treat allergic diseases",
@@ -914,6 +989,9 @@
 "title": "Eduardo Marb\u00e1n",
 "url": "https://en.wikipedia.org/wiki/Eduardo_Marb%C3%A1n"
 },
+"educational-law": {
+"missing": true
+},
 "edward-blum": {
 "missing": true
 },
@@ -971,11 +1049,23 @@
 "title": "Emergency medical services",
 "url": "https://en.wikipedia.org/wiki/Emergency_medical_services"
 },
+"eminent-domain": {
+"desc": "Legal power of a government to take private property for public use",
+"extract": "Eminent domain, also known as land acquisition, compulsory purchase, resumption, compulsory acquisition, or expropriation, is the compulsory acquisition of private property for public use. It does not include the power to take and transfer ownership of private property from one property owner to another private property owner without a valid public purpose and the payment of just compensation. This power can be legislatively delegated by the state to municipalities, government subdivisions, or even to private persons or corporations, when they are authorized to exercise the functions of a public character.",
+"title": "Eminent domain",
+"url": "https://en.wikipedia.org/wiki/Eminent_domain"
+},
 "entrepreneurship": {
 "desc": "Taking financial risks in the hope of profit",
 "extract": "Entrepreneurship is the creation or extraction of economic value through identification and commercialization of opportunities to deliver products or services, a process that typically requires considerable innovation, initiative, and risk-taking to establish and grow an enterprise.",
 "title": "Entrepreneurship",
 "url": "https://en.wikipedia.org/wiki/Entrepreneurship"
+},
+"european-space-agency": {
+"desc": "European organisation dedicated to space exploration",
+"extract": "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around \u20ac8.3\u00a0billion.",
+"title": "European Space Agency",
+"url": "https://en.wikipedia.org/wiki/European_Space_Agency"
 },
 "european-union": {
 "desc": "Supranational political and economic union",
@@ -1006,6 +1096,12 @@
 "extract": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values.",
 "title": "Existential risk from artificial intelligence",
 "url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
+},
+"exoplanet": {
+"desc": "Planet outside of the Solar System",
+"extract": "An exoplanet or extrasolar planet is a planet outside the Solar System. The first confirmed detection of an exoplanet was in 1992 around a pulsar, and the first detection around a main-sequence star was in 1995. A different planet, first detected in 1988, was confirmed in 2003. In 2016, it was recognized that the first possible evidence of an exoplanet had been noted in 1917, a precovery. As of 5 November 2026, there are 6,464 confirmed exoplanets in 4,849 planetary systems, with 1,074 systems having more than one planet.",
+"title": "Exoplanet",
+"url": "https://en.wikipedia.org/wiki/Exoplanet"
 },
 "expertise": {
 "desc": "Person with broad and profound competence in a particular field",
@@ -1096,5 +1192,62 @@
 "extract": "Foreign Affairs is an American journal of international relations and U.S. foreign policy, published by the Council on Foreign Relations, a nonprofit, nonpartisan, membership organization and think tank specializing in U.S. foreign policy and international affairs. Founded on 15 September 1922, the print magazine is published every two months, while the website publishes articles daily and anthologies every other month.",
 "title": "Foreign Affairs",
 "url": "https://en.wikipedia.org/wiki/Foreign_Affairs"
+},
+"foreign-affairs-magazine": {
+"desc": "American academic journal",
+"extract": "Foreign Affairs is an American journal of international relations and U.S. foreign policy, published by the Council on Foreign Relations, a nonprofit, nonpartisan, membership organization and think tank specializing in U.S. foreign policy and international affairs. Founded on 15 September 1922, the print magazine is published every two months, while the website publishes articles daily and anthologies every other month.",
+"title": "Foreign Affairs",
+"url": "https://en.wikipedia.org/wiki/Foreign_Affairs"
+},
+"foreign-policy-of-the-donald-trump-administration": {
+"missing": true
+},
+"foreign-policy-of-the-united-states": {
+"desc": "",
+"extract": "According to its 2025 National Security Strategy, the officially stated goals of the foreign policy of the United States of America are to ensure US preeminence in the Western Hemisphere, to \"halt and reverse the ongoing damage that foreign actors inflict on the American economy while keeping the Indo-Pacific free and open\", to \"prevent an adversarial power from dominating the Middle East\", and that \"U.S. technology and U.S. standard\" are preeminent.",
+"title": "Foreign policy of the United States",
+"url": "https://en.wikipedia.org/wiki/Foreign_policy_of_the_United_States"
+},
+"forensic-pathology": {
+"desc": "Medical speciality",
+"extract": "Forensic pathology is a field of medicine that focuses on determining the cause of death by examining a corpse. A post mortem examination is performed by a medical examiner or forensic pathologist, usually during the investigation of criminal law cases and civil law cases in some jurisdictions. Coroners and medical examiners are also frequently asked to confirm the identity of remains.",
+"title": "Forensic pathology",
+"url": "https://en.wikipedia.org/wiki/Forensic_pathology"
+},
+"forensic-science": {
+"desc": "Application of science to law and investigation",
+"extract": "Forensic science, often known as criminalistics, is the application of science principles and methods to validate decision-making related to rules or law, generally criminal and civil law.",
+"title": "Forensic science",
+"url": "https://en.wikipedia.org/wiki/Forensic_science"
+},
+"formal-verification": {
+"desc": "Proving or disproving the correctness of certain intended algorithms",
+"extract": "In the context of hardware and software systems, formal verification is the act of proving or disproving the correctness of a system with respect to a certain formal specification or property, using formal methods of mathematics. \nFormal verification is a key incentive for formal specification of systems, and is at the core of formal methods.\nIt represents an important dimension of analysis and verification in electronic design automation and is one approach to software verification. The use of formal verification enables the highest Evaluation Assurance Level (EAL7) in the framework of common criteria for computer security certification.",
+"title": "Formal verification",
+"url": "https://en.wikipedia.org/wiki/Formal_verification"
+},
+"forrest-fenn": {
+"desc": "Modern treasure in the United States, discovered in 2020",
+"extract": "\n\nThe Fenn Treasure was a cache of gold and jewels that Forrest Fenn, an art dealer and author from Santa Fe, New Mexico, hid in the Rocky Mountains of the United States. It was found approximately a decade later in 2020 in Wyoming by an anonymous treasure hunter later revealed to be former journalist and medical student Jack Stuef. In attempting to honor what he perceives to be Fenn's wishes after his death in September 2020, he has refused to reveal the location of the treasure. An auction of items from the treasure chest in December 2022 resulted in $1.3 million in sales.",
+"title": "Fenn treasure",
+"url": "https://en.wikipedia.org/wiki/Fenn_treasure"
+},
+"fossil-fuel-phase-out": {
+"desc": "Gradual reduction of the use and production of fossil fuels",
+"extract": "Fossil fuel phase-out is the proposed gradual global reduction of the use and production of fossil fuels to zero, to reduce air pollution, limit climate change, and strengthen energy independence. It is part of the ongoing renewable energy transition.",
+"title": "Fossil fuel phase-out",
+"url": "https://en.wikipedia.org/wiki/Fossil_fuel_phase-out"
+},
+"foundation-model": {
+"desc": "Artificial intelligence model paradigm",
+"extract": "In artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models.",
+"title": "Foundation model",
+"url": "https://en.wikipedia.org/wiki/Foundation_model"
+},
+"freedom-of-information-act-united-states": {
+"desc": "1967 U.S. statute on access to government information",
+"extract": "The Freedom of Information Act, 5\u00a0U.S.C.\u00a0\u00a7\u00a0552, is the United States federal freedom of information law that requires the full or partial disclosure of previously unreleased or uncirculated information and documents controlled by the United States federal government upon request. The act defines agency records subject to disclosure, outlines mandatory disclosure procedures, and includes nine exemptions that define categories of information not subject to disclosure. The act was intended to make U.S. government agencies' functions more transparent so that the American public could more easily identify problems in government functioning and put pressure on Congress, agency officials, and the p",
+"title": "Freedom of Information Act (United States)",
+"url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
 }
 }
