@@ -20,6 +20,18 @@
 "addy-osmani": {
 "missing": true
 },
+"adolescent-psychology": {
+"desc": "Human transition from puberty to adult",
+"extract": "Adolescence is a transitional stage of human physical and psychological development that generally occurs during the period from puberty to adulthood. Adolescence is usually associated with the teenage years, but its physical, psychological or cultural expressions may begin earlier or end later. Puberty typically begins during preadolescence, particularly in females. Physical growth and cognitive development can extend past the teens. Age provides only a rough marker of adolescence, and scholars have not agreed upon a precise definition. Some definitions start as early as 10 and end as late as 30. The World Health Organization definition officially designates adolescence as the phase of life",
+"title": "Adolescence",
+"url": "https://en.wikipedia.org/wiki/Adolescence"
+},
+"adoptive-cell-transfer": {
+"desc": "Medical therapy involving transplant of cells expanded ex vivo",
+"extract": "Adoptive cell transfer (ACT) is the transfer of cells into a patient. The cells may have originated from the patient or from another individual. The cells are most commonly derived from the immune system with the goal of improving immune functionality and characteristics. In autologous cancer immunotherapy, T cells are extracted from the patient, genetically modified and cultured in vitro and returned to the same patient. Comparatively, allogeneic therapies involve cells isolated and expanded from a donor separate from the patient receiving the cells.",
+"title": "Adoptive cell transfer",
+"url": "https://en.wikipedia.org/wiki/Adoptive_cell_transfer"
+},
 "advamed": {
 "desc": "American trade association for medical devices",
 "extract": "AdvaMed, or the Advanced Medical Technology Association, is an American medical device trade association, based in Washington, D.C. It is the largest medical device association in the world with U.S. and international members who are medical technology companies that collectively represents 80% of U.S. medical technology firms in the United States, that produce close to 90% of annual health care technology purchases in the United States and more than 40% globally.",
@@ -164,6 +176,12 @@
 "title": "Antinatalism",
 "url": "https://en.wikipedia.org/wiki/Antinatalism"
 },
+"archaeology": {
+"desc": "Study of human activity based on materials left behind",
+"extract": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture. The archaeological record consists of artifacts, architecture, biofacts or ecofacts, sites, and cultural landscapes. Archaeology can be considered both a social science and a branch of the humanities. It is usually considered a rigorous specialized sub academic discipline of anthropology, but may also be classified as part history or geography. The discipline involves surveying, excavation and eventually analysis of data collected, to learn more about the past. In broad scope, archaeology relies on cross-disciplinary research.",
+"title": "Archaeology",
+"url": "https://en.wikipedia.org/wiki/Archaeology"
+},
 "architecture-of-pakistan": {
 "desc": "",
 "extract": "Pakistani architecture is intertwined with the architecture of the broader Indian subcontinent. Major historical architectural styles include Hindu temple, Buddhist, Jain, Indo-Islamic, Mughal and Indo-Saracenic architecture, all of which have many regional varieties. In the mid-3rd millennium BC, the land that is now Pakistan witnessed the rise of the Indus Valley Civilisation\u2014South Asia's first great urban culture\u2014marked by advanced city planning and enduring architectural marvels, some of which survive to this day. This was followed by the Gandhara style of Buddhist architecture that borrowed elements from ancient Greece. These remnants are visible in the Gandhara capital of Taxila.",
@@ -245,6 +263,12 @@
 "title": "Attention deficit hyperactivity disorder",
 "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
 },
+"atul-gawande": {
+"desc": "American surgeon (born 1965)",
+"extract": "Atul Atmaram Gawande is an American surgeon, writer, and public health researcher. He practices general and endocrine surgery at Brigham and Women's Hospital in Boston, Massachusetts. He is a professor in the Department of Health Policy and Management at the Harvard T.H. Chan School of Public Health and the Samuel O. Thier Professor of Surgery at Harvard Medical School.",
+"title": "Atul Gawande",
+"url": "https://en.wikipedia.org/wiki/Atul_Gawande"
+},
 "austin-texas": {
 "desc": "Capital city of Texas, United States",
 "extract": "Austin is the capital city of the U.S. state of Texas. With a population of 961,855 at the 2020 census, it is the 12th-most populous city in the U.S., fifth-most populous city in Texas, and second-most populous U.S. state capital, while the Austin metro area with an estimated 2.55 million residents is the 25th-largest metropolitan area in the nation. Austin is the county seat and most populous city of Travis County, with portions extending into Hays and Williamson counties. Incorporated on December 27, 1839, it has been one of the fastest-growing large cities in the United States since 2010.",
@@ -274,6 +298,12 @@
 "extract": "Automation describes a wide range of technologies that reduce human intervention in processes, mainly by predetermining decision criteria, subprocess relationships, and related actions, as well as embodying those predeterminations in machines. Automation has been achieved by various means including mechanical, hydraulic, pneumatic, electrical, electronic devices, and computers, usually in combination. Complicated systems, such as modern factories, airplanes, and ships typically use combinations of all of these techniques. The benefits of automation includes labor savings, reducing waste, savings in electricity costs, savings in material costs, and improvements to quality, accuracy, and preci",
 "title": "Automation",
 "url": "https://en.wikipedia.org/wiki/Automation"
+},
+"autonomous-weapon": {
+"desc": "Autonomous military technology system",
+"extract": "In general terms, lethal autonomous weapons systems (LAWS), also known as autonomous weapons systems (AWS), are types of military drones or military robots, that can independently search for and engage targets based on programmed constraints and descriptions. AWS can take several forms, such as Unmanned Aerial Vehicles (UAV), Unmanned Underwater Vehicles (UUV) and Unmanned Ground Vehicles (UGV). However, the majority of alleged AWS are, at the moment, UAVs.",
+"title": "Lethal autonomous weapon",
+"url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 },
 "axis-of-resistance": {
 "desc": "Iran-led military coalition in West Asia",
@@ -416,6 +446,12 @@
 "title": "Brexit",
 "url": "https://en.wikipedia.org/wiki/Brexit"
 },
+"bronze-age": {
+"desc": "Historical period (c. 3300\u20131200 BCE)",
+"extract": "The Bronze Age is an archaeological and anthropological term defining a phase in the development of material culture among ancient societies in Asia, the Near East and Europe. An ancient civilisation or culture is deemed part of the Bronze Age if it either produced bronze by smelting its own copper and alloying it with tin, arsenic, or other metals, or traded other items for bronze from producing areas elsewhere. The Bronze Age is the middle principal period of the three-age system, following the Stone Age and preceding the Iron Age. Conceived as a global era, the Bronze Age follows the Neolithic period, with a transition period between the two known as the Chalcolithic (\"Copper-Stone\") Age.",
+"title": "Bronze Age",
+"url": "https://en.wikipedia.org/wiki/Bronze_Age"
+},
 "bullshit-jobs": {
 "desc": "2018 book by David Graeber",
 "extract": "Bullshit Jobs: A Theory is a 2018 book by the American anthropologist David Graeber that postulates the existence of meaningless jobs which cause psychological harm. He contends that over half of societal work is pointless and becomes psychologically destructive because workers are required to pretend their role is not as pointless or harmful as they know it to be. Graeber classifies a job as bullshit if society would be no worse off if such job(s) disappeared, and names five classes of meaningless jobs: flunkies, goons, duct tapers, box tickers, and taskmasters. He argues that the association of labor with virtuous suffering is recent in human history and proposes universal basic income as ",
@@ -454,6 +490,12 @@
 },
 "candel-therapeutics": {
 "missing": true
+},
+"capitalism": {
+"desc": "Economic system based on private ownership",
+"extract": "Capitalism is an economic system based on the private ownership of the means of production and its use for the purpose of obtaining profit. This socioeconomic system has developed historically in several stages and is defined by a number of constituent elements: private property, profit motive, capital accumulation, competitive markets, commodification, wage labor, and an emphasis on innovation and economic growth. Capitalist economies tend to experience business cycles of economic expansion followed by recessions.",
+"title": "Capitalism",
+"url": "https://en.wikipedia.org/wiki/Capitalism"
 },
 "capricor-therapeutics": {
 "missing": true
@@ -692,6 +734,12 @@
 "title": "Computer security",
 "url": "https://en.wikipedia.org/wiki/Computer_security"
 },
+"computer-vision": {
+"desc": "Computerized information extraction from images",
+"extract": "Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions. \"Understanding\" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.",
+"title": "Computer vision",
+"url": "https://en.wikipedia.org/wiki/Computer_vision"
+},
 "concert-of-europe": {
 "desc": "European balance of power from 1815 to 1914",
 "extract": "The Concert of Europe was a general agreement between the great powers of 19th-century Europe to maintain the European balance of power, political boundaries, and spheres of influence. Never a perfect unity and subject to disputes and jockeying for position and influence, the Concert was an extended period of relative peace and stability in Europe following the Wars of the French Revolution and the Napoleonic Wars which had consumed the continent since the 1790s. There is considerable scholarly dispute over the exact nature and duration of the Concert. Some scholars argue that it fell apart nearly as soon as it began in the 1820s when the great powers disagreed over the handling of liberal r",
@@ -854,6 +902,12 @@
 "title": "Debugging",
 "url": "https://en.wikipedia.org/wiki/Debugging"
 },
+"deepseek": {
+"desc": "Chinese artificial intelligence company",
+"extract": "Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd., doing business as DeepSeek, is a Chinese artificial intelligence (AI) company that is known for releasing open-weight large language models (LLMs) and agentic systems designed for low-cost inference and high efficiency. Based in Hangzhou, Zhejiang, China, DeepSeek is owned and funded by High-Flyer, a Chinese hedge fund.",
+"title": "DeepSeek",
+"url": "https://en.wikipedia.org/wiki/DeepSeek"
+},
 "defense-industry-of-the-united-states": {
 "desc": "",
 "extract": "The Top 100 Contractors Report on the Federal Procurement Data System lists the top 100 defense contractors by sales to the United States Armed Forces and Department of Defense.. The Department of Defense announces contracts valued at $7 million or more each business day at 5 pm. All defense contractors maintain CAGE Codes and are profiled in the System for Award Management (SAM).",
@@ -959,6 +1013,12 @@
 "title": "Downtime",
 "url": "https://en.wikipedia.org/wiki/Downtime"
 },
+"drone-warfare": {
+"desc": "Attack by one or more unmanned combat aerial vehicles",
+"extract": "Drone warfare is the use of military robots and unmanned systems in warfare. The unmanned systems may be remote controlled by a pilot or have varying levels of autonomy during their mission. Types of unmanned systems and platforms include unmanned combat aerial vehicles (UCAVs) or weaponized commercial unmanned aerial vehicles (UAVs), unmanned surface vehicles (USVs) or unmanned underwater vehicles (UUVs), and unmanned ground vehicles (UGVs). SUAVs and MAVs are man-portable UAVs and can be deployed for low-altitude, short-range support operations. Autonomous drones such as autonomous aircraft and LAWs utilize artificial intelligence or pre-programmed algorithms. As of 2019, the following nat",
+"title": "Drone warfare",
+"url": "https://en.wikipedia.org/wiki/Drone_warfare"
+},
 "drug-development": {
 "desc": "Process of bringing a new pharmaceutical drug to the market",
 "extract": "Drug development is the process of bringing a new pharmaceutical drug to the market once a lead compound has been identified through the process of drug discovery. It includes preclinical research on microorganisms and animals, filing for regulatory status, such as via the United States Food and Drug Administration for an investigational new drug to initiate clinical trials on humans, and may include the step of obtaining regulatory approval with a new drug application to market the drug. The entire process\u2014from concept through preclinical testing in the laboratory to clinical trial development, including Phase I\u2013III trials\u2014to approved vaccine or drug typically takes more than a decade.",
@@ -1021,6 +1081,12 @@
 "extract": "An economic bubble is a period when current asset prices greatly exceed their intrinsic valuation, where the valuation is justified by underlying long-term fundamentals of the asset. Bubbles can be caused by overly optimistic projections about the scale and sustainability of growth, and/or by the belief that intrinsic valuation is no longer relevant when making an investment. They have appeared in most asset classes, including stocks, commodities, real estate, and even esoteric assets. Bubbles usually form as a result of either excess liquidity in markets, and/or changed investor psychology. Large multi-asset bubbles are attributed to central banking liquidity.",
 "title": "Economic bubble",
 "url": "https://en.wikipedia.org/wiki/Economic_bubble"
+},
+"economic-history": {
+"desc": "",
+"extract": "Economic history is the study of history using methodological tools from economics or with a special attention to economic phenomena. Research is conducted using a combination of historical methods, statistical methods, and the application of economic theory to historical situations and institutions. The field can encompass a wide variety of topics, including equality, finance, technology, labour, and business. It emphasizes historicizing the economy itself, analyzing it as a dynamic entity, and providing insights into how it is structured and conceived.",
+"title": "Economic history",
+"url": "https://en.wikipedia.org/wiki/Economic_history"
 },
 "economic-voting": {
 "desc": "Political science perspective emphasizing the role of the economy in voting decisions",
@@ -1124,6 +1190,18 @@
 "title": "Entrepreneurship",
 "url": "https://en.wikipedia.org/wiki/Entrepreneurship"
 },
+"environmental-protection-agency": {
+"desc": "U.S. federal government agency",
+"extract": "The Environmental Protection Agency (EPA) is an independent agency of the United States government tasked with environmental protection matters. President Richard Nixon proposed the establishment of EPA on July 9, 1970; it began operation on December 2, 1970, after Nixon signed an executive order. The order establishing the EPA was sent to the House and Senate in accordance with the Reorganization Act of 1949, in which they had 60 days to pass a disapproval resolution or the order would take effect. Congress did not pass a disapproval resolution, and the order establishing the EPA went into effect.",
+"title": "United States Environmental Protection Agency",
+"url": "https://en.wikipedia.org/wiki/United_States_Environmental_Protection_Agency"
+},
+"eurocentrism": {
+"desc": "Worldview centred on or biased towards Western civilization",
+"extract": "Eurocentrism refers to viewing the West as the center of world events or superior to other cultures. The exact scope of Eurocentrism varies from the entire Western world to just the continent of Europe or even more narrowly, to Western Europe. When the term is applied historically, it may be used in reference to the presentation of the European perspective on history as objective or absolute, often with an apologetic stance toward European colonialism and other forms of imperialism.",
+"title": "Eurocentrism",
+"url": "https://en.wikipedia.org/wiki/Eurocentrism"
+},
 "european-space-agency": {
 "desc": "European organisation dedicated to space exploration",
 "extract": "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around \u20ac8.3\u00a0billion.",
@@ -1219,6 +1297,12 @@
 "extract": "Ferdinand \"Bongbong\" Romualdez Marcos Jr., commonly referred to by the initials BBM or PBBM, is a Filipino politician who has served as the 17th president of the Philippines since 2022. He is the second child and only son of 10th president Ferdinand Marcos and former first lady Imelda Marcos.",
 "title": "Bongbong Marcos",
 "url": "https://en.wikipedia.org/wiki/Bongbong_Marcos"
+},
+"fermentation": {
+"desc": "Metabolic redox process producing energy in the absence of oxygen",
+"extract": "Fermentation is a type of anaerobic metabolism that harnesses the redox potential of the reactants to make adenosine triphosphate (ATP) and organic end products. Organic molecules, such as glucose or other sugars, are catabolized and their electrons are transferred to other organic molecules. The transfer to organic molecules distinguishes fermentation from cellular respiration which concerns the transfer to oxygen (aerobic) or other inorganic (anaerobic) molecules. Anaerobic glycolysis is a related term used to describe the occurrence of fermentation in organisms when aerobic respiration cannot keep up with the ATP demand, due to insufficient oxygen supply or anaerobic conditions.",
+"title": "Fermentation",
+"url": "https://en.wikipedia.org/wiki/Fermentation"
 },
 "fertility-rate": {
 "desc": "Average lifetime number of children per woman",
@@ -1343,6 +1427,12 @@
 "title": "Gaia (spacecraft)",
 "url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)"
 },
+"gaussian-splatting": {
+"desc": "Volume rendering technique",
+"extract": "Gaussian splatting is a volume rendering technique that deals with the direct rendering of volume data without converting the data into surface or line primitives. The technique was originally introduced as splatting by Lee Westover in the early 1990s.",
+"title": "Gaussian splatting",
+"url": "https://en.wikipedia.org/wiki/Gaussian_splatting"
+},
 "gavin-newsom": {
 "desc": "Governor of California since 2019",
 "extract": "Gavin Christopher Newsom is an American politician and businessman serving as the 40th governor of California since 2019. A member of the Democratic Party, he served as the 49th lieutenant governor of California from 2011 to 2019 and as the 42nd mayor of San Francisco from 2004 to 2011.",
@@ -1355,6 +1445,12 @@
 "title": "Gaza Strip",
 "url": "https://en.wikipedia.org/wiki/Gaza_Strip"
 },
+"gene-drive": {
+"desc": "Way to propagate genes throughout a population",
+"extract": "A gene drive is a natural process and technology of genetic engineering that propagates a particular suite of genes throughout a population by altering the probability that a specific allele will be transmitted to offspring. Gene drives can arise through a variety of mechanisms. They have been proposed to provide an effective means of genetically modifying specific populations and entire species.",
+"title": "Gene drive",
+"url": "https://en.wikipedia.org/wiki/Gene_drive"
+},
 "gene-therapy": {
 "desc": "Medical technology",
 "extract": "Gene therapy is medical technology that aims to produce a therapeutic effect through the manipulation of gene expression or through altering the biological properties of living cells.",
@@ -1366,6 +1462,12 @@
 "extract": "Generative artificial intelligence (GenAI) is a subfield of artificial intelligence (AI) that uses generative models to generate text, images, videos, audio, computer code or other forms of digital data. These models are created by using machine learning to encode underlying patterns and structures in their training data, and then are used to generate new data in response to input, which often takes the form of natural language prompts.",
 "title": "Generative AI",
 "url": "https://en.wikipedia.org/wiki/Generative_AI"
+},
+"genetically-modified-mosquito": {
+"desc": "Insect that has been genetically modified",
+"extract": "A genetically modified (GM) insect is an insect that has been genetically modified, either through mutagenesis, or more precise processes of transgenesis, or cisgenesis. Motivations for using GM insects include biological research purposes and genetic pest management. Genetic pest management capitalizes on recent advances in biotechnology and the growing repertoire of sequenced genomes in order to control pest populations, including insects. Insect genomes can be found in genetic databases such as NCBI, and databases more specific to insects such as FlyBase, VectorBase, and BeetleBase. There is an ongoing initiative started in 2011 to sequence the genomes of 5,000 insects and other arthropod",
+"title": "Genetically modified insect",
+"url": "https://en.wikipedia.org/wiki/Genetically_modified_insect"
 },
 "genome-editing": {
 "desc": "Type of genetic engineering",
