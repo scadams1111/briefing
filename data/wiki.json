@@ -59,6 +59,12 @@
 "title": "AI safety",
 "url": "https://en.wikipedia.org/wiki/AI_safety"
 },
+"alan-guth": {
+"desc": "American theoretical physicist and cosmologist",
+"extract": "Alan Harvey Guth is an American theoretical physicist and cosmologist who is the Victor Weisskopf Professor of Physics at the Massachusetts Institute of Technology. Along with Alexei Starobinsky and Andrei Linde, he won the 2014 Kavli Prize \"for pioneering the theory of cosmic inflation.\" Guth's research focuses on elementary particle theory and how particle theory is applicable to the early universe.",
+"title": "Alan Guth",
+"url": "https://en.wikipedia.org/wiki/Alan_Guth"
+},
 "alberto-n-ez-feij-o": {
 "desc": "Spanish politician (born 1961)",
 "extract": "Alberto N\u00fa\u00f1ez Feij\u00f3o is a Spanish politician who is the leader of the Spanish opposition and president of the People's Party since 2022. He led PP to win the 2026 Spanish General Election.",
@@ -239,6 +245,12 @@
 "title": "Attention deficit hyperactivity disorder",
 "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
 },
+"austin-texas": {
+"desc": "Capital city of Texas, United States",
+"extract": "Austin is the capital city of the U.S. state of Texas. With a population of 961,855 at the 2020 census, it is the 12th-most populous city in the U.S., fifth-most populous city in Texas, and second-most populous U.S. state capital, while the Austin metro area with an estimated 2.55 million residents is the 25th-largest metropolitan area in the nation. Austin is the county seat and most populous city of Travis County, with portions extending into Hays and Williamson counties. Incorporated on December 27, 1839, it has been one of the fastest-growing large cities in the United States since 2010.",
+"title": "Austin, Texas",
+"url": "https://en.wikipedia.org/wiki/Austin%2C_Texas"
+},
 "authoritarianism": {
 "desc": "Political system",
 "extract": "Authoritarianism is a political system characterized by the rejection of political plurality, the use of strong central power to preserve the political status quo, and reductions in democracy, separation of powers, civil liberties, and the rule of law. Authoritarian regimes may be either autocratic or oligarchic and may be based upon the rule of a party, the military, or the concentration of power in a single person. States that have a blurred boundary between democracy and authoritarianism have sometimes been characterized as \"hybrid democracies\", \"hybrid regimes\" or \"competitive authoritarian\" states.",
@@ -350,6 +362,18 @@
 "title": "Black hole",
 "url": "https://en.wikipedia.org/wiki/Black_hole"
 },
+"blackstone-inc": {
+"desc": "American alternative investment company",
+"extract": "Blackstone Inc. is an American alternative investment management company based in New York City. It was founded in 1985 as a mergers and acquisitions firm by Peter Peterson and Stephen Schwarzman, who had previously worked together at Lehman Brothers. Blackstone's private equity business has been one of the largest investors in leveraged buyouts in the last three decades, while its real estate business has actively acquired commercial real estate across the globe. Blackstone is also active in credit, infrastructure, hedge funds, secondaries, growth equity, and insurance solutions. As of September 2025, Blackstone had $1.2 trillion in total assets under management, making it the world's large",
+"title": "Blackstone Inc.",
+"url": "https://en.wikipedia.org/wiki/Blackstone_Inc."
+},
+"boltzmann-brain": {
+"desc": "Philosophical thought experiment",
+"extract": "The Boltzmann brain thought experiment suggests that it is more plausible for a brain to spontaneously form, complete with a memory of having existed in our universe, than for the entire universe to come about in the manner cosmologists think it did. Physicists use the Boltzmann brain thought experiment as a reductio ad absurdum argument for evaluating competing scientific theories.",
+"title": "Boltzmann brain",
+"url": "https://en.wikipedia.org/wiki/Boltzmann_brain"
+},
 "boolean-satisfiability-problem": {
 "desc": "Problem of determining if a Boolean formula could be made true",
 "extract": "In logic and computer science, the Boolean satisfiability problem (sometimes called propositional satisfiability problem and abbreviated SATISFIABILITY, SAT or B-SAT) asks whether there exists an interpretation that satisfies a given Boolean formula. In other words, it asks whether the formula's variables can be consistently replaced by the values TRUE or FALSE to make the formula evaluate to TRUE. If this is the case, the formula is called satisfiable, else unsatisfiable. For example, the formula \"a AND NOT b\" is satisfiable because one can find the values a = TRUE and b = FALSE, which make (a AND NOT b) = TRUE. In contrast, \"a AND NOT a\" is unsatisfiable.",
@@ -457,6 +481,9 @@
 "extract": "Contemporary Amperex Technology Co., Limited, (CATL) is a Chinese battery manufacturer and technology company founded in 2011 that specializes in the manufacturing of lithium-ion batteries for electric vehicles and energy storage systems, as well as battery management systems (BMS). CATL is the biggest EV and energy storage battery manufacturer in the world, with a global market share of around 37% and 36.8% in 2022 and 2023, respectively. It is headquartered in Ningde, Fujian province, where it maintains its flagship manufacturing hub.",
 "title": "CATL",
 "url": "https://en.wikipedia.org/wiki/CATL"
+},
+"causaly": {
+"missing": true
 },
 "cdk-inhibitor": {
 "desc": "Any chemical that inhibits the function of CDKs",
@@ -587,11 +614,23 @@
 "title": "Cohesin",
 "url": "https://en.wikipedia.org/wiki/Cohesin"
 },
+"cold-war": {
+"desc": "1947\u20131991 geopolitical rivalry between US and USSR",
+"extract": "The Cold War was a period of international geopolitical rivalry between the United States (US) and the Soviet Union (USSR) and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It began in the aftermath of the Second World War and ended with the dissolution of the Soviet Union in 1991. The term cold war is used because there was no direct fighting between the two superpowers, though each supported opposing sides in regional conflicts known as proxy wars. In addition to the struggle for ideological and economic influence and an arms race in both conventional and nuclear weapons, the Cold War was expressed through technological rivalries such as the Space Race, e",
+"title": "Cold War",
+"url": "https://en.wikipedia.org/wiki/Cold_War"
+},
 "color-management": {
 "desc": "Controlled data conversion between the color representations of various devices",
 "extract": "Color management is the process of ensuring consistent and accurate colors across various devices, such as monitors, printers, and cameras. It involves the use of color profiles, which are standardized descriptions of how colors should be displayed or reproduced.",
 "title": "Color management",
 "url": "https://en.wikipedia.org/wiki/Color_management"
+},
+"columbus-ohio": {
+"desc": "Capital and most populous city of Ohio, United States",
+"extract": "Columbus is the capital and most populous city of the U.S. state of Ohio. With a population of 905,748 at the 2020 census, it is the 14th-most populous city in the U.S., second-most populous city in the Midwest, and third-most populous U.S. state capital. The Columbus metropolitan area, with an estimated 2.23 million residents, is the largest metropolitan area entirely in Ohio and 32nd-largest metropolitan area in the U.S. Columbus is the county seat of Franklin County; it also extends into Delaware and Fairfield counties.",
+"title": "Columbus, Ohio",
+"url": "https://en.wikipedia.org/wiki/Columbus%2C_Ohio"
 },
 "coma": {
 "desc": "State of unconsciousness",
@@ -679,6 +718,18 @@
 },
 "conviction-integrity-unit": {
 "missing": true
+},
+"coronagraph": {
+"desc": "Telescopic attachment designed to block out the direct light from a star",
+"extract": "A coronagraph is a telescopic attachment designed to block out the direct light from a star or other bright object so that nearby objects \u2013 which otherwise would be hidden in the object's bright glare \u2013 can be resolved. Most coronagraphs are intended to view the corona of the Sun, but a new class of conceptually similar instruments are being used to find extrasolar planets and circumstellar disks around nearby stars as well as host galaxies in quasars and other similar objects with active galactic nuclei (AGN).",
+"title": "Coronagraph",
+"url": "https://en.wikipedia.org/wiki/Coronagraph"
+},
+"cosmology": {
+"desc": "Study of the universe",
+"extract": "Cosmology is the study of the nature of the universe, the cosmos. The term cosmology was first used in English in 1656 in Thomas Blount's Glossographia, with the meaning of \"a speaking of the world\". In 1731, German philosopher Christian Wolff used the term cosmology in Latin (cosmologia) to denote a branch of metaphysics that deals with the general nature of the physical world. Cosmology is investigated by scientists, including astronomers and physicists, as well as philosophers, such as metaphysicians, philosophers of physics, and philosophers of space and time. Because of this shared scope with philosophy, theories in cosmology may include both scientific and non-scientific propositions a",
+"title": "Cosmology",
+"url": "https://en.wikipedia.org/wiki/Cosmology"
 },
 "covid-19-pandemic": {
 "desc": "Pandemic caused by SARS-CoV-2",
@@ -773,6 +824,12 @@
 "title": "Dario Amodei",
 "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
 },
+"dark-energy": {
+"desc": "Energy driving the accelerated expansion of the universe",
+"extract": "In physical cosmology and astronomy, dark energy is a proposed form of energy that affects the universe on its largest scales. Its primary effect is to drive the accelerating expansion of the universe. It also slows the rate of structure formation. Assuming that the lambda-CDM model of cosmology is correct, dark energy dominates the universe, contributing 68% of the total mass-energy in the present-day observable universe while dark matter and ordinary (baryonic) matter contribute 27% and 5%, respectively, and other components such as neutrinos and photons are nearly negligible. Dark energy's density is very low: 7\u00d710\u221230\u00a0g/cm3, much lower than the density of ordinary matter or dark matter wi",
+"title": "Dark energy",
+"url": "https://en.wikipedia.org/wiki/Dark_energy"
+},
 "dark-matter": {
 "desc": "Hypothetical invisible cosmic material",
 "extract": "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light. Dark matter is implied by gravitational effects that cannot be explained by general relativity unless more matter is present than can be observed. Such effects occur in the context of formation and evolution of galaxies, gravitational lensing, the observable universe's current structure, mass position in galactic collisions, the motion of galaxies within galaxy clusters, and cosmic microwave background anisotropies. Dark matter is thought to serve as gravitational scaffolding for cosmic structures. After the Big Bang, dark matter clum",
@@ -832,6 +889,12 @@
 "extract": "The depth of field (DOF) is the distance between the nearest and the farthest objects that are in acceptably sharp focus in an image captured with a camera. See also the closely related depth of focus.",
 "title": "Depth of field",
 "url": "https://en.wikipedia.org/wiki/Depth_of_field"
+},
+"deterrence-theory": {
+"desc": "Military strategy during the Cold War with regard to the use of nuclear weapons",
+"extract": "Deterrence theory is the scholarship and practice of how threats of using force by one party can convince another party to refrain from initiating some other course of action. The central problem of deterrence revolves around how to credibly threaten military action or nuclear punishment on the adversary despite its costs to the deterrer. Deterrence in an international relations context is the application of deterrence theory to avoid conflict.",
+"title": "Deterrence theory",
+"url": "https://en.wikipedia.org/wiki/Deterrence_theory"
 },
 "diabetes-obesity-and-metabolism": {
 "desc": "Academic journal",
@@ -1249,5 +1312,143 @@
 "extract": "The Freedom of Information Act, 5\u00a0U.S.C.\u00a0\u00a7\u00a0552, is the United States federal freedom of information law that requires the full or partial disclosure of previously unreleased or uncirculated information and documents controlled by the United States federal government upon request. The act defines agency records subject to disclosure, outlines mandatory disclosure procedures, and includes nine exemptions that define categories of information not subject to disclosure. The act was intended to make U.S. government agencies' functions more transparent so that the American public could more easily identify problems in government functioning and put pressure on Congress, agency officials, and the p",
 "title": "Freedom of Information Act (United States)",
 "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
+},
+"french-resistance": {
+"desc": "French rebel groups that fought Nazi Germany in World War II",
+"extract": "The French Resistance was a resistance movement made of a collection of different revolutionary groups that fought the Nazi occupation and the collaborationist Vichy regime in France during the Second World War. Resistance cells were small groups of armed men and women who conducted guerrilla warfare and published underground newspapers. They also provided first-hand intelligence information, and escape networks that helped Allied soldiers and airmen trapped behind Axis lines. The Resistance's men and women came from many parts of French society, including \u00e9migr\u00e9s, academics, students, aristocrats, conservative Roman Catholics, Protestants, Jews, liberals, communists, and some fascists. The ",
+"title": "French Resistance",
+"url": "https://en.wikipedia.org/wiki/French_Resistance"
+},
+"friendship": {
+"desc": "Mutual affection between people",
+"extract": "Friendship is a relationship of mutual affection between people. It is a stronger form of interpersonal bond than an \"acquaintance\" or an \"association\", such as a classmate, neighbor, coworker, or colleague.",
+"title": "Friendship",
+"url": "https://en.wikipedia.org/wiki/Friendship"
+},
+"frontier-model": {
+"desc": "Artificial intelligence model paradigm",
+"extract": "In artificial intelligence, a foundation model (FM), also known as large x model, is a machine learning or deep learning model trained on vast datasets so that it can be applied across a wide range of use cases. Generative AI applications like large language models (LLMs) are common examples of foundation models.",
+"title": "Foundation model",
+"url": "https://en.wikipedia.org/wiki/Foundation_model"
+},
+"functional-magnetic-resonance-imaging": {
+"desc": "MRI procedure that measures brain activity by detecting associated changes in blood flow",
+"extract": "Functional magnetic resonance imaging or functional MRI (fMRI) measures brain activity by detecting changes associated with blood flow. This technique relies on the fact that cerebral blood flow and neuronal activation are coupled: When an area of the brain is in use, blood flow to that region increases.",
+"title": "Functional magnetic resonance imaging",
+"url": "https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging"
+},
+"gaia-spacecraft": {
+"desc": "ESA space observatory for astrometry (2013\u20132025)",
+"extract": "Gaia is a retired space observatory of the European Space Agency (ESA) that was launched in 2013 and operated until March 2025. The spacecraft was designed for astrometry: measuring the positions, distances and motions of stars with unprecedented precision, and the positions of exoplanets by measuring attributes about the stars they orbit such as their apparent magnitude and colour. As of 2026, the mission data processing continues, aiming to construct the largest and most precise 3D space catalogue ever made, totalling approximately 1 billion astronomical objects, mainly stars, but also planets, comets, asteroids and quasars, among others.",
+"title": "Gaia (spacecraft)",
+"url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)"
+},
+"gavin-newsom": {
+"desc": "Governor of California since 2019",
+"extract": "Gavin Christopher Newsom is an American politician and businessman serving as the 40th governor of California since 2019. A member of the Democratic Party, he served as the 49th lieutenant governor of California from 2011 to 2019 and as the 42nd mayor of San Francisco from 2004 to 2011.",
+"title": "Gavin Newsom",
+"url": "https://en.wikipedia.org/wiki/Gavin_Newsom"
+},
+"gaza-strip": {
+"desc": "Autonomous territory in the Middle East",
+"extract": "The Gaza Strip, also known simply as Gaza, is the smaller of the two Palestinian territories that make up the State of Palestine in the Southern Levant region of West Asia. Gaza is bordered by Egypt on the southwest, Israel on the east and north, and the Mediterranean Sea to the west. Its capital and largest city is Gaza City.",
+"title": "Gaza Strip",
+"url": "https://en.wikipedia.org/wiki/Gaza_Strip"
+},
+"gene-therapy": {
+"desc": "Medical technology",
+"extract": "Gene therapy is medical technology that aims to produce a therapeutic effect through the manipulation of gene expression or through altering the biological properties of living cells.",
+"title": "Gene therapy",
+"url": "https://en.wikipedia.org/wiki/Gene_therapy"
+},
+"generative-artificial-intelligence": {
+"desc": "AI that generates content",
+"extract": "Generative artificial intelligence (GenAI) is a subfield of artificial intelligence (AI) that uses generative models to generate text, images, videos, audio, computer code or other forms of digital data. These models are created by using machine learning to encode underlying patterns and structures in their training data, and then are used to generate new data in response to input, which often takes the form of natural language prompts.",
+"title": "Generative AI",
+"url": "https://en.wikipedia.org/wiki/Generative_AI"
+},
+"genome-editing": {
+"desc": "Type of genetic engineering",
+"extract": "Genome editing, or genome engineering, or gene editing, is a type of genetic engineering in which DNA is inserted, deleted, modified or replaced in the genome of a living organism. Unlike early genetic engineering techniques that randomly insert genetic material into a host genome, genome editing targets the insertions to site-specific locations.",
+"title": "Genome editing",
+"url": "https://en.wikipedia.org/wiki/Genome_editing"
+},
+"genomics": {
+"desc": "Discipline in genetics",
+"extract": "Genomics is an interdisciplinary field of molecular biology focusing on the structure, function, evolution, mapping, and editing of genomes. A genome is an organism's complete set of DNA, including all of its genes as well as its hierarchical, three-dimensional structural configuration. In contrast to genetics, which refers to the study of individual genes and their roles in inheritance, genomics aims at the collective characterization and quantification of all of an organism's genes, their interrelations and influence on the organism. Genes may direct the production of proteins with the assistance of enzymes and messenger molecules. In turn, proteins make up body structures such as organs a",
+"title": "Genomics",
+"url": "https://en.wikipedia.org/wiki/Genomics"
+},
+"geopolitics": {
+"desc": "Study of geography's effects on politics",
+"extract": "Geopolitics is the study of the effects of Earth's geography on politics and international relations. Geopolitics usually refers to countries and relations between them; it may also focus on two other kinds of states: de facto independent states with limited international recognition and relations between sub-national geopolitical entities, such as the federated states that make up a federation, confederation, or a quasi-federal system.",
+"title": "Geopolitics",
+"url": "https://en.wikipedia.org/wiki/Geopolitics"
+},
+"geriatrics": {
+"desc": "Medical specialty that focuses on health care of elderly people",
+"extract": "Geriatrics, or geriatric medicine, is a medical specialty focused on addressing the unique health needs of older adults. The term geriatrics originates from the Greek \u03b3\u03ad\u03c1\u03c9\u03bd geron meaning \"old man\", and \u03b9\u03b1\u03c4\u03c1\u03cc\u03c2 iatros meaning \"healer\". It aims to promote health by preventing, diagnosing and treating disease in older adults. Older adults may be healthy, but they're more likely to have chronic health concerns and require more medical care. There is no defined age at which patients may be under the care of a geriatrician, or geriatric physician, a physician who specializes in the care of older people. Rather, this decision is guided by individual patient needs and the caregiving structures availa",
+"title": "Geriatrics",
+"url": "https://en.wikipedia.org/wiki/Geriatrics"
+},
+"german-occupation-of-france-during-world-war-ii": {
+"desc": "German-occupied France from 1940 to 1944",
+"extract": "The Military Administration in France was an interim occupation authority established by Nazi Germany during World War II to administer the occupied zone in areas of northern and western France. This so-called zone occup\u00e9e was established in June 1940, and renamed zone nord in November 1942, when the previously unoccupied zone in the south known as zone libre was also occupied and renamed zone sud.",
+"title": "German military administration in occupied France during World War II",
+"url": "https://en.wikipedia.org/wiki/German_military_administration_in_occupied_France_during_World_War_II"
+},
+"glucagon-like-peptide-1-receptor-agonist": {
+"desc": "Class of medication",
+"extract": "Glucagon-like peptide-1 (GLP-1) receptor agonists, also known as GLP-1 agonists, GLP-1RAs, and informally as simply GLP-1s, are a class of medications that activate the GLP-1 receptor, causing reduced blood sugar, reduced appetite, and reduced energy intake. GLP-1 analogs are molecules that are structurally almost identical to the endogenous GLP-1 hormone. Incretin mimetics are substances that mimic the actions of incretin hormones such as GLP-1 and GIP.",
+"title": "GLP-1 receptor agonist",
+"url": "https://en.wikipedia.org/wiki/GLP-1_receptor_agonist"
+},
+"google-deepmind": {
+"desc": "AI research laboratory",
+"extract": "DeepMind Technologies Limited, trading as Google DeepMind or simply DeepMind, is a British-American artificial intelligence (AI) research laboratory which is a subsidiary of Alphabet Inc. Founded in the UK on 15 November 2010, a few weeks after its incorporation, it was acquired by Google in 2014, and merged with Google AI's Google Brain division to become Google DeepMind in April 2023. The company is headquartered in London, with research centres in the United States, Canada, France, Germany, and Switzerland.",
+"title": "Google DeepMind",
+"url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+},
+"government-pension-fund-of-norway": {
+"desc": "Norwegian sovereign-wealth fund",
+"extract": "The Government Pension Fund of Norway is the sovereign wealth fund collectively owned by the Government of Norway. It consists of two entirely separate sovereign wealth funds: the Government Pension Fund Global and the Government Pension Fund Norway.",
+"title": "Government Pension Fund of Norway",
+"url": "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+},
+"graphics-processing-unit": {
+"desc": "Specialized electronic circuit that accelerates graphics",
+"extract": "A graphics processing unit (GPU) is a specialized electronic circuit designed for digital image processing and to accelerate computer graphics, being present either as a component on a discrete graphics card or embedded on motherboards, mobile phones, personal computers, workstations, and game consoles. GPUs are also increasingly being used for non-graphical tasks, and they have been used extensively for artificial intelligence (AI) processing and model training due to linear algebra acceleration, which is also used extensively in graphics processing.",
+"title": "Graphics processing unit",
+"url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+},
+"greg-abel": {
+"desc": "Canadian-American businessman (born 1962)",
+"extract": "Gregory Edward Abel is a Canadian-American businessman who has been president and chief executive officer of the American multinational conglomerate Berkshire Hathaway since January 2026. Berkshire Hathaway announced in May 2025 that Abel would succeed Warren Buffett as CEO following Buffett's retirement in late 2025.",
+"title": "Greg Abel",
+"url": "https://en.wikipedia.org/wiki/Greg_Abel"
+},
+"grid-energy-storage": {
+"desc": "Large scale electricity supply management",
+"extract": "Grid energy storage, also known as large-scale energy storage, is a set of technologies connected to the electrical power grid that store energy for later use. These systems help balance supply and demand by storing excess electricity from variable renewables such as solar and inflexible sources like nuclear power, releasing it when needed. They further provide essential grid services, such as helping to restart the grid after a power outage.",
+"title": "Grid energy storage",
+"url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+},
+"gross-domestic-product": {
+"desc": "Total market value of goods and services produced within a country",
+"extract": "Gross domestic product (GDP) is a monetary measure of the total market value of all of the final goods and services which are produced and rendered during a specific period of time by a country or countries. GDP is often used to measure the economic activity of a country or region. The major components of GDP are consumption, government spending, net exports, and investment. Changing any of these factors can increase the size of the economy. For example, population growth through mass immigration can raise consumption and demand for public services, thereby contributing to GDP growth. However, GDP is not a measure of overall standard of living or well-being, as it does not account for how in",
+"title": "Gross domestic product",
+"url": "https://en.wikipedia.org/wiki/Gross_domestic_product"
+},
+"hadrian-automation": {
+"desc": "American defense manufacturing company",
+"extract": "Hadrian Automation, also referred to as Hadrian, is an American manufacturing company that designs and operates automated, software-driven factories to produce precision components for the aerospace and defense sectors. The company builds modular, AI-enabled production systems that cover the production chain, from raw material sourcing to the building of completed, military-grade systems. The company serves various sectors like shipbuilding, autonomous drones or defense in general.",
+"title": "Hadrian Automation",
+"url": "https://en.wikipedia.org/wiki/Hadrian_Automation"
+},
+"hala-alyan": {
+"desc": "Palestinian-American writer (born 1986)",
+"extract": "Hala Alyan is a Palestinian-American writer, poet, and clinical psychologist specializing in trauma, addiction, and cross-cultural behavior. She is the author of the novels Salt Houses (2017) and The Arsonists' City (2021), the memoir I'll Tell You When I'm Home (2025), and five poetry collections.",
+"title": "Hala Alyan",
+"url": "https://en.wikipedia.org/wiki/Hala_Alyan"
 }
 }
