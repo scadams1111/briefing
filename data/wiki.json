@@ -17,6 +17,12 @@
 "title": "Abstract photography",
 "url": "https://en.wikipedia.org/wiki/Abstract_photography"
 },
+"academic-freedom": {
+"desc": "Moral and legal concept",
+"extract": "Academic freedom is the right of a teacher to instruct and the right of a student to learn in an academic setting unhampered by interference. It may also include the right of academics to engage in social and political criticism.",
+"title": "Academic freedom",
+"url": "https://en.wikipedia.org/wiki/Academic_freedom"
+},
 "addy-osmani": {
 "missing": true
 },
@@ -37,6 +43,12 @@
 "extract": "AdvaMed, or the Advanced Medical Technology Association, is an American medical device trade association, based in Washington, D.C. It is the largest medical device association in the world with U.S. and international members who are medical technology companies that collectively represents 80% of U.S. medical technology firms in the United States, that produce close to 90% of annual health care technology purchases in the United States and more than 40% globally.",
 "title": "AdvaMed",
 "url": "https://en.wikipedia.org/wiki/AdvaMed"
+},
+"advanced-persistent-threat": {
+"desc": "Set of stealthy and continuous computer hacking processes",
+"extract": "An advanced persistent threat (APT) is a stealthy cybersecurity threat, typically manipulated by a state or state-sponsored group, which gains unauthorized access to a computer network and remains undetected for an extended period. In recent times, the term may also refer to non-state-sponsored groups conducting large-scale targeted intrusions for specific goals.",
+"title": "Advanced persistent threat",
+"url": "https://en.wikipedia.org/wiki/Advanced_persistent_threat"
 },
 "adversarial-legalism": {
 "missing": true
@@ -269,6 +281,12 @@
 "title": "Atul Gawande",
 "url": "https://en.wikipedia.org/wiki/Atul_Gawande"
 },
+"augmented-reality": {
+"desc": "Form of 3D computer interaction merging the real world with virtual objects",
+"extract": "Augmented reality (AR), also known as mixed reality (MR), is a form of 3D human\u2013computer interaction that overlays real-time 3D-rendered computer graphics into the real world through a display, such as a handheld device or head-mounted display. This experience is seamlessly interwoven with the physical world such that it is perceived as an immersive aspect of the real environment. In this way, augmented reality alters one's ongoing perception of a real-world environment, compared to virtual reality, which aims to completely replace the user's real-world environment with a simulated one. Augmented reality is typically visual, but can span multiple sensory modalities, including auditory, hapti",
+"title": "Augmented reality",
+"url": "https://en.wikipedia.org/wiki/Augmented_reality"
+},
 "austin-texas": {
 "desc": "Capital city of Texas, United States",
 "extract": "Austin is the capital city of the U.S. state of Texas. With a population of 961,855 at the 2020 census, it is the 12th-most populous city in the U.S., fifth-most populous city in Texas, and second-most populous U.S. state capital, while the Austin metro area with an estimated 2.55 million residents is the 25th-largest metropolitan area in the nation. Austin is the county seat and most populous city of Travis County, with portions extending into Hays and Williamson counties. Incorporated on December 27, 1839, it has been one of the fastest-growing large cities in the United States since 2010.",
@@ -359,6 +377,12 @@
 "title": "Big Bend National Park",
 "url": "https://en.wikipedia.org/wiki/Big_Bend_National_Park"
 },
+"bill-gates": {
+"desc": "American businessman and philanthropist (born 1955)",
+"extract": "William Henry Gates III is an American businessman and philanthropist. A pioneer of the microcomputer revolution of the 1970s and 1980s, he co-founded the software company Microsoft in 1975 with his childhood friend Paul Allen. Following Microsoft's initial public offering in 1986 and the subsequent increase in its stock price, Gates became the world's then-youngest billionaire in 1987, at age 31. Forbes magazine ranked him as the world's wealthiest person in their The World's Billionaires list for 18 out of 24 years between 1995 and 2017, including 13 years consecutively from 1995 to 2007. Gates became the first centibillionaire in 1999, when his net worth briefly surpassed US$100 billion. ",
+"title": "Bill Gates",
+"url": "https://en.wikipedia.org/wiki/Bill_Gates"
+},
 "bioethics": {
 "desc": "Study of the ethical issues emerging from advances in biology and medicine",
 "extract": "Bioethics is both a field of study and professional practice, interested in ethical issues related to health, including those emerging from advances in biology, medicine, and technologies. It proposes the discussion about moral discernment in society and it is often related to medical policy and practice, but also to broader questions as environment, well-being and public health. Bioethics is concerned with the ethical questions that arise in the relationships among life sciences, biotechnology, medicine, politics, law, theology and philosophy. It includes the study of values relating to primary care, other branches of medicine, ethical education in science, animal, and environmental ethics,",
@@ -370,6 +394,12 @@
 "extract": "Biomedical sciences are a set of sciences applying portions of natural science or formal science, or both, to develop knowledge, interventions, or technology that are of use in healthcare or public health. Such disciplines as medical microbiology, clinical virology, clinical epidemiology, genetic epidemiology, and biomedical engineering are medical sciences. In explaining physiological mechanisms operating in pathological processes, however, pathophysiology can be regarded as basic science.",
 "title": "Biomedical sciences",
 "url": "https://en.wikipedia.org/wiki/Biomedical_sciences"
+},
+"biorobotics": {
+"desc": "Hybrid of engineering, cybernetics, and robotics",
+"extract": "Biorobotics is an interdisciplinary science that combines the fields of biomedical engineering, cybernetics, and robotics to develop new technologies that integrate biology with mechanical systems to develop more efficient communication, alter genetic information, and create machines that imitate biological systems.",
+"title": "Biorobotics",
+"url": "https://en.wikipedia.org/wiki/Biorobotics"
 },
 "biosecure-act": {
 "missing": true
@@ -638,6 +668,12 @@
 "title": "Cloudflare",
 "url": "https://en.wikipedia.org/wiki/Cloudflare"
 },
+"cockroach": {
+"desc": "Insects of the order Blattodea",
+"extract": "Cockroaches are insects belonging to the order Blattodea (Blattaria). About 30 cockroach species out of 4,600 are associated with human habitats. Some species are well-known pests.",
+"title": "Cockroach",
+"url": "https://en.wikipedia.org/wiki/Cockroach"
+},
 "codeine": {
 "desc": "Opiate and prodrug of morphine used to treat pain",
 "extract": "Codeine is an opiate and prodrug of morphine mainly used to treat pain, coughing, and diarrhea. It is commonly used as a recreational drug. It is found naturally in the sap of the opium poppy, Papaver somniferum. It is typically used to treat mild to moderate degrees of pain. Greater benefit may occur when combined with paracetamol (acetaminophen) as codeine/paracetamol or a nonsteroidal anti-inflammatory drug (NSAID) such as aspirin or ibuprofen. Evidence does not support its use for acute cough suppression in children. In Europe, it is not recommended as a cough medicine for those under 12 years of age. It is generally taken orally. It usually starts working after half an hour, with maximu",
@@ -767,6 +803,12 @@
 "conviction-integrity-unit": {
 "missing": true
 },
+"copyright": {
+"desc": "Legal concept regulating rights of a creative work",
+"extract": "A copyright is a type of intellectual property that gives its owner the exclusive legal right to copy, distribute, adapt, display, and perform a creative work, usually for a limited time. The creative work may be in a literary, artistic, educational, or musical form. Copyright is intended to protect the original expression of an idea in the form of a creative work, but not the idea itself. A copyright is subject to limitations based on public interest considerations, such as the fair use doctrine in the United States and fair dealing doctrine in the United Kingdom.",
+"title": "Copyright",
+"url": "https://en.wikipedia.org/wiki/Copyright"
+},
 "coronagraph": {
 "desc": "Telescopic attachment designed to block out the direct light from a star",
 "extract": "A coronagraph is a telescopic attachment designed to block out the direct light from a star or other bright object so that nearby objects \u2013 which otherwise would be hidden in the object's bright glare \u2013 can be resolved. Most coronagraphs are intended to view the corona of the Sun, but a new class of conceptually similar instruments are being used to find extrasolar planets and circumstellar disks around nearby stars as well as host galaxies in quasars and other similar objects with active galactic nuclei (AGN).",
@@ -796,6 +838,12 @@
 "extract": "Creatine kinase (CK), also known as creatine phosphokinase (CPK) or phosphocreatine kinase, is an enzyme expressed by various tissues and cell types. CK catalyses the conversion of creatine and uses adenosine triphosphate (ATP) to create phosphocreatine (PCr) and adenosine diphosphate (ADP). This CK enzyme reaction is reversible and thus ATP can be generated from PCr and ADP.",
 "title": "Creatine kinase",
 "url": "https://en.wikipedia.org/wiki/Creatine_kinase"
+},
+"creative-commons": {
+"desc": "Organization designing open copyright licenses",
+"extract": "Creative Commons Corporation (CC) is an American nonprofit organization and international network devoted to educational access and expanding the range of creative works available for others to build upon legally and to share. The organization has released several copyright licenses, known as Creative Commons licenses, free of charge to the public, to allow authors of creative works to communicate which rights they reserve and which rights they waive for the benefit of recipients or other creators. Content owners still maintain their copyright, but Creative Commons licenses give standard releases that replace the individual negotiations for specific rights conducted between owners (licensors",
+"title": "Creative Commons",
+"url": "https://en.wikipedia.org/wiki/Creative_Commons"
 },
 "crimes-against-humanity": {
 "desc": "Concept in international law",
@@ -1421,6 +1469,12 @@
 "title": "Functional magnetic resonance imaging",
 "url": "https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging"
 },
+"fusion-power": {
+"desc": "Electricity generation by nuclear fusion",
+"extract": "Fusion power is a potential method of electric power generation from heat released by nuclear fusion reactions. In fusion, two light atomic nuclei combine to form a heavier nucleus and release energy. Devices that use this process are known as fusion reactors.",
+"title": "Fusion power",
+"url": "https://en.wikipedia.org/wiki/Fusion_power"
+},
 "gaia-spacecraft": {
 "desc": "ESA space observatory for astrometry (2013\u20132025)",
 "extract": "Gaia is a retired space observatory of the European Space Agency (ESA) that was launched in 2013 and operated until March 2025. The spacecraft was designed for astrometry: measuring the positions, distances and motions of stars with unprecedented precision, and the positions of exoplanets by measuring attributes about the stars they orbit such as their apparent magnitude and colour. As of 2026, the mission data processing continues, aiming to construct the largest and most precise 3D space catalogue ever made, totalling approximately 1 billion astronomical objects, mainly stars, but also planets, comets, asteroids and quasars, among others.",
@@ -1499,6 +1553,12 @@
 "title": "German military administration in occupied France during World War II",
 "url": "https://en.wikipedia.org/wiki/German_military_administration_in_occupied_France_during_World_War_II"
 },
+"global-economy": {
+"desc": "",
+"extract": "The world economy or global economy is the economy of all humans in the world, referring to the global economic system, which includes all economic activities conducted both within and between nations, including production, consumption, economic management, work in general, financial transactions and trade of goods and services. In some contexts, the two terms are distinct: the \"international\" or \"global economy\" is measured separately and distinguished from national economies, while the \"world economy\" is simply an aggregate of the separate countries' measurements. Beyond the minimum standard concerning value in production, use and exchange, the definitions, representations, models and valu",
+"title": "World economy",
+"url": "https://en.wikipedia.org/wiki/World_economy"
+},
 "glucagon-like-peptide-1-receptor-agonist": {
 "desc": "Class of medication",
 "extract": "Glucagon-like peptide-1 (GLP-1) receptor agonists, also known as GLP-1 agonists, GLP-1RAs, and informally as simply GLP-1s, are a class of medications that activate the GLP-1 receptor, causing reduced blood sugar, reduced appetite, and reduced energy intake. GLP-1 analogs are molecules that are structurally almost identical to the endogenous GLP-1 hormone. Incretin mimetics are substances that mimic the actions of incretin hormones such as GLP-1 and GIP.",
@@ -1516,6 +1576,12 @@
 "extract": "The Government Pension Fund of Norway is the sovereign wealth fund collectively owned by the Government of Norway. It consists of two entirely separate sovereign wealth funds: the Government Pension Fund Global and the Government Pension Fund Norway.",
 "title": "Government Pension Fund of Norway",
 "url": "https://en.wikipedia.org/wiki/Government_Pension_Fund_of_Norway"
+},
+"government-shutdown": {
+"desc": "Cessation of government functions due to failure to fund",
+"extract": "A government shutdown occurs when the legislative branch does not pass key bills which fund or authorize the operations of the executive branch, resulting in the cessation of some or all operations of a government. Government shutdowns can reduce public trust in politics.",
+"title": "Government shutdown",
+"url": "https://en.wikipedia.org/wiki/Government_shutdown"
 },
 "graphics-processing-unit": {
 "desc": "Specialized electronic circuit that accelerates graphics",
@@ -1552,5 +1618,77 @@
 "extract": "Hala Alyan is a Palestinian-American writer, poet, and clinical psychologist specializing in trauma, addiction, and cross-cultural behavior. She is the author of the novels Salt Houses (2017) and The Arsonists' City (2021), the memoir I'll Tell You When I'm Home (2025), and five poetry collections.",
 "title": "Hala Alyan",
 "url": "https://en.wikipedia.org/wiki/Hala_Alyan"
+},
+"handwriting": {
+"desc": "Writing created by a person with a writing implement",
+"extract": "Handwriting is the personal and unique style of writing with a writing instrument, such as a pen or pencil in the hand. Handwriting includes both block and cursive styles and is separate from generic and formal handwriting script/style, calligraphy or typeface. Because each person's handwriting is unique and different, it can be used to verify a document's writer. The deterioration of a person's handwriting is also a symptom or result of several different diseases. The inability to produce clear and coherent handwriting is also known as dysgraphia.",
+"title": "Handwriting",
+"url": "https://en.wikipedia.org/wiki/Handwriting"
+},
+"hannah-arendt": {
+"desc": "German, Jewish, and American historian and philosopher (1906\u20131975)",
+"extract": "Hannah Arendt was a German and American philosopher, political theorist, and public historian. She was one of the most influential political theorists of the twentieth century.",
+"title": "Hannah Arendt",
+"url": "https://en.wikipedia.org/wiki/Hannah_Arendt"
+},
+"health-care-fraud": {
+"desc": "Defrauding of a health insurer",
+"extract": "Health care fraud includes \"snake oil\" marketing, health insurance fraud, drug fraud, and medical fraud. Health insurance fraud occurs when a company or an individual defrauds an insurer or government health care program, such as Medicare or equivalent State programs. The manner in which this is done varies, and persons engaging in fraud are always seeking new ways to circumvent the law. Damages from fraud can be recovered by use of the False Claims Act, most commonly under the qui tam provisions which rewards an individual for being a whistleblower, or relator (law).",
+"title": "Health care fraud",
+"url": "https://en.wikipedia.org/wiki/Health_care_fraud"
+},
+"health-care-workers": {
+"desc": "Individual who provides medical treatments and health advice",
+"extract": "A health professional, healthcare professional (HCP), or healthcare worker is a provider of health care treatment and advice based on formal training and experience. The field includes those who work as a nurse, physician, perfusionist, physician assistant, registered dietitian, emergency medical technicians and paramedics, veterinarian, veterinary technician, optometrist, pharmacist, pharmacy technician, medical assistant, physical therapist (physiotherapist), occupational therapist, dentist, midwife, psychologist, audiologist, or healthcare scientist, or who perform services in allied health professions. Experts in public health and community health are also health professionals.",
+"title": "Health professional",
+"url": "https://en.wikipedia.org/wiki/Health_professional"
+},
+"herd-immunity": {
+"desc": "Concept in epidemiology",
+"extract": "Herd immunity is a form of indirect protection that applies only to contagious diseases. It occurs when a sufficient percentage of a population has become immune to an infection, whether through previous infections or vaccination, that the communicable pathogen cannot maintain itself in the population, its low incidence thereby reducing the likelihood of infection for individuals who lack immunity.",
+"title": "Herd immunity",
+"url": "https://en.wikipedia.org/wiki/Herd_immunity"
+},
+"home-care": {
+"desc": "Health care and/or supportive care provided in a patient's home",
+"extract": "Homecare is health care or supportive care provided in the home of the individual where the patient or client is living, generally focusing on paramedical aid by professional caregivers, assistance with daily living for ill, disabled or elderly people, or a combination thereof. Depending on legislation, a wide range of other services can also be included in homecare.",
+"title": "Home care",
+"url": "https://en.wikipedia.org/wiki/Home_care"
+},
+"hormone-replacement-therapy-menopause": {
+"desc": "Hormone therapy used to treat symptoms of menopause",
+"extract": "Hormone replacement therapy (HRT), also known as menopausal hormone therapy or postmenopausal hormone therapy, is a form of hormone therapy used to treat symptoms associated with female menopause. Effects of menopause can include symptoms such as hot flashes, accelerated skin aging, vaginal dryness, decreased muscle mass, and complications such as osteoporosis, sexual dysfunction, and vaginal atrophy. They are mostly caused by low levels of female sex hormones that occur during menopause.",
+"title": "Hormone replacement therapy",
+"url": "https://en.wikipedia.org/wiki/Hormone_replacement_therapy"
+},
+"hostage-diplomacy": {
+"desc": "Taking hostages for diplomatic purposes",
+"extract": "Hostage diplomacy, also hostage-diplomacy, is the taking of hostages for diplomatic purposes. While common in the ancient world, it is a controversial practice in modern diplomacy. Modern countries regarded as having engaged in hostage diplomacy include China, Turkey, Iran, North Korea, and Russia.",
+"title": "Hostage diplomacy",
+"url": "https://en.wikipedia.org/wiki/Hostage_diplomacy"
+},
+"housing-policy": {
+"desc": "Type of ministry or government agency",
+"extract": "A housing authority or ministry of housing is generally a governmental body that governs aspects of housing or, often providing subsidies and low rent or free public housing to qualified people. The existence of government agencies specifically concerned with ensuring that housing is available to people living in the country is a comparatively modern development, with the first such agencies being established in U.S. cities in the 1930s, the height of the Great Depression.",
+"title": "Housing authority",
+"url": "https://en.wikipedia.org/wiki/Housing_authority"
+},
+"houthi-movement": {
+"desc": "Shia Islamist organization in Yemen",
+"extract": "The Houthis, officially known as Ansar Allah or Ansarullah, are a Zaydi revivalist and Shia Islamist political and paramilitary organization that emerged from Yemen in the 1990s. It is predominantly made up of Zaydis, whose namesake leadership is drawn largely from the al-Houthi family. The Houthis are backed by Iran, and they are widely considered part of the Iranian-led Axis of Resistance. The group has been a central player in Yemen's civil war, drawing widespread international condemnation for its human rights abuses, including targeting civilians and using child soldiers. The movement is designated as a terrorist organization by some countries.",
+"title": "Houthis",
+"url": "https://en.wikipedia.org/wiki/Houthis"
+},
+"howard-hughes-medical-institute": {
+"desc": "American nonprofit organization",
+"extract": "The Howard Hughes Medical Institute (HHMI) is an American non-profit medical research organization headquartered in Chevy Chase, Maryland, with additional facilities in Ashburn, Virginia. It was founded in 1953 by Howard Hughes, an American business magnate, investor, record-setting pilot, engineer, film director, and philanthropist, known during his lifetime as one of the most financially successful individuals in the world. It is one of the largest private funding organizations for biological and medical research in the United States. HHMI spends about $1 million per HHMI Investigator per year, which amounts to annual investment in biomedical research of about $825 million.",
+"title": "Howard Hughes Medical Institute",
+"url": "https://en.wikipedia.org/wiki/Howard_Hughes_Medical_Institute"
+},
+"howard-lutnick": {
+"desc": "American businessman and government official (born 1961)",
+"extract": "Howard William Lutnick is an American businessman and government official who has, since 2025, served as the 41st United States secretary of commerce.",
+"title": "Howard Lutnick",
+"url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
 }
 }
