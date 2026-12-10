@@ -1,5 +1,437 @@
 [
 {
+"url": "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/",
+"title": "El Ni\u00f1o is causing Earth\u2019s CO2 levels to rise twice as fast",
+"source": "Scientific American",
+"summary": "Drought and wildfires are releasing massive amounts of greenhouse gases into the atmosphere",
+"published": 1796815800.0,
+"added": 1796902033.697254,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/physicists-squeeze-a-tiny-mirror-toward-the-quantum-realm/",
+"title": "Physicists squeeze a tiny mirror toward the quantum realm",
+"source": "Scientific American",
+"summary": "A peculiar effect of measuring tiny motions could help physicists explore the quantum behavior of increasingly massive objects",
+"published": 1796816700.0,
+"added": 1796902033.6972492,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/",
+"title": "Exomoons at last? Astronomers spy three candidates around a single world",
+"source": "Scientific American",
+"summary": "STORM 58 may be the first known world outside our solar system to host moons. Whether its companions are truly moons, though, is up for debate",
+"published": 1796828400.0,
+"added": 1796902033.6972435,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/",
+"title": "Sausage dogs and other breeds have a far more ancient lineage than we thought",
+"source": "Scientific American",
+"summary": "An ancient DNA study traces the roots of several modern dog lineages far beyond their pedigrees",
+"published": 1796832000.0,
+"added": 1796902033.6972382,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/2-6-million-years-ago-ancient-humans-feasted-on-elephants/",
+"title": "2.6 million years ago, ancient humans feasted on elephants",
+"source": "Scientific American",
+"summary": "Stone tools and ancient elephant bones at a site in Ethiopia reveal evidence of butchery",
+"published": 1796832000.0,
+"added": 1796902033.6972337,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
+"title": "This is the math problem that has the NSA and AI start-ups worried",
+"source": "Scientific American",
+"summary": "The NSA is urging developers to adopt quantum-resistant encryption. But the more immediate threat is AI",
+"published": 1796851800.0,
+"added": 1796902033.6972291,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+"title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+"source": "Scientific American",
+"summary": "The Poincar&eacute; conjecture has been disproved in the fourth dimension with the help of math linked to physics&rsquo; monopole particles",
+"published": 1796900400.0,
+"added": 1796902033.6972241,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
+"title": "This endangered California fish spotlights controversial changes to Endangered Species Act",
+"source": "Scientific American",
+"summary": "Advocates say herbicides have driven the southern California steelhead trout to the brink of extinction",
+"published": 1796900400.0,
+"added": 1796902033.6972187,
+"shown": null
+},
+{
+"url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
+"title": "When the Nobel Prize flops\u2014a brief history of prestigious failures",
+"source": "Scientific American",
+"summary": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
+"published": 1796900400.0,
+"added": 1796902033.6972106,
+"shown": null
+},
+{
+"url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+"title": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
+"source": "The Conversation",
+"summary": "AI scribes, which record interactions between clinicians and patients, help nurses spend less time typing information into patients' medical records. Yaroslav Astakhov/iStock via Getty Images Plus Imagine you\u2019re recovering from surgery in the hospital. Your nurse comes in to check your incision, takes out a hospital-provided smartphone and asks if it\u2019s OK to record your conversation using an AI scribe . The nurse explains that this software listens as the two of you talk and uses artificial inte",
+"published": 1796821909.0,
+"added": 1796902033.4891014,
+"shown": null
+},
+{
+"url": "https://theconversation.com/armys-emergency-detonation-of-aging-toxic-munitions-in-iowa-highlights-hazards-at-dozens-of-other-similar-sites-across-the-us-297609",
+"title": "Army\u2019s emergency detonation of aging toxic munitions in Iowa highlights hazards at dozens of other similar sites across the US",
+"source": "The Conversation",
+"summary": "Debris flies into the air after the Army detonated several tons of highly volatile lead azide at the Iowa Army Ammunition Plant in Middletown on Nov. 25, 2026. Scott Olson/Getty Images The U.S. Army in late November 2026 set off controlled blasts of about 5 tons of lead azide \u2013 a highly sensitive explosive used in detonators \u2013 that became unstable during long-term storage inside underground bunkers at the Iowa Army Ammunition Plant in Middletown. In preliminary sampling, the U.S. Environmental P",
+"published": 1796821931.0,
+"added": 1796902033.489097,
+"shown": null
+},
+{
+"url": "https://theconversation.com/apps-unlocking-landlocked-public-lands-in-colorado-and-elsewhere-appear-to-equalize-access-but-the-gilded-age-of-outdoor-play-persists-294559",
+"title": "Apps unlocking landlocked public lands in Colorado and elsewhere appear to equalize access \u2013 but the Gilded Age of outdoor play persists",
+"source": "The Conversation",
+"summary": "The Infinite Outdoors app provides public fishing access to a section of Colorado's Arkansas River that was previously landlocked. skibreck/iStock via Getty Images Plus Americans often assume that \u201cpublic lands\u201d were made, as the Woody Guthrie song goes , \u201cfor you and me.\u201d This was never true in America, and it was never true on Canadian crown lands. During the 19th century, both nations used wars, treaties and theft to evict Native peoples from almost all their homelands and then systematically",
+"published": 1796821946.0,
+"added": 1796902033.489085,
+"shown": null
+},
+{
+"url": "https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990",
+"title": "No AI, no search: Google\u2019s announcement gives school districts a tough choice",
+"source": "The Conversation",
+"summary": "Educators, students and activists protest Google's recent AI announcement for schools outside of its Chicago offices in November 2026. Scott Olson/Getty Images Students have long turned to Google Search to complete assignments and explore unfamiliar topics, both inside and outside the classroom. Now, the way Google presents and allows students to search for that information is changing. Starting in early 2027 , Google will turn off four tools \u2013 Search, as well as the Gemini AI chatbot, Gemini No",
+"published": 1796821960.0,
+"added": 1796902033.4890807,
+"shown": null
+},
+{
+"url": "https://theconversation.com/ai-plushies-naughty-and-unnecessary-or-a-nice-way-of-encouraging-language-use-a-comics-journalist-explores-the-research-297575",
+"title": "AI plushies: Naughty and unnecessary or a nice way of encouraging language use? A comics journalist explores the research",
+"source": "The Conversation",
+"summary": "As more companies are releasing plushies or stuffed animals powered by artificial intelligence, concerns are growing that they come with significant risks. Josh Neufeld , CC BY Harvard education scholar Ying Xu conducted a study, which is currently undergoing peer review, to better understand how AI toys affect how children play. The Conversation partnered with comics journalist Josh Neufeld to explain Xu\u2019s research in an engaging way. A note on sources: Xu\u2019s speech balloon quotes come directly ",
+"published": 1796821994.0,
+"added": 1796902033.4890764,
+"shown": null
+},
+{
+"url": "https://theconversation.com/commonwealth-universitys-mansfield-campus-faces-closure-pennsylvania-needs-a-plan-for-rural-students-297369",
+"title": "Commonwealth University\u2019s Mansfield campus faces closure \u2013 Pennsylvania needs a plan for rural students",
+"source": "The Conversation",
+"summary": "A Save Mansfield rally took place on the steps of the Pennsylvania Capitol on Nov. 30, 2026. Paul Weaver/SOPA Images/LightRocket via Getty Images The Board of Governors for the Pennsylvania State System of Higher Education, or PASSHE, will vote on Dec. 16, 2026 , on whether to close Commonwealth University\u2019s Mansfield campus in north-central Pennsylvania. Although the campus serves only about 1,000 students, its proposed closure raises broader questions about the future of affordable public high",
+"published": 1796822011.0,
+"added": 1796902033.4890718,
+"shown": null
+},
+{
+"url": "https://theconversation.com/mass-atrocities-dont-just-happen-this-new-model-shows-which-countries-are-most-at-risk-298209",
+"title": "Mass atrocities don\u2019t just happen \u2013 this new model shows which countries are most at risk",
+"source": "The Conversation",
+"summary": "Fire and smoke rise from charred debris outside a damaged building following a Myanmar military airstrike on Nov. 28, 2026. AFP via Getty Images Mass atrocity experts tend to have few things to celebrate \u2013 and 2026 has been no exception. Mass violence against civilians has continued in Sudan , Ukraine and the Middle East , among other locations. Yet in November, two international courts gave human rights advocates and victim communities reason for celebration. First, the International Court of J",
+"published": 1796822030.0,
+"added": 1796902033.4890678,
+"shown": null
+},
+{
+"url": "https://theconversation.com/why-some-billionaires-promise-to-give-it-all-or-nearly-all-away-297083",
+"title": "Why some billionaires promise to give it all \u2013 or nearly all \u2013 away",
+"source": "The Conversation",
+"summary": "Cliff Obrecht and Melanie Perkins, the married couple who founded and run Canva, are among the billionaires promising to give away most of their fortunes. Kevin Dietsch/Getty Images The billionaires who signed the Giving Pledge , a written promise to give most of their wealth to charity during their lifetimes or after they die, in recent years were more likely than the original group that did this to say they\u2019re motivated by a sense of moral duty. I study global philanthropy , and I figured this",
+"published": 1796822053.0,
+"added": 1796902033.4890635,
+"shown": null
+},
+{
+"url": "https://theconversation.com/what-listening-to-taylor-swifts-music-can-teach-us-about-how-to-avoid-cancer-misinformation-298110",
+"title": "What listening to Taylor Swift\u2019s music can teach us about how to avoid cancer misinformation",
+"source": "The Conversation",
+"summary": "In the face of a cancer diagnosis, any source of familiarity and hope can be a light in the dark. AP Photo/Lindsey Wasson As Taylor Swift celebrates her birthday on Dec. 13 , her fans, known as Swifties, have plenty to appreciate: the sense of community , the pleasure of analyzing her lyrics and the feeling that a song can put complicated experiences into words . As a Swiftie and a health communication researcher who studies cancer misinformation , I see a parallel between what makes Swift\u2019s mus",
+"published": 1796822152.0,
+"added": 1796902033.489059,
+"shown": null
+},
+{
+"url": "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642",
+"title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
+"source": "The Conversation",
+"summary": "Do artificial intelligence models have the potential to think and feel like humans do? Yuichiro Chino/Moment via Getty Images There is growing debate over whether artificial intelligence agents could become conscious. In a series of private meetings in 2026, Anthropic, best known as the maker of the popular AI large language model Claude, consulted with religion scholars from across the world, according to The New York Times, to \u201chelp instill morality into its A.I. models \u2013 and make the case tha",
+"published": 1796822171.0,
+"added": 1796902033.4890547,
+"shown": null
+},
+{
+"url": "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
+"title": "Ancient human relatives butchered a giant elephant 2.6 million years ago \u2013 archaeological site provides unprecedented snapshot of hominin behavior",
+"source": "The Conversation",
+"summary": "A dead elephant provides a potential feast for other animals on the landscape. Bernard DuPont/Wikimedia Commons , CC BY-SA The air must have been laden with flies and the odor of rotting flesh. Here along the drying lakeshore, there was food, but also danger. The dead elephant lay on its left side in waist-high grass, belly exposed and swollen while much of its bulk sank into the mud. Some members of a group of small-bodied apes stood in their usual two-legged stance while keeping watch, as othe",
+"published": 1796832079.0,
+"added": 1796902033.4890501,
+"shown": null
+},
+{
+"url": "https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708",
+"title": "About The Conversation U.S.\u2019s new AI usage policy",
+"source": "The Conversation",
+"summary": "GettyImages Francesco Carta Fotografo In the midst of the rush to adopt AI tools for creating and sharing knowledge \u2013 in universities and newsrooms both \u2013 I wanted to take a moment to be transparent about how we are (and are not) using them. Because The Conversation\u2019s mission is to make trustworthy, research-based knowledge freely available to the public, we recognize our responsibility to use these tools thoughtfully. At our core, The Conversation is \u2013 and will always be \u2013 the work of humans wo",
+"published": 1796838766.0,
+"added": 1796902033.489045,
+"shown": null
+},
+{
+"url": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
+"title": "How the Federal Reserve\u2019s rate hike will affect your borrowing, from credit cards to mortgages",
+"source": "The Conversation",
+"summary": "Many kinds of borrowing are expected to become more expensive as the Federal Reserve tries to tackle inflation. AP Photo/Yuki Iwamura Americans aren\u2019t getting a break from inflation \u2013 and they\u2019ll soon be paying higher interest rates on certain types of debt as well. The Federal Reserve raised its benchmark rate by a quarter percentage point on Dec. 9, 2026, following an earlier hike in September. Its overnight lending rate now stands at 4%-4.25%. The move was broadly expected after successive in",
+"published": 1796844756.0,
+"added": 1796902033.4890392,
+"shown": null
+},
+{
+"url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+"title": "AI helped find a weakness in internet security \u2013 what it means for your digital privacy",
+"source": "The Conversation",
+"summary": "Is AI coming for your private information? KentWeakley/iStock via Getty Images Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times. OpenAI researchers largely reproduced the finding in November, the paper\u2019s sources said. The math, elliptic curve cryptography , helps secure websites and authorize payments. Anthropic and OpenAI confirmed that researchers using unrelease",
+"published": 1796858173.0,
+"added": 1796902033.4890304,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/smart-news/former-nasa-contractor-pleads-guilty-to-stealing-a-40000-wheel-from-the-agencys-lunar-rover-and-trying-to-sell-it-on-facebook-180990002/",
+"title": "Former NASA Contractor Pleads Guilty to Stealing a $40,000 Wheel From the Agency's Lunar Rover and Trying to Sell It on Facebook",
+"source": "Smithsonian",
+"summary": "The wheel came from the Volatiles Investigating Polar Exploration Rover, which is supposed to be the remote-controlled robot used in NASA's Artemis program. The rover project has faced several delays and budgetary concerns",
+"published": 1796824800.0,
+"added": 1796902032.803324,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/smart-news/these-paper-wasps-recognize-one-anothers-faces-in-a-way-thats-surprisingly-similar-to-how-humans-do-it-study-suggests-180990001/",
+"title": "These Paper Wasps Recognize One Another's Faces in a Way That's Surprisingly Similar to How Humans Do It, Study Suggests",
+"source": "Smithsonian",
+"summary": "Females of the species Polistes fuscatus can visually distinguish individuals to help maintain social order in their nests. They seem to have specialized nerve cells in their brains that are fine-tuned to faces\u2014just like in primates",
+"published": 1796832000.0,
+"added": 1796902032.803319,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/arts-culture/clouds-have-inspired-great-artists-for-centuries-this-photographer-turned-his-snapshots-of-them-into-stunning-self-portraits-180990009/",
+"title": "Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits",
+"source": "Smithsonian",
+"summary": "\"Chasing Clouds\" at the Metropolitan Museum of Art brings together a group of pictures from Alfred Stieglitz's \"Equivalents\" series. The display underscores the abstract power of the skies",
+"published": 1796840532.0,
+"added": 1796902032.8033137,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
+"title": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+"source": "Smithsonian",
+"summary": "The famously dependable meteor shower will peak on the night of Sunday, December 13, into the next morning. Under perfect viewing conditions, you could see up to 120 yellowish shooting stars per hour",
+"published": 1796843658.0,
+"added": 1796902032.803308,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/",
+"title": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+"source": "Smithsonian",
+"summary": "The French ruler gifted the Ottoman-inspired sword to his youngest brother in 1805. Passed down through generations, the blade is expected to fetch millions at auction",
+"published": 1796847553.0,
+"added": 1796902032.803303,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
+"title": "What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery",
+"source": "Smithsonian",
+"summary": "At the Whitney Museum of American Art's \"artport: A History of Internet Art\" exhibition, an open layout mimics the feeling of walking through browser windows, bringing more than 100 commissioned digital works to New York City",
+"published": 1796849412.0,
+"added": 1796902032.8032973,
+"shown": null
+},
+{
+"url": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/",
+"title": "A Small, Smushed Reptile Skull From More Than 270 Million Years Ago Could Hold the Earliest Evidence of an Eardrum Among Land Animals",
+"source": "Smithsonian",
+"summary": "The ancient reptile Araeoscelis may have had an ear capable of detecting airborne sounds, a new paper suggests. But it likely wasn\u2019t a sharp listener",
+"published": 1796882400.0,
+"added": 1796902032.8032885,
+"shown": null
+},
+{
+"url": "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
+"title": "The Real History of Hitchcock\u2019s Bodega Bay",
+"source": "JSTOR Daily",
+"summary": "Bodega Bay, California, is perhaps best known today for its association with Alfred Hitchcock. The coastal town and the nearby inland town of Bodega (not to be confused with each other) served as filming locations for Hitchcock\u2019s 1963 film The Birds . Located almost seventy miles north of San Francisco along California\u2019s famous Highway 1, what was once a small fishing town is now a popular tourist destination. But long before earning its Hollywood fame, Bodega Bay already had a notable history. ",
+"published": 1796826917.0,
+"added": 1796902032.3498955,
+"shown": null
+},
+{
+"url": "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
+"title": "\u00d3lafur Brynj\u00falfsson\u2019s Illustrations of the Icelandic Edda (1760)",
+"source": "The Public Domain Review",
+"summary": "Illustrations from the foundational text of Old Norse culture, containing a long exposition of the gods and their stories.",
+"published": 1796660940.0,
+"added": 1796902032.1296985,
+"shown": null
+},
+{
+"url": "https://publicdomainreview.org/collection/alpine-architecture",
+"title": "Demanding the Impossible: Bruno Taut\u2019s Alpine Architektur (1919)",
+"source": "The Public Domain Review",
+"summary": "Paper architecture from an idealist city planner who imagined renovating the Alps.",
+"published": 1796829900.0,
+"added": 1796902032.1296835,
+"shown": null
+},
+{
+"url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
+"title": "\u201cCan You Feel the Angel?\u201d: Rilke in Spain and the Spirit World",
+"source": "The Public Domain Review",
+"summary": "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle s\u00e9ance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary of the poet\u2019s death, Sandra Richter recounts the Spanish adventure, during which Rilke feasted on the works of El Greco, communed with goats, and wrote some of his most visionary poetry.",
+"published": 1796830260.0,
+"added": 1796902032.1296747,
+"shown": null
+},
+{
+"url": "https://bigthink.com/books/how-music-rewires-your-brain/",
+"title": "How music rewires your brain \u2014 and potentially helps it heal",
+"source": "Big Think",
+"summary": "It was the middle of the night when Amir\u2019s mother got the call feared by parents everywhere: \u201cYour son is in the emergency room. There has been a car accident. Can you come here right away?\u201d As a parent myself, I cannot fathom how I would respond to such a call. As a physician, I know that parents do survive these moments, but they never fully recover. Amir, an 18-year-old high school senior and drummer in his school band, was in a coma from a severe traumatic brain injury. He had suffered multi",
+"published": 1796830200.0,
+"added": 1796902031.190869,
+"shown": null
+},
+{
+"url": "https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/",
+"title": "The big problem of dark energy\u2019s tiny, non-zero value",
+"source": "Big Think",
+"summary": "One of the most fundamental questions we can ask about our Universe itself is &#8220;What makes up the energy within it?&#8221; For a long time, the answer seemed obvious: matter and radiation. We observe them in great abundances, everywhere and at all times throughout our cosmic history. For over 100 years, we&#8217;ve recognized that \u2014 consistent with general relativity \u2014 our Universe is expanding, and the way that the Universe expands is determined by the cumulative sum of all the forms of ma",
+"published": 1796886000.0,
+"added": 1796902031.190863,
+"shown": null
+},
+{
+"url": "https://bigthink.com/plus/how-to-build-a-team-of-impact-players/",
+"title": "How to build a team of impact players",
+"source": "Big Think",
+"summary": "KEY TAKEAWAYS Impact players don\u2019t just perform well individually, they raise the performance of the whole team Build conditions where impact players can thrive; creating clear expectations and a safe environment helps people lead, adapt, and step outside rigid job boundaries Hire for mindset, not just skill; impact players are comfortable with ambiguity, believe they can solve hard problems, and actively keep learning It doesn\u2019t matter if you are or aren\u2019t into sports \u2014 calling myself even a no",
+"published": 1796900382.0,
+"added": 1796902031.1908553,
+"shown": null
+},
+{
+"url": "https://nautil.us/volcanism-occurs-deeper-in-the-ocean-than-we-thought-possible-1287489/",
+"title": "Volcanism Occurs Deeper in the Ocean Than We Thought Possible",
+"source": "Nautilus",
+"summary": "The deepest volcanic explosion on record The post Volcanism Occurs Deeper in the Ocean Than We Thought Possible appeared first on Nautilus .",
+"published": 1796821200.0,
+"added": 1796902028.8416955,
+"shown": null
+},
+{
+"url": "https://nautil.us/puffy-moons-and-flaring-planets-strange-things-are-afoot-in-the-orion-nebula-1287481/",
+"title": "\u201cPuffy\u201d Moons and Flaring Planets: Strange Things are Afoot in the Orion Nebula",
+"source": "Nautilus",
+"summary": "According to a new James Webb Space Telescope sweep of the region The post \u201cPuffy\u201d Moons and Flaring Planets: Strange Things are Afoot in the Orion Nebula appeared first on Nautilus .",
+"published": 1796828400.0,
+"added": 1796902028.8416908,
+"shown": null
+},
+{
+"url": "https://nautil.us/the-button-1287453/",
+"title": "The Button",
+"source": "Nautilus",
+"summary": "Would you push it? The post The Button appeared first on Nautilus .",
+"published": 1796835600.0,
+"added": 1796902028.8416862,
+"shown": null
+},
+{
+"url": "https://nautil.us/worlds-oldest-elephant-butchery-paints-a-vivid-picture-of-early-hominin-behavior-1287495/",
+"title": "World\u2019s Oldest Elephant Butchery Paints a Vivid Picture of Early Hominin Behavior",
+"source": "Nautilus",
+"summary": "The 2.6 million-year-old site was exquisitely preserved The post World\u2019s Oldest Elephant Butchery Paints a Vivid Picture of Early Hominin Behavior appeared first on Nautilus .",
+"published": 1796842800.0,
+"added": 1796902028.841681,
+"shown": null
+},
+{
+"url": "https://nautil.us/do-planthopper-insects-save-their-own-butts-by-excreting-dew-1287486/",
+"title": "Do Planthopper Insects Save Their Own Butts by Excreting Dew?",
+"source": "Nautilus",
+"summary": "Madagascan geckos eat the anal excretions while sparing the insect The post Do Planthopper Insects Save Their Own Butts by Excreting Dew? appeared first on Nautilus .",
+"published": 1796846400.0,
+"added": 1796902028.8416753,
+"shown": null
+},
+{
+"url": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+"title": "Why Robots Can Do a Backflip but Can\u2019t Change a Diaper",
+"source": "Nautilus",
+"summary": "A conversation with a roboticist working to give machines a sense of touch The post Why Robots Can Do a Backflip but Can\u2019t Change a Diaper appeared first on Nautilus .",
+"published": 1796850000.0,
+"added": 1796902028.841668,
+"shown": null
+},
+{
+"url": "https://knowablemagazine.org/content/article/physical-world/2026/the-top-science-stories-2026-in-physics",
+"title": "The year\u2019s top science stories: Physicists highlight strides and surprises in 2026",
+"source": "Knowable",
+"summary": "New eyes are surveying the skies for exoplanets, black holes and more \u2014 plus a possible glimpse of dark matter and how AI is upending research",
+"published": 1796774409.0,
+"added": 1796902028.69912,
+"shown": null
+},
+{
+"url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+"title": "How to find your way through a cancer diagnosis",
+"source": "Psyche",
+"summary": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche",
+"published": 1796900400.0,
+"added": 1796902028.0806336,
+"shown": null
+},
+{
+"url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+"title": "Our vital systems",
+"source": "Aeon",
+"summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they\u2019re failing - by Nathalie Pettorelli Read on Aeon",
+"published": 1796900400.0,
+"added": 1796902027.8795526,
+"shown": null
+},
+{
+"url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+"title": "Ani",
+"source": "Aeon",
+"summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
+"published": 1796900460.0,
+"added": 1796902027.8795443,
+"shown": null
+},
+{
+"url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+"title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+"source": "Quanta",
+"summary": "Everything you see around you &mdash; every speck of matter and every glint of light &mdash; is a ripple in a quantum field. Physicists got an early glimpse into the realm of fields in the 1850s, when Michael Faraday saw the effects of one with his own eyes. He placed a magnet beneath a warm, wax&#x2d;coated sheet of paper and scattered iron filings around it. The filings shifted into a pattern&#8230; Source",
+"published": 1796835925.0,
+"added": 1796902027.7018406,
+"shown": null
+},
+{
 "url": "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/",
 "title": "Eating roadkill\u2014why wildlife salvage is growing across the U.S.",
 "source": "Scientific American",
@@ -393,7 +825,7 @@
 "summary": "One of the most oft-repeated lines in astronomy and astrophysics is that fusion determines everything about a large, massive ball of gas. Have too little mass, and you don&#8217;t initiate fusion at all; you only have the heat from gravitational contraction and radioactive decay internal to your object, and hence, you&#8217;re a giant planet. Have a little bit more mass (but not too much), and your core gets hot enough to initiate deuterium-burning : where deuterium (with one proton and one neut",
 "published": 1796713200.0,
 "added": 1796768948.2509956,
-"shown": null
+"shown": "2026-12-10"
 },
 {
 "url": "https://bigthink.com/sponsored/treating-rare-diseases-is-a-funding-problem-not-a-science-problem/",
@@ -2733,7 +3165,7 @@
 "summary": "One of the most important things I have learned about living is that, in any life of purpose and creative vitality, you must be as religious and disciplined about your sleep as about your work. And yet one of the great self-betrayals of our culture is the way it wears the lack of sleep as a badge of honor on the lapel of the ego of achievement &#8212; the cult of productivity gone past the sacrifice of presence , sacrificing even that precious nightly absence of conscious thought and metabolic u",
 "published": 1796049531.0,
 "added": 1796124243.851793,
-"shown": null
+"shown": "2026-12-10"
 },
 {
 "url": "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran/",
@@ -4866,7 +5298,7 @@
 "summary": "When the Bristol Channel flooded in 1607, it was not just one of the worst natural disasters in British history, it was also a sign, for many, that they had strayed from the path of God. Erik Crnkovich examines the overlap of miraculous weather and the early modern printing industry, which cultivated a thirst for all things occult, exotic, and odd.",
 "published": 1793202420.0,
 "added": 1795627825.5944457,
-"shown": null
+"shown": "2026-12-10"
 },
 {
 "url": "https://publicdomainreview.org/collection/marian-wawrzeniecki",

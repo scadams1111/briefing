@@ -122,6 +122,12 @@
 "title": "Alternative for Germany",
 "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
 },
+"alzheimer-s-disease": {
+"desc": "Most common cause of dementia",
+"extract": "Alzheimer's disease (AD) is a neurodegenerative disease and is the most common cause of dementia, accounting for around 60\u201370% of cases. The most common early symptom is difficulty in remembering recent events. As the disease advances, symptoms can include problems with language, disorientation, mood swings, loss of motivation, self-neglect, and behavioral issues. As a person's condition declines, they often withdraw from family and society. Gradually, bodily functions are lost, ultimately leading to death. The median life expectancy following diagnosis of dementia is three to twelve years. Co-occurring movement disorder, also known as extrapyramidal signs, multiplies risk of death by 1.6.",
+"title": "Alzheimer's disease",
+"url": "https://en.wikipedia.org/wiki/Alzheimer's_disease"
+},
 "american-civil-liberties-union": {
 "desc": "Legal advocacy organization in the United States",
 "extract": "The American Civil Liberties Union (ACLU) is an American nonprofit civil rights organization founded in 1920. ACLU affiliates are active in all 50 states, Washington, D.C., and Puerto Rico. As of 2024, the ACLU's budget is $383 million.",
@@ -188,6 +194,12 @@
 "title": "Antinatalism",
 "url": "https://en.wikipedia.org/wiki/Antinatalism"
 },
+"aral-sea": {
+"desc": "Lake in Kazakhstan and Uzbekistan",
+"extract": "The Aral Sea was an endorheic salt lake lying between Kazakhstan to its north and Uzbekistan to its south, which began shrinking in the 1950s and had largely dried up into desert by 2007. It was in the Aktobe and Kyzylorda regions of Kazakhstan and the Karakalpakstan autonomous region of Uzbekistan. The name roughly translates from Mongolic and Turkic languages to \"Sea of Islands\", a reference to the large number of islands that once dotted its waters. The Aral Sea drainage basin encompasses Uzbekistan and parts of Afghanistan, Iran, Kazakhstan, Kyrgyzstan, Tajikistan, and Turkmenistan.",
+"title": "Aral Sea",
+"url": "https://en.wikipedia.org/wiki/Aral_Sea"
+},
 "archaeology": {
 "desc": "Study of human activity based on materials left behind",
 "extract": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture. The archaeological record consists of artifacts, architecture, biofacts or ecofacts, sites, and cultural landscapes. Archaeology can be considered both a social science and a branch of the humanities. It is usually considered a rigorous specialized sub academic discipline of anthropology, but may also be classified as part history or geography. The discipline involves surveying, excavation and eventually analysis of data collected, to learn more about the past. In broad scope, archaeology relies on cross-disciplinary research.",
@@ -212,6 +224,12 @@
 "title": "Ariel Dorfman",
 "url": "https://en.wikipedia.org/wiki/Ariel_Dorfman"
 },
+"arthur-tansley": {
+"desc": "English botanist and pioneer in ecology",
+"extract": "Sir Arthur George Tansley FLS, FRS was an English botanist and a pioneer in the science of ecology.",
+"title": "Arthur Tansley",
+"url": "https://en.wikipedia.org/wiki/Arthur_Tansley"
+},
 "artificial-general-intelligence": {
 "desc": "Type of hypothetical AI with wide-ranging abilities",
 "extract": "Artificial general intelligence (AGI) is a hypothetical type of artificial intelligence that matches or surpasses human capabilities across most or all cognitive tasks. Unlike artificial narrow intelligence (ANI), whose competence is confined to well\u2011defined tasks, an AGI system can generalise knowledge, transfer skills between domains, and solve novel problems without task\u2011specific reprogramming.",
@@ -232,6 +250,12 @@
 "extract": "Artificial intelligence in healthcare refers to the application of artificial intelligence (AI) to medical and healthcare data in areas including disease diagnosis, treatment planning, patient monitoring, drug development, and clinical decision support systems.",
 "title": "Artificial intelligence in healthcare",
 "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
+},
+"artificial-neural-network": {
+"desc": "Computational model used in machine learning",
+"extract": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks.",
+"title": "Neural network (machine learning)",
+"url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
 },
 "association-of-american-medical-colleges": {
 "desc": "Nonprofit organization",
@@ -310,6 +334,12 @@
 "extract": "Autism, also known as autism spectrum disorder (ASD), is a condition characterized by impairment in social communication and interaction, as well as a need or strong preference for predictability and routine, sensory processing differences, focused interests, or repetitive behaviors. Features of autism are present from early childhood and the condition typically persists throughout life. Autism is classified as a neurodevelopmental disorder, and a diagnosis requires professional assessment that these characteristics cause significant challenges in daily life beyond what is expected given a person's age and social environment. Because autism is a spectrum disorder, presentations vary and supp",
 "title": "Autism",
 "url": "https://en.wikipedia.org/wiki/Autism"
+},
+"autoencoder": {
+"desc": "Neural network that learns efficient data encoding in an unsupervised manner",
+"extract": "An autoencoder is a type of artificial neural network used to learn efficient codings of unlabeled data. An autoencoder learns two functions: an encoding function that transforms the input data, and a decoding function that recreates the input data from the encoded representation. The autoencoder learns an efficient representation (encoding) for a set of data, typically for dimensionality reduction, to generate lower-dimensional embeddings for subsequent use by other machine learning algorithms.",
+"title": "Autoencoder",
+"url": "https://en.wikipedia.org/wiki/Autoencoder"
 },
 "automation": {
 "desc": "Use of various control systems for operating equipment",
@@ -416,6 +446,12 @@
 "title": "Biotechnology",
 "url": "https://en.wikipedia.org/wiki/Biotechnology"
 },
+"bitcoin": {
+"desc": "Decentralized digital cryptocurrency",
+"extract": "Bitcoin is the first decentralized cryptocurrency. Based on a free-market ideology, bitcoin was invented in 2008 when an unknown person published a white paper under the pseudonym of Satoshi Nakamoto. Use of bitcoin as a currency began in 2009, with the release of its open-source implementation. From 2021 to 2025, El Salvador adopted it as legal tender currency before revoking it. As bitcoin is pseudonymous, its use by criminals has attracted the attention of regulators, leading to its ban by several countries.",
+"title": "Bitcoin",
+"url": "https://en.wikipedia.org/wiki/Bitcoin"
+},
 "black-hole": {
 "desc": "Compact astronomical body",
 "extract": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the curvature of spacetime, predicts that any sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon. In general relativity, crossing a black hole's event horizon traps an object inside but produces no locally detectable change. General relativity also predicts that every black hole should have a central singularity, where the curvature of spacetime is infinite.",
@@ -427,6 +463,12 @@
 "extract": "Blackstone Inc. is an American alternative investment management company based in New York City. It was founded in 1985 as a mergers and acquisitions firm by Peter Peterson and Stephen Schwarzman, who had previously worked together at Lehman Brothers. Blackstone's private equity business has been one of the largest investors in leveraged buyouts in the last three decades, while its real estate business has actively acquired commercial real estate across the globe. Blackstone is also active in credit, infrastructure, hedge funds, secondaries, growth equity, and insurance solutions. As of September 2025, Blackstone had $1.2 trillion in total assets under management, making it the world's large",
 "title": "Blackstone Inc.",
 "url": "https://en.wikipedia.org/wiki/Blackstone_Inc."
+},
+"board-of-governors-of-the-federal-reserve-system": {
+"desc": "Governing body of the U.S. Federal Reserve System",
+"extract": "The Board of Governors of the Federal Reserve System, commonly known as the Federal Reserve Board, is the main governing body of the Federal Reserve System of the United States. It oversees the Federal Reserve Banks and the implementation of the monetary policy of the United States.",
+"title": "Federal Reserve Board of Governors",
+"url": "https://en.wikipedia.org/wiki/Federal_Reserve_Board_of_Governors"
 },
 "boltzmann-brain": {
 "desc": "Philosophical thought experiment",
@@ -800,6 +842,12 @@
 "title": "Constitutional law",
 "url": "https://en.wikipedia.org/wiki/Constitutional_law"
 },
+"convention-on-biological-diversity": {
+"desc": "Multilateral environmental agreement",
+"extract": "The Convention on Biological Diversity (CBD), known informally as the Biodiversity Convention, is a multilateral treaty. The Convention has three main goals: the conservation of biological diversity ; the sustainable use of its components; and the fair and equitable sharing of benefits arising from genetic resources. Its objective is to develop national strategies for the conservation and sustainable use of biological diversity, and it is often seen as the key document regarding sustainable development.",
+"title": "Convention on Biological Diversity",
+"url": "https://en.wikipedia.org/wiki/Convention_on_Biological_Diversity"
+},
 "conviction-integrity-unit": {
 "missing": true
 },
@@ -944,6 +992,12 @@
 "title": "David Brooks (commentator)",
 "url": "https://en.wikipedia.org/wiki/David_Brooks_(commentator)"
 },
+"david-frum": {
+"desc": "Canadian-American political commentator (born 1960)",
+"extract": "David Jeffrey Frum is a Canadian-American conservative political commentator and a former speechwriter for President George W. Bush. He is a senior editor at The Atlantic.",
+"title": "David Frum",
+"url": "https://en.wikipedia.org/wiki/David_Frum"
+},
 "debugging": {
 "desc": "Fixing defects in an engineered system",
 "extract": "In engineering, debugging is the process of finding the root cause, workarounds, and possible fixes for bugs.",
@@ -1024,6 +1078,12 @@
 "extract": "The Disneyland measles outbreak began at the Disneyland Resort, California, in December 2014, and spread to seven states in the United States, Mexico, and Canada, before it was declared over in mid-April 2015.",
 "title": "Disneyland measles outbreak",
 "url": "https://en.wikipedia.org/wiki/Disneyland_measles_outbreak"
+},
+"dissent-channel": {
+"desc": "Official platform open to U.S. diplomats where they can criticize government policy",
+"extract": "The Dissent Channel is a messaging framework open to Foreign Service officers and other U.S. citizens employed by the United States Department of State and Agency for International Development (USAID), through which they are invited to express constructive criticism of government policy.",
+"title": "Dissent Channel",
+"url": "https://en.wikipedia.org/wiki/Dissent_Channel"
 },
 "divorce": {
 "desc": "Termination of a marital union",
