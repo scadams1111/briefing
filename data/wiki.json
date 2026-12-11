@@ -1490,6 +1490,12 @@
 "title": "Federal Security Service",
 "url": "https://en.wikipedia.org/wiki/Federal_Security_Service"
 },
+"federation-of-state-medical-boards": {
+"desc": "United States non-profit organization",
+"extract": "The Federation of State Medical Boards (FSMB) of the United States is a national non-profit organization that represents the 71 state medical and osteopathic boards of the United States and its territories and co-sponsors the United States Medical Licensing Examination. Medical boards license physicians, investigate complaints, discipline those who violate the law, conduct physician evaluations, and facilitate the rehabilitation of physicians where appropriate. The FSMB's mission calls for \"continual improvement in the quality, safety and integrity of health care through the development and promotion of high standards for physician licensure and practice.\"",
+"title": "Federation of State Medical Boards",
+"url": "https://en.wikipedia.org/wiki/Federation_of_State_Medical_Boards"
+},
 "ferdinand-marcos-jr": {
 "desc": "President of the Philippines since 2022",
 "extract": "Ferdinand \"Bongbong\" Romualdez Marcos Jr., commonly referred to by the initials BBM or PBBM, is a Filipino politician who has served as the 17th president of the Philippines since 2022. He is the second child and only son of 10th president Ferdinand Marcos and former first lady Imelda Marcos.",
@@ -1625,6 +1631,12 @@
 "title": "Fusion power",
 "url": "https://en.wikipedia.org/wiki/Fusion_power"
 },
+"gadi-eisenkot": {
+"desc": "Prime Minister of Israel since 2026",
+"extract": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
+"title": "Gadi Eisenkot",
+"url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+},
 "gaia-spacecraft": {
 "desc": "ESA space observatory for astrometry (2013\u20132025)",
 "extract": "Gaia is a retired space observatory of the European Space Agency (ESA) that was launched in 2013 and operated until March 2025. The spacecraft was designed for astrometry: measuring the positions, distances and motions of stars with unprecedented precision, and the positions of exoplanets by measuring attributes about the stars they orbit such as their apparent magnitude and colour. As of 2026, the mission data processing continues, aiming to construct the largest and most precise 3D space catalogue ever made, totalling approximately 1 billion astronomical objects, mainly stars, but also planets, comets, asteroids and quasars, among others.",
@@ -1691,6 +1703,12 @@
 "title": "Geopolitics",
 "url": "https://en.wikipedia.org/wiki/Geopolitics"
 },
+"george-f-kennan": {
+"desc": "American diplomat, political scientist, and historian (1904\u20132005)",
+"extract": "George Frost Kennan was an American diplomat and historian. He was best known as an advocate of a policy of containment of Soviet expansion during the Cold War. He lectured widely and wrote scholarly histories of the relations between the USSR and the United States. He was also one of the group of foreign policy elders known as \"The Wise Men\".",
+"title": "George F. Kennan",
+"url": "https://en.wikipedia.org/wiki/George_F._Kennan"
+},
 "geriatrics": {
 "desc": "Medical specialty that focuses on health care of elderly people",
 "extract": "Geriatrics, or geriatric medicine, is a medical specialty focused on addressing the unique health needs of older adults. The term geriatrics originates from the Greek \u03b3\u03ad\u03c1\u03c9\u03bd geron meaning \"old man\", and \u03b9\u03b1\u03c4\u03c1\u03cc\u03c2 iatros meaning \"healer\". It aims to promote health by preventing, diagnosing and treating disease in older adults. Older adults may be healthy, but they're more likely to have chronic health concerns and require more medical care. There is no defined age at which patients may be under the care of a geriatrician, or geriatric physician, a physician who specializes in the care of older people. Rather, this decision is guided by individual patient needs and the caregiving structures availa",
@@ -1714,6 +1732,18 @@
 "extract": "Glucagon-like peptide-1 (GLP-1) receptor agonists, also known as GLP-1 agonists, GLP-1RAs, and informally as simply GLP-1s, are a class of medications that activate the GLP-1 receptor, causing reduced blood sugar, reduced appetite, and reduced energy intake. GLP-1 analogs are molecules that are structurally almost identical to the endogenous GLP-1 hormone. Incretin mimetics are substances that mimic the actions of incretin hormones such as GLP-1 and GIP.",
 "title": "GLP-1 receptor agonist",
 "url": "https://en.wikipedia.org/wiki/GLP-1_receptor_agonist"
+},
+"golan-heights": {
+"desc": "Syrian plateau occupied by Israel",
+"extract": "The Golan Heights, or simply the Golan, is a basaltic plateau at the southwest corner of Syria, the majority of which has been occupied and administered by Israel since the 1967 Six-Day War. It is bordered by the Yarmouk River in the south, the Sea of Galilee and Hula Valley in the west, the Anti-Lebanon Mountains with Mount Hermon in the north and Wadi Raqqad (Ruqqad) in the east, with an alternative definition having it stretch further east, up to Wadi 'Allan. It hosts vital water sources that feed the Hasbani River and the Jordan River. Two thirds of the area was depopulated following the 1967 Six-Day War and later effectively annexed in 1981. In 2019, during the first Trump administratio",
+"title": "Golan Heights",
+"url": "https://en.wikipedia.org/wiki/Golan_Heights"
+},
+"google": {
+"desc": "American multinational technology company",
+"extract": "Google LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC, and is one of the world's most valuable brands. Google's parent company, Alphabet Inc., has been described as a Big Tech company.",
+"title": "Google",
+"url": "https://en.wikipedia.org/wiki/Google"
 },
 "google-deepmind": {
 "desc": "AI research laboratory",
@@ -1781,11 +1811,23 @@
 "title": "Hannah Arendt",
 "url": "https://en.wikipedia.org/wiki/Hannah_Arendt"
 },
+"harold-varmus": {
+"desc": "American scientist (born 1939)",
+"extract": "Harold Eliot Varmus is an American Nobel Prize-winning scientist. He is currently the Lewis Thomas University Professor of Medicine at Weill Cornell Medicine and a senior associate at the New York Genome Center.",
+"title": "Harold E. Varmus",
+"url": "https://en.wikipedia.org/wiki/Harold_E._Varmus"
+},
 "health-care-fraud": {
 "desc": "Defrauding of a health insurer",
 "extract": "Health care fraud includes \"snake oil\" marketing, health insurance fraud, drug fraud, and medical fraud. Health insurance fraud occurs when a company or an individual defrauds an insurer or government health care program, such as Medicare or equivalent State programs. The manner in which this is done varies, and persons engaging in fraud are always seeking new ways to circumvent the law. Damages from fraud can be recovered by use of the False Claims Act, most commonly under the qui tam provisions which rewards an individual for being a whistleblower, or relator (law).",
 "title": "Health care fraud",
 "url": "https://en.wikipedia.org/wiki/Health_care_fraud"
+},
+"health-care-in-the-united-states": {
+"desc": "",
+"extract": "Healthcare in the United States is largely provided by private sector healthcare facilities, and paid for by a combination of public programs, county indigent health care programs, private insurance, and out-of-pocket payments. The U.S. is the only developed country without a system of universal healthcare, with around 92% of the population covered under some kind of health insurance for some, or all of the year. The United States spends more on healthcare than any other country, both in absolute terms and as a percentage of GDP; however, this expenditure does not necessarily translate into better overall health outcomes compared to other developed nations. In 2022, the United States spent a",
+"title": "Healthcare in the United States",
+"url": "https://en.wikipedia.org/wiki/Healthcare_in_the_United_States"
 },
 "health-care-workers": {
 "desc": "Individual who provides medical treatments and health advice",
@@ -1840,5 +1882,32 @@
 "extract": "Howard William Lutnick is an American businessman and government official who has, since 2025, served as the 41st United States secretary of commerce.",
 "title": "Howard Lutnick",
 "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+},
+"hugging-face": {
+"desc": "American machine learning company",
+"extract": "Hugging Face, Inc., is an American company based in New York City. Its online platform allows users to share datasets and machine learning models. It also develops open-source machine learning libraries, notably the Transformers library. Hugging Face agreed to an acquisition by Nvidia in August 2026.",
+"title": "Hugging Face",
+"url": "https://en.wikipedia.org/wiki/Hugging_Face"
+},
+"human-development-index": {
+"desc": "Composite statistic of life expectancy, education, and income indices",
+"extract": "The Human Development Index (HDI) is a statistical composite index of life expectancy, education, and per capita income indicators, which is used to rank countries into four tiers of human development. A country scores a higher level of HDI when the lifespan, education level and gross national income GNI (PPP) per capita are higher. It was developed by Pakistani economist Mahbub ul-Haq and was further used to measure a country's development by the United Nations Development Programme (UNDP)'s Human Development Report Office.",
+"title": "Human Development Index",
+"url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+},
+"iambic-therapeutics": {
+"missing": true
+},
+"ian-hacking": {
+"desc": "Canadian philosopher (1936\u20132023)",
+"extract": "Ian MacDougall Hacking was a Canadian philosopher specializing in the philosophy of science. Throughout his career, he won numerous awards, such as the Killam Prize for the Humanities and the Balzan Prize, and was a member of many prestigious groups, including the Order of Canada, the Royal Society of Canada and the British Academy.",
+"title": "Ian Hacking",
+"url": "https://en.wikipedia.org/wiki/Ian_Hacking"
+},
+"immigration-policy-of-the-second-trump-administration": {
+"desc": "",
+"extract": "Donald Trump was inaugurated for his second term as president of the United States on January 20, 2025, with one of his key campaign promises being to crack down on immigration. Since then, through a combination of executive orders and policymaking, Trump and his administration have sought to restrict immigration, including declaring a national emergency at the Mexico\u2013United States border, blocking asylum seekers from entering the U.S., expanding the detention of apprehended migrants pending removal proceedings, suspending almost all refugee admissions to the U.S., seeking to restrict birthright citizenship for new children born to parents who are not U.S. permanent residents, and officially",
+"title": "Immigration policy of the second Trump administration",
+"url": "https://en.wikipedia.org/wiki/Immigration_policy_of_the_second_Trump_administration"
 }
 }
