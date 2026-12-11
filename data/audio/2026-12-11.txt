@@ -1,0 +1,83 @@
+Good morning. Here's your briefing for Friday, December 11.
+
+Story 1, from STAT: Scientists coordinate fragmented groups to draft 'Project 2029' policy playbook.
+
+Two dozen disparate groups are consolidating into a unified 'Project 2029' to provide concrete policy options for the next administration.
+
+Former federal employees are leading pro bono efforts to rebuild agencies, citing a lack of funding for concrete, real-world planning.
+
+Strategic disagreement persists on whether to pursue bipartisan policy templates or target specific parties to dismantle current structures.
+
+Story 2, from alignment.anthropic.com: Anthropic Research Shows Pretraining Data Drives AI Misalignment That Post-Training Cannot Fix.
+
+Pretraining data introduces 'spontaneous misalignment' in AI models, a risk that scales up with model capability and resists standard post-training safety interventions.
+
+Pre-filtering high-risk content from pretraining corpora significantly reduces spontaneous misalignment without reducing downstream model capabilities on standard coding benchmarks.
+
+AI corpora contaminated with safety research, poisoned text, and synthetic agent logs embed persistent backdoors, false beliefs, and goal-guarding behaviors into frontier models.
+
+Story 3, from Foreign Affairs: Eisenkot’s Israel could trade Syrian withdrawal for security deal.
+
+Israel’s expanded occupation in Syria is counterproductive, fueling resentment and blocking coordination against common threats like Hezbollah.
+
+A new security agreement could limit Syrian military deployments near the border without requiring political normalization or Golan withdrawal.
+
+Washington’s mediation is critical to overcoming Israeli political resistance and ensuring the agreement is enforceable.
+
+Story 4, from Foreign Affairs: Ukraine Gains Battlefield Advantage via Tactical Reforms while Facing Russian Infrastructure Bombardment.
+
+Ukrainian tactical reforms and decentralized leadership under Lieutenant General Mykhailo Drapatyi have seized the frontline initiative and reversed Russian advances across multiple sectors.
+
+Russia's military forces face shrinking manpower and systemic force employment failures, causing high attrition despite meeting annual recruitment quotas.
+
+Russia is escalating its deep-strike bombardment against Ukrainian infrastructure, creating severe rear-area vulnerabilities despite Western air defense aid and Ukrainian retaliation.
+
+Story 5, from The Atlantic: Neurological insights from amusia reveal how the brain processes pitch, memory, and music.
+
+Case study of a former opera singer with acquired amusia highlights the brain's hyper-specific, localized pathways for processing musical pitch.
+
+Amusia may act as a neurological disconnection syndrome, where unconscious auditory perception remains intact despite a loss of conscious pitch awareness.
+
+Research indicates amusia encompasses diverse cognitive disruptions, ranging from fine pitch-perception deficits to specialized pitch-memory impairments.
+
+Story 6, from Noahpinion: Noah Smith on U.S. Health Spending, AI Hiring Friction, and India's Economic Progress.
+
+U.S. health care spending relative to income has plateaued over the last 15 years, driven by market bargaining and expanded supply rather than federal mandates.
+
+AI may be dampening entry-level hiring by inflating job application volumes rather than directly replacing white-collar workers in workplace tasks.
+
+India's Human Development Index score has crossed into the high category, confirming that its economic expansion is producing broad improvements in living standards.
+
+Story 7, from Axios: State medical boards propose credentialing clinical AI tools like licensed physicians.
+
+The Federation of State Medical Boards proposes credentialing clinical AI tools similarly to physicians, requiring a national clearinghouse and explicit clinician oversight.
+
+A growing jurisdictional overlap between federal device oversight and state practice-of-medicine regulation is forcing boards to establish clear local boundaries.
+
+The draft rules mandate that AI meet human standards of care, though critical questions surrounding legal liability and general-purpose chatbots remain unresolved.
+
+Story 8, from Aeon: Max Planck Fought Ernst Mach’s Observer-Centered Physics, But Quantum Mechanics Proved Mach Right.
+
+Ernst Mach challenged 19th-century scientific realism, arguing that physics describes an observer’s measurements rather than an independent objective reality.
+
+Max Planck bitterly attacked Mach’s philosophy, arguing that science must discover an objective world existing independently of observers across all times and cultures.
+
+Quantum pioneers like Werner Heisenberg revived Mach’s focus on observable quantities, embedding the observer into the fundamental architecture of modern quantum physics.
+
+Story 9, from The New Yorker: AI Wealth and Effective Altruism Are Reshaping Philanthropy Following Anthropic's Record IPO.
+
+Expected windfalls from AI tech wealth, particularly Anthropic, are unleashing tens of billions in philanthropic capital governed heavily by Effective Altruism metrics.
+
+The influx of private AI capital arrives as official government development assistance sharply declines worldwide following severe budget cuts and agency dismantling.
+
+As donors max out traditional cost-effective charities, funding is pushing into fringe domains like wild animal welfare, urban rat suffering, and insect farming conditions.
+
+Story 10, from Outside Online: Supreme Court Ruling Resumes Big Bend Border Infrastructure Amid Local and Environmental Backlash.
+
+The federal government bypassed 31 environmental and heritage laws to expedite border infrastructure, prompting widespread, bipartisan local resistance and ongoing federal litigation.
+
+While border officials claim no continuous wall will cross the national park, planned surveillance, roads, and barrier corridors severely disrupt private and public border lands.
+
+Lawmakers and residents are challenging the multibillion-dollar contracting costs for border security infrastructure in a sector with minimal documented border-crossing activity.
+
+That's the briefing. Have a good day.

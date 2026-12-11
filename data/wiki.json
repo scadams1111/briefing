@@ -50,6 +50,12 @@
 "title": "Advanced persistent threat",
 "url": "https://en.wikipedia.org/wiki/Advanced_persistent_threat"
 },
+"advanced-research-projects-agency-for-health": {
+"desc": "United States federal agency",
+"extract": "The Advanced Research Projects Agency for Health (ARPA-H) is an agency within the United States Department of Health and Human Services. Its mission is to \"make pivotal investments in break-through technologies and broadly applicable platforms, capabilities, resources, and solutions that have the potential to transform important areas of medicine and health for the benefit of all patients and that cannot readily be accomplished through traditional research or commercial activity.\"",
+"title": "Advanced Research Projects Agency for Health",
+"url": "https://en.wikipedia.org/wiki/Advanced_Research_Projects_Agency_for_Health"
+},
 "adversarial-legalism": {
 "missing": true
 },
@@ -143,6 +149,12 @@
 "american-kratom-association": {
 "missing": true
 },
+"amusia": {
+"desc": "Medical condition",
+"extract": "Amusia, also called being tone-deaf, is a musical disorder that appears mainly as a defect in processing pitch but also encompasses musical memory and recognition. Two main classifications of amusia exist: acquired amusia, which occurs as a result of brain damage, and congenital amusia, which results from a music-processing anomaly present since birth.",
+"title": "Amusia",
+"url": "https://en.wikipedia.org/wiki/Amusia"
+},
 "andy-burnham": {
 "desc": "Prime Minister of the United Kingdom since 2026",
 "extract": "Andrew Murray Burnham is a British politician who has served as Prime Minister of the United Kingdom and Leader of the Labour Party since July 2026. He has been the member of Parliament (MP) for Makerfield in Greater Manchester since June 2026 and was Mayor of Greater Manchester from 2017 to 2026. He was previously the MP for Leigh from 2001 to 2017 and held several Cabinet positions. Burnham identifies as a socialist and is associated with the Labour Party's soft left; he is also a member of the Co-operative Party, which is allied with Labour. His political ideology has been called \"Manchesterism\".",
@@ -217,6 +229,12 @@
 "extract": "The Arctic National Wildlife Refuge or Arctic Refuge is a national wildlife refuge in northeastern Alaska, United States, on traditional I\u00f1upiaq and Gwich'in lands. The refuge covers an area of 19,286,722 acres (78,050.59\u00a0km2) in the Alaska North Slope region, with a northern coastline and vast inland forest, taiga, and tundra regions. ANWR is the largest national wildlife refuge in the country, slightly larger than the Yukon Delta National Wildlife Refuge. The refuge is administered from offices in Fairbanks. ANWR is home to a diverse range of endemic mammal species; notably, it is one of the few North American locations with all three endemic American bears, the polar bear, grizzly bear, a",
 "title": "Arctic National Wildlife Refuge",
 "url": "https://en.wikipedia.org/wiki/Arctic_National_Wildlife_Refuge"
+},
+"arcuate-fasciculus": {
+"desc": "Neural pathway connecting Broca's area and Wernicke's area",
+"extract": "In neuroanatomy, the arcuate fasciculus is a bundle of axons that generally connects Broca's area and Wernicke's area in the brain. It is an association fiber tract connecting caudal temporal lobe and inferior frontal lobe.",
+"title": "Arcuate fasciculus",
+"url": "https://en.wikipedia.org/wiki/Arcuate_fasciculus"
 },
 "ariel-dorfman": {
 "desc": "Argentine-Chilean writer and human rights activist (born 1942)",
@@ -304,6 +322,12 @@
 "extract": "Atul Atmaram Gawande is an American surgeon, writer, and public health researcher. He practices general and endocrine surgery at Brigham and Women's Hospital in Boston, Massachusetts. He is a professor in the Department of Health Policy and Management at the Harvard T.H. Chan School of Public Health and the Samuel O. Thier Professor of Surgery at Harvard Medical School.",
 "title": "Atul Gawande",
 "url": "https://en.wikipedia.org/wiki/Atul_Gawande"
+},
+"auditory-cortex": {
+"desc": "Part of the temporal lobe of the brain",
+"extract": "The auditory cortex is the part of the temporal lobe that processes auditory information in humans and many other vertebrates. It is a part of the auditory system, performing basic and higher functions in hearing, such as possible relations to language switching. It is located bilaterally, roughly at the upper sides of the temporal lobes \u2013 in humans, curving down and onto the medial surface, on the superior temporal plane, within the lateral sulcus and comprising parts of the transverse temporal gyri, and the superior temporal gyrus, including the planum polare and planum temporale.",
+"title": "Auditory cortex",
+"url": "https://en.wikipedia.org/wiki/Auditory_cortex"
 },
 "augmented-reality": {
 "desc": "Form of 3D computer interaction merging the real world with virtual objects",
@@ -463,6 +487,12 @@
 "extract": "Blackstone Inc. is an American alternative investment management company based in New York City. It was founded in 1985 as a mergers and acquisitions firm by Peter Peterson and Stephen Schwarzman, who had previously worked together at Lehman Brothers. Blackstone's private equity business has been one of the largest investors in leveraged buyouts in the last three decades, while its real estate business has actively acquired commercial real estate across the globe. Blackstone is also active in credit, infrastructure, hedge funds, secondaries, growth equity, and insurance solutions. As of September 2025, Blackstone had $1.2 trillion in total assets under management, making it the world's large",
 "title": "Blackstone Inc.",
 "url": "https://en.wikipedia.org/wiki/Blackstone_Inc."
+},
+"blindsight": {
+"desc": "Visual response in some blind people",
+"extract": "Blindsight is the ability of people who are cortically blind to respond to visual stimuli that they do not consciously see due to lesions in the primary visual cortex, also known as the striate cortex or Brodmann Area 17. The term was coined by Lawrence Weiskrantz and his colleagues in a paper published in a 1974 issue of Brain. A previous paper studying the discriminatory capacity of a cortically blind patient was published in Nature in 1973.",
+"title": "Blindsight",
+"url": "https://en.wikipedia.org/wiki/Blindsight"
 },
 "board-of-governors-of-the-federal-reserve-system": {
 "desc": "Governing body of the U.S. Federal Reserve System",
@@ -986,6 +1016,12 @@
 "title": "Dark-sky preserve",
 "url": "https://en.wikipedia.org/wiki/Dark-sky_preserve"
 },
+"data-poisoning": {
+"desc": "Research field that lies at the intersection of machine learning and computer security",
+"extract": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks.",
+"title": "Adversarial machine learning",
+"url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning"
+},
 "david-brooks-commentator": {
 "desc": "American journalist, commentator, editor (born 1961)",
 "extract": "David Brooks is a Canadian-born American author and political and cultural commentator. Though he describes himself as a \"moderate Republican\", others have characterised him as centrist, moderate conservative, or conservative, based on his record as contributor to the PBS NewsHour, and as opinion columnist for The New York Times. In addition to his shorter form writing, Brooks has authored seven non-fiction books since 2000, two appearing from Simon and Schuster, and five from Random House, the latter including The Social Animal: The Hidden Sources of Love, Character, and Achievement (2011), and The Road to Character (2015).",
@@ -1070,6 +1106,12 @@
 "title": "Diplomacy",
 "url": "https://en.wikipedia.org/wiki/Diplomacy"
 },
+"disability-adjusted-life-year": {
+"desc": "Measure of disease burden",
+"extract": "A disability-adjusted life year (DALY) is a measure of overall disease burden, representing a year lost due to ill-health, disability, or early death. It was developed in the 1990s as a way of comparing the overall health and life expectancy of different countries.",
+"title": "Disability-adjusted life year",
+"url": "https://en.wikipedia.org/wiki/Disability-adjusted_life_year"
+},
 "disease-elimination": {
 "missing": true
 },
@@ -1114,6 +1156,18 @@
 "extract": "Donald John Trump Jr., often nicknamed Don Jr., is an American businessman and political activist. He is the eldest child of Donald Trump, the 45th and 47th president of the United States, and his first wife, Ivana Trump.",
 "title": "Donald Trump Jr.",
 "url": "https://en.wikipedia.org/wiki/Donald_Trump_Jr."
+},
+"donanemab": {
+"desc": "Monoclonal antibody against amyloid beta",
+"extract": "Donanemab, sold under the brand name Kisunla, is a monoclonal antibody used for the treatment of Alzheimer's disease. It has no clinically significant effect in the treatment of Alzheimer's disease.",
+"title": "Donanemab",
+"url": "https://en.wikipedia.org/wiki/Donanemab"
+},
+"down-syndrome": {
+"desc": "Genetic disorder",
+"extract": "Down syndrome or Down's syndrome, also known as trisomy 21, is a genetic disorder caused by the presence of all or part of a third copy of chromosome 21. It is usually associated with developmental delays, mild to moderate intellectual disability, and characteristic physical features.",
+"title": "Down syndrome",
+"url": "https://en.wikipedia.org/wiki/Down_syndrome"
 },
 "downtime": {
 "desc": "Period when a system is unavailable",
@@ -1196,6 +1250,12 @@
 "title": "Economic history",
 "url": "https://en.wikipedia.org/wiki/Economic_history"
 },
+"economic-inequality": {
+"desc": "Distribution of income or wealth between different groups",
+"extract": "Economic inequality is an umbrella term for three concepts: income inequality, how the total sum of money paid to people is distributed among them; wealth inequality, how the total sum of wealth owned by people is distributed among the owners; and consumption inequality, how the total sum of money spent by people is distributed among the spenders. Each of these can be measured between two or more nations, within a single nation, or between and within sub-populations, either from one or from multiple nations.",
+"title": "Economic inequality",
+"url": "https://en.wikipedia.org/wiki/Economic_inequality"
+},
 "economic-voting": {
 "desc": "Political science perspective emphasizing the role of the economy in voting decisions",
 "extract": "In political science, economic voting is a theoretical perspective which argues that voter behavior is heavily influenced by the economic conditions in their country at the time of the election. According to the classical form of this perspective, voters tend to vote more in favor of the incumbent candidate and party when the economy is doing well than when it is doing poorly. This view has been supported by considerable empirical evidence. There is a substantial literature which shows that across the world's democracies, economic conditions shape electoral outcomes. Economic voting is less likely when it is harder for voters to attribute economic performance to specific parties and candidat",
@@ -1213,6 +1273,12 @@
 "extract": "The United States has a highly developed and diversified market-oriented economy. It is the world's largest economy by nominal GDP, generating 26% of global economic output. It is the second-largest by purchasing power parity (PPP). On a per capita basis, the U.S. ranks ninth-highest nominal GDP per capita and 10th-highest GDP per capita by PPP. The U.S. dollar is the world's foremost reserve currency with widespread international usage and serve as reference standard for the petrodollar and eurodollar. Since the end of World War II, the U.S. economy has achieved relatively steady growth, low unemployment and inflation, along with rapid advances in technology. The American economy is fueled ",
 "title": "Economy of the United States",
 "url": "https://en.wikipedia.org/wiki/Economy_of_the_United_States"
+},
+"ecosystem": {
+"desc": "Community of living organisms together with the nonliving components of their environment",
+"extract": "An ecosystem is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are linked together through nutrient cycles and energy flows.",
+"title": "Ecosystem",
+"url": "https://en.wikipedia.org/wiki/Ecosystem"
 },
 "ectopic-pregnancy": {
 "desc": "Attachment of an embryo outside the uterus",
@@ -1262,6 +1328,12 @@
 "title": "Electronic Arts",
 "url": "https://en.wikipedia.org/wiki/Electronic_Arts"
 },
+"eli-lilly-and-company": {
+"desc": "American pharmaceutical company",
+"extract": "Eli Lilly and Company, doing business as Lilly, is an American multinational pharmaceutical company headquartered in Indianapolis, Indiana, with offices in 36 countries. Its products are marketed in approximately 90 countries. The company was founded in 1876 by Eli Lilly, a pharmaceutical chemist and Union army veteran during the American Civil War for whom the company was later named.",
+"title": "Eli Lilly and Company",
+"url": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company"
+},
 "elizabeth-warren": {
 "desc": "American politician (born 1949)",
 "extract": "Elizabeth Ann Warren is an American politician and former law professor serving as the senior United States senator from Massachusetts, a seat she has held since 2013. A member of the Democratic Party and regarded as a progressive, Warren has focused on consumer protection, equitable economic opportunity, and the social safety net while in the Senate. Warren was also a candidate in the 2020 Democratic Party presidential primaries, ultimately finishing third after Joe Biden and Bernie Sanders.",
@@ -1303,6 +1375,24 @@
 "extract": "The Environmental Protection Agency (EPA) is an independent agency of the United States government tasked with environmental protection matters. President Richard Nixon proposed the establishment of EPA on July 9, 1970; it began operation on December 2, 1970, after Nixon signed an executive order. The order establishing the EPA was sent to the House and Senate in accordance with the Reorganization Act of 1949, in which they had 60 days to pass a disapproval resolution or the order would take effect. Congress did not pass a disapproval resolution, and the order establishing the EPA went into effect.",
 "title": "United States Environmental Protection Agency",
 "url": "https://en.wikipedia.org/wiki/United_States_Environmental_Protection_Agency"
+},
+"erik-brynjolfsson": {
+"desc": "American academic",
+"extract": "Erik Brynjolfsson is an American academic, author and inventor. He is the Jerry Yang and Akiko Yamazaki Professor and a Senior Fellow at Stanford University where he directs the Digital Economy Lab at the Stanford Institute for Human-Centered AI, with appointments at SIEPR, the Stanford Department of Economics and the Stanford Graduate School of Business. He is also a research associate at the National Bureau of Economic Research and an author of several books. From 1990 to 2020, he was a professor at MIT.",
+"title": "Erik Brynjolfsson",
+"url": "https://en.wikipedia.org/wiki/Erik_Brynjolfsson"
+},
+"ernst-mach": {
+"desc": "Austrian physicist, philosopher and university educator (1838\u20131916)",
+"extract": "Ernst Waldfried Josef Wenzel Mach was an Austrian physicist and philosopher who contributed to the understanding of the physics of shock waves. The ratio of the speed of a flow or object to that of sound is named the Mach number in his honor. As a philosopher of science, he was a major influence on logical positivism and American pragmatism. Through his criticism of Isaac Newton's theories of space and time, he foreshadowed Albert Einstein's theory of relativity.",
+"title": "Ernst Mach",
+"url": "https://en.wikipedia.org/wiki/Ernst_Mach"
+},
+"espionage": {
+"desc": "Clandestine acquisition of confidential information",
+"extract": "Espionage, spying, or intelligence gathering, as a subfield of the intelligence field, is the act of obtaining secret, confidential, or in some way valuable information. Such information is also referred to as intelligence. A professional trained in conducting intelligence operations by their government may be employed as an intelligence officer. Espionage may be conducted in a foreign country, domestically or remotely. The practice is clandestine, as it is by definition unwelcome. In some circumstances, it may be a legal tool of law enforcement and in others, it may be illegal and punishable by law.",
+"title": "Espionage",
+"url": "https://en.wikipedia.org/wiki/Espionage"
 },
 "eurocentrism": {
 "desc": "Worldview centred on or biased towards Western civilization",
