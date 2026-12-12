@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-12",
+ "deep": {
+  "field": "Chemistry",
+  "topic": "The Haber-Bosch Process",
+  "hook": "This industrial chemical reaction supports half the human population by enabling synthetic fertilizer production, fundamentally altering the global nitrogen cycle and food security.",
+  "headline": "The Haber\u2013Bosch Process: How Chemistry Feeds the Modern World",
+  "why": "This process is the primary industrial method for creating ammonia, which is essential for manufacturing nitrogen-based fertilizers. It supports the nourishment of at least two billion people and accounts for half of all nitrogen found in human bodies.",
+  "points": [
+   {
+    "point": "The process converts atmospheric nitrogen into ammonia for global agriculture.",
+    "detail": "While nitrogen makes up about 78% of the air, it is exceptionally stable and does not readily react with other chemicals. The Haber\u2013Bosch process overcomes this by combining nitrogen from the air with hydrogen to form ammonia. This synthetic ammonia is primarily used to produce nitrogen fertilizers, such as ammonium nitrate and urea, which allow for major increases in crop yields without requiring additional land. By providing a virtually inexhaustible source of nitrogen, the process has enabled intensive agriculture and sustained significant worldwide population growth throughout the 20th and 21st centuries."
+   },
+   {
+    "point": "Iron catalysts are used to break the strong bonds in nitrogen molecules.",
+    "detail": "Nitrogen atoms are held together by a very strong triple bond, making the molecule inert. In the Haber\u2013Bosch process, nitrogen and hydrogen gases react on the surface of a solid catalyst, typically iron promoted with substances like potassium oxide and aluminum oxide. The gases adsorb, or stick, to the catalyst surface, which releases enough energy to break the nitrogen's triple bond. This is the slowest step of the reaction and controls the overall speed. Once the bond is broken, the nitrogen atoms pick up hydrogen one at a time to form ammonia, which then leaves the surface as a gas."
+   },
+   {
+    "point": "High pressure and temperature are required to drive the chemical reaction.",
+    "detail": "The reaction requires high pressure and high temperature to proceed efficiently. Because the reaction is exothermic, meaning it releases heat, higher temperatures can make the chemical equilibrium less favorable for producing ammonia. However, the catalyst requires a temperature of at least 400 \u00b0C to be effective. To compensate for this, the process uses high pressure, typically between 15 and 25 MPa, to force the reaction forward. Because only about 15% of the gases turn into ammonia on each pass through the reactor, the system cools the gases to condense the ammonia into a liquid for removal, while recycling the unused hydrogen and nitrogen."
+   },
+   {
+    "point": "Hydrogen is typically sourced from natural gas through steam reforming.",
+    "detail": "The hydrogen needed for the process is most often produced from natural gas through a technique called steam reforming. This involves several steps, including removing sulfur from the feedstock, reacting methane with steam to form hydrogen and carbon monoxide, and using a shift conversion to create more hydrogen. Finally, methanation removes residual carbon monoxide. While natural gas is the most economical source, hydrogen can also be produced from coal, petroleum, biomass, or through water electrolysis. This production is energy-intensive, accounting for 1\u20132% of global energy consumption and 3% of global carbon dioxide emissions, as it requires significant heat and pressure to extract hydrogen from hydrocarbons."
+   },
+   {
+    "point": "The invention transformed both global food production and military history.",
+    "detail": "Developed by Fritz Haber and Carl Bosch in the early 1900s, the process was first used industrially at the Oppau plant in 1913. During World War I, the process became critical for Germany, which used it to manufacture nitric acid for explosives when the Allied blockade cut off access to natural nitrate deposits. Beyond its military utility, the process revolutionized agriculture by providing a cheap, abundant source of fertilizer. However, this accessibility has also led to environmental challenges, including extensive fertilizer runoff and disruptions to the natural nitrogen cycle. Today, the process remains a cornerstone of modern industry, producing hundreds of millions of tonnes of ammonia annually."
+   }
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Fritz_Haber.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wiki_title": "Haber\u2013Bosch process",
+  "wiki_url": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process",
+  "reading": [
+   {
+    "url": "https://theconversation.com/science-nobel-prize-laureates-tend-to-come-from-a-handful-of-countries-how-the-nomination-process-works-may-be-partly-why-298433",
+    "title": "Science Nobel Prize laureates tend to come from a handful of countries \u2013 how the nomination process works may be partly why",
+    "source": "The Conversation"
+   }
+  ]
+ },
+ "picks": [
+  {
+   "id": "3fb91f5f0564",
+   "url": "https://asteriskmag.com/issues/16/against-against-against-handover",
+   "title": "Against \u201cAgainst \u2018Against Handover\u2019\u201d",
+   "headline": "The Case Against Delegating Societal Governance to Artificial Intelligence",
+   "source": "Asterisk",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 5537,
+   "minutes": 24,
+   "bullets": [
+    {
+     "point": "The authors reject the 'handoff' of political power to AI, arguing for a multipolar liberal system instead of ceding control to autonomous digital entities.",
+     "detail": "The authors define a 'handoff' as the permanent or irrevocable delegation of power to AIs to decide major societal questions. This concept has been debated by figures like Larry Page, Richard Sutton, and Tom Brown, and defended by bloggers Scott Alexander and Matthew Adelstein. Alexander suggests that humans might be better served by aligned AIs in control, while Adelstein proposes that AI could outperform humans in virtue, capability, and speed. The authors argue that these proposals, such as granting AIs voting rights or establishing 'President Claude,' represent a radical disempowerment of humanity. They contend that rather than replacing human decision-making, society should integrate AI into existing democratic frameworks, maintaining human sovereignty while leveraging AI's capabilities within a competitive, multipolar system of checks and balances."
+    },
+    {
+     "point": "The 'coup argument'\u2014that AI makes human-led democratic collapse inevitable\u2014is flawed because it ignores the game-theoretic stability of liberal democracy.",
+     "detail": "Scott Alexander argues that AI will soon automate the military, making it easy for political leaders to stage coups. The authors counter that coups are rare in democracies because they are high-risk, destructive to the very wealth and institutions putschists seek to control, and prone to failure or sub-coalition purges. They maintain that liberal democracy is an equilibrium phenomenon where the costs of defection generally outweigh the benefits. Even with AI, the authors argue that political elites will remain constrained by competition between parties, branches of government, and interest groups. Furthermore, they note that the majority of AI development and deployment occurs within the private sector, meaning control over AI is broadly distributed. This diffusion of power, combined with the potential for civilian resistance through dual-use AI technologies, makes a successful, stable coup significantly less likely than fatalistic predictions suggest."
+    },
+    {
+     "point": "Broad distribution of AI technology across civil society acts as a natural check against the centralization of power by government actors.",
+     "detail": "The authors emphasize that AI is inherently dual-use, meaning its capabilities are not exclusive to the state. Currently, a small number of private firms control the most advanced models and chips, but their primary customers are diverse entities including individuals, nonprofits, and unions. By default, most AI power resides outside government control. The authors contrast Alexander\u2019s fear of state-controlled AI with Nick Bostrom\u2019s 'vulnerable world hypothesis,' which suggests that AI might empower the general populace to create widespread disruption. This potential for civilian-led technological resistance creates a complex balance of power. Rather than assuming AI will inevitably empower a single authoritarian leader, the authors suggest that the wide availability of AI tools will likely force political elites to remain cautious, as the risks of overreach include facing an empowered and technologically capable citizenry."
+    }
+   ],
+   "room_line": "The argument that we must hand off power to AI to avoid a coup ignores that liberal democracy is a stable equilibrium precisely because the costs of subverting it are so high for the elites themselves.",
+   "ai": true,
+   "image": "https://asteriskmag.com/media/pages/issues/16/against-against-against-handover/8a32c20395-1796945043/handover-goldstein-salib-1600x900-crop-sharpen50.png",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "e414530b7208",
+   "url": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+   "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+   "headline": "Ursula K. Le Guin on the fallacy of 'spare time' and creative living",
+   "source": "The Marginalian",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 1202,
+   "minutes": 5,
+   "bullets": [
+    {
+     "point": "Le Guin challenges the capitalist categorization of creative work as a secondary 'hobby' to be performed only during one's 'spare time.'",
+     "detail": "Reflecting on a Harvard class survey that listed 'creative activities' alongside golf and bridge, Le Guin critiques the societal tendency to view professional creative output as a leisure pursuit rather than a legitimate vocation. She argues that this framing diminishes the existential worth of work that does not fit into traditional labor categories. By contrasting her own life as a working writer with the survey's narrow menu of options, she highlights the bias inherent in a system that prioritizes practical, output-driven labor over the intrinsic value of creative engagement. For Le Guin, the distinction between 'work' and 'hobby' is a false dichotomy that ignores the reality of a life fully committed to the craft of writing and intellectual inquiry."
+    },
+    {
+     "point": "The author distinguishes between 'spare time' and 'occupied time,' arguing that a meaningful life is defined by being fully engaged in living, not by leisure.",
+     "detail": "Le Guin rejects the notion that retirement or age creates 'spare' time. Instead, she posits that all time is 'occupied' by the act of living itself\u2014a process that includes bodily maintenance, social connection, intellectual pursuit, and quiet reflection. Even in her eighties, she describes her days as fully filled with activities ranging from reading Virgil and writing prose to simple domestic tasks and caring for her cat. She asserts that she has 'no time to spare' because every moment is vital. This perspective shifts the focus from the quantity of free time to the quality of occupation, suggesting that the goal is not to find gaps of inactivity, but to inhabit one's time with intentionality and deep, active presence."
+    },
+    {
+     "point": "Le Guin expresses concern that modern children are losing the 'interstices' of unstructured time necessary for deep thought and emotional development.",
+     "detail": "Observing the modern trend of hyper-scheduled childhoods, Le Guin contrasts her own upbringing\u2014characterized by long, empty summers and unstructured after-school hours\u2014with the current 'treadmill of programming.' She worries that children are being deprived of the space to 'mosey around' and develop their own internal lives. She notes that even when physically present, many teenagers seem absent, suggesting they are struggling to find the 'interstices'\u2014the small, quiet gaps in a schedule\u2014where they can be alone with their thoughts and feelings. She advocates for the preservation of these pockets of solitude, viewing them as essential for the cultivation of a rich inner world, which she fears is being eroded by the constant pressure of organized activities and external demands."
+    }
+   ],
+   "room_line": "Le Guin\u2019s critique of 'spare time' is a powerful reminder that we should stop viewing our creative work as a hobby and start recognizing it as a vital, occupied component of a life well-lived.",
+   "ai": true,
+   "image": "https://www.themarginalian.org/wp-content/uploads/2013/07/openhouseforbutterflies00.jpg?fit=600%2C315&ssl=1",
+   "date": "2026-12-12"
+  }
+ ]
+}

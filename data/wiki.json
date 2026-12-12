@@ -293,6 +293,12 @@
 "title": "Astrometry",
 "url": "https://en.wikipedia.org/wiki/Astrometry"
 },
+"astrophotography": {
+"desc": "Imaging of astronomical objects",
+"extract": "Astrophotography, also known as astronomical imaging, is the photography or imaging of astronomical objects, celestial events, or areas of the night sky. The first photograph of an astronomical object was taken in 1839, but it was not until the late 19th century that advances in technology allowed for detailed stellar photography. Besides being able to record the details of extended objects such as the Moon, Sun, and planets, modern astrophotography has the ability to image objects outside of the visible spectrum of the human eye such as dim stars, nebulae, and galaxies. This is accomplished through long time exposure as both film and digital cameras can accumulate and sum photons over long ",
+"title": "Astrophotography",
+"url": "https://en.wikipedia.org/wiki/Astrophotography"
+},
 "asylum-in-the-united-states": {
 "desc": "",
 "extract": "A specified number of legally defined refugees who are granted refugee status outside the United States are annually admitted under 8\u00a0U.S.C.\u00a0\u00a7\u00a01157 for firm resettlement. Other people enter the United States with or without inspection, and apply for asylum under section 1158.",
@@ -364,6 +370,12 @@
 "extract": "An autoencoder is a type of artificial neural network used to learn efficient codings of unlabeled data. An autoencoder learns two functions: an encoding function that transforms the input data, and a decoding function that recreates the input data from the encoded representation. The autoencoder learns an efficient representation (encoding) for a set of data, typically for dimensionality reduction, to generate lower-dimensional embeddings for subsequent use by other machine learning algorithms.",
 "title": "Autoencoder",
 "url": "https://en.wikipedia.org/wiki/Autoencoder"
+},
+"automated-reasoning": {
+"desc": "Subfield of computer science and logic",
+"extract": "In computer science, in particular in knowledge representation and reasoning and metalogic, the area of automated reasoning is dedicated to understanding different aspects of reasoning. The study of automated reasoning helps produce computer programs that allow computers to reason completely, or nearly completely, automatically. Although automated reasoning is considered a sub-field of artificial intelligence, it also has connections with theoretical computer science and philosophy.",
+"title": "Automated reasoning",
+"url": "https://en.wikipedia.org/wiki/Automated_reasoning"
 },
 "automation": {
 "desc": "Use of various control systems for operating equipment",
@@ -677,6 +689,15 @@
 "title": "Charlie Munger",
 "url": "https://en.wikipedia.org/wiki/Charlie_Munger"
 },
+"charlie-warzel": {
+"missing": true
+},
+"child-development": {
+"desc": "Stages in the development of children",
+"extract": "Child development involves the biological, psychological and emotional changes that occur in human beings between birth and the conclusion of adolescence. It is\u2014particularly from birth to five years\u2014 a foundation for a prosperous and sustainable society.",
+"title": "Child development",
+"url": "https://en.wikipedia.org/wiki/Child_development"
+},
 "china": {
 "desc": "Country in East Asia",
 "extract": "China, officially the People's Republic of China (PRC), is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions. Beijing is the capital, while Shanghai is the most populous city by urban area. Its geography features the Central Plain, major rivers such as the Yangtze and Yellow River, deserts, subtropical and temperate forests, plateaus, and mountain ranges such as the Himalayas. It is the world's second-most populous country after India, with a population exceeding 1.4\u00a0billion. Covering 9.6\u00a0million square kilometers (3,700,000\u00a0sq\u00a0mi), it is the third largest country by area.",
@@ -872,6 +893,12 @@
 "title": "Constitutional law",
 "url": "https://en.wikipedia.org/wiki/Constitutional_law"
 },
+"consumer-product-safety-commission": {
+"desc": "United States government agency",
+"extract": "The United States Consumer Product Safety Commission is an independent agency of the United States federal government. The CPSC seeks to promote the safety of consumer products by addressing \"unreasonable risks\" of injury ; developing uniform safety standards ; and conducting research into product-related illness and injury.",
+"title": "United States Consumer Product Safety Commission",
+"url": "https://en.wikipedia.org/wiki/United_States_Consumer_Product_Safety_Commission"
+},
 "convention-on-biological-diversity": {
 "desc": "Multilateral environmental agreement",
 "extract": "The Convention on Biological Diversity (CBD), known informally as the Biodiversity Convention, is a multilateral treaty. The Convention has three main goals: the conservation of biological diversity ; the sustainable use of its components; and the fair and equitable sharing of benefits arising from genetic resources. Its objective is to develop national strategies for the conservation and sustainable use of biological diversity, and it is often seen as the key document regarding sustainable development.",
@@ -992,6 +1019,12 @@
 "title": "Cyberwarfare",
 "url": "https://en.wikipedia.org/wiki/Cyberwarfare"
 },
+"dafny": {
+"desc": "Programming language",
+"extract": "Dafny is an imperative and functional compiled language that compiles to other programming languages, such as C#, Java, JavaScript, Go, and Python. It supports formal specification through preconditions, postconditions, loop invariants, loop variants, termination specifications and read/write framing specifications. The language combines ideas from the functional programming and imperative programming paradigms; it includes support for object-oriented programming. Features include generic classes, dynamic allocation, inductive datatypes and a variation of separation logic known as implicit dynamic frames for reasoning about side effects. Dafny was created by Rustan Leino at Microsoft Researc",
+"title": "Dafny",
+"url": "https://en.wikipedia.org/wiki/Dafny"
+},
 "dario-amodei": {
 "desc": "American businessman (born 1983)",
 "extract": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.",
@@ -1015,6 +1048,18 @@
 "extract": "A dark-sky preserve (DSP) is an area, usually surrounding a park or observatory, that restricts or reduces light pollution or maintains and protects naturally dark night skies. Different terms have been used to describe these areas as national organizations and governments have worked independently to create programs. DarkSky International (DarkSky) uses \"International Dark Sky Reserve\" (IDSR) and \"International Dark Sky Park\" (IDSP) among others when certifying Dark Sky Places.",
 "title": "Dark-sky preserve",
 "url": "https://en.wikipedia.org/wiki/Dark-sky_preserve"
+},
+"data-center": {
+"desc": "Facility used to house computer servers",
+"extract": "A data center is a facility dedicated to housing computer equipment for the storage, manipulation, and transmission of digital information. It typically includes computer servers, data storage devices, networking and telecommunication equipment, electricity distribution, cooling systems, and security measures.",
+"title": "Data center",
+"url": "https://en.wikipedia.org/wiki/Data_center"
+},
+"data-fabrication": {
+"desc": "Intentional misrepresentation of research results",
+"extract": "In scientific inquiry and academic research, data fabrication is the intentional misrepresentation of research results. As with other forms of scientific misconduct, it is the intent to deceive that marks fabrication as unethical, and thus different from scientists deceiving themselves. There are many ways data can be fabricated. Experimental data can be fabricated by reporting experiments that were never conducted, and accurate data can be manipulated or misrepresented to suit a desired outcome. One of the biggest problems with this form of scientific fraud is that \"university investigations into research misconduct are often inadequate, opaque and poorly conducted. They challenge the idea ",
+"title": "Data fabrication",
+"url": "https://en.wikipedia.org/wiki/Data_fabrication"
 },
 "data-poisoning": {
 "desc": "Research field that lies at the intersection of machine learning and computer security",
@@ -1099,6 +1144,12 @@
 "extract": "A digital detox is a deliberate break from digital devices to mitigate screen overuse and promote offline activities. Emerging in response to increasing technology use, the practice addresses concerns about screen addiction's impact on health and mental well-being. Detox approaches range from setting limits on device usage to complete abstinence, sometimes supported by dedicated retreats or travel packages. Though digital detoxes have shown positive effects on focus, relationships, and overall well-being, they may also raise social pressures and fear of missing out (FOMO).",
 "title": "Digital detox",
 "url": "https://en.wikipedia.org/wiki/Digital_detox"
+},
+"digital-sovereignty": {
+"desc": "Ability of a state to control digital technologies",
+"extract": "Digital sovereignty is the concept that a state, organisation, or individual should possess meaningful control over the digital infrastructure, data, hardware, and software upon which it depends. It encompasses the capacity to regulate digital markets, protect citizens' data, ensure cybersecurity resilience, and reduce structural dependence on foreign technology providers, particularly from dominant US and Chinese multinational technology companies.",
+"title": "Digital sovereignty",
+"url": "https://en.wikipedia.org/wiki/Digital_sovereignty"
 },
 "diplomacy": {
 "desc": "Practice of conducting negotiations between representatives of groups or states",
@@ -1601,6 +1652,12 @@
 "title": "Freedom of Information Act (United States)",
 "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
 },
+"french-polynesia": {
+"desc": "French overseas collectivity in the Pacific",
+"extract": "French Polynesia is an overseas collectivity of France and its sole overseas country; it is classified as a non-self-governing territory by the United Nations. It comprises 121 geographically dispersed islands and atolls stretching over more than 2,000 kilometres (1,200\u00a0mi) in the South Pacific Ocean. French Polynesia is associated with the European Union as an overseas country and territory (OCT). The total land area of French Polynesia is 3,521 square kilometres (1,359\u00a0sq\u00a0mi), with a population of 282,596 as of September 2025 of which at least 205,000 live in the Society Islands and the remaining population lives in the rest of the archipelago.",
+"title": "French Polynesia",
+"url": "https://en.wikipedia.org/wiki/French_Polynesia"
+},
 "french-resistance": {
 "desc": "French rebel groups that fought Nazi Germany in World War II",
 "extract": "The French Resistance was a resistance movement made of a collection of different revolutionary groups that fought the Nazi occupation and the collaborationist Vichy regime in France during the Second World War. Resistance cells were small groups of armed men and women who conducted guerrilla warfare and published underground newspapers. They also provided first-hand intelligence information, and escape networks that helped Allied soldiers and airmen trapped behind Axis lines. The Resistance's men and women came from many parts of French society, including \u00e9migr\u00e9s, academics, students, aristocrats, conservative Roman Catholics, Protestants, Jews, liberals, communists, and some fascists. The ",
@@ -1660,6 +1717,12 @@
 "extract": "The Gaza Strip, also known simply as Gaza, is the smaller of the two Palestinian territories that make up the State of Palestine in the Southern Levant region of West Asia. Gaza is bordered by Egypt on the southwest, Israel on the east and north, and the Mediterranean Sea to the west. Its capital and largest city is Gaza City.",
 "title": "Gaza Strip",
 "url": "https://en.wikipedia.org/wiki/Gaza_Strip"
+},
+"gender-affirming-care": {
+"desc": "Health care of transgender individuals",
+"extract": "Transgender health care includes the prevention, diagnosis and treatment of physical and mental health conditions which affect transgender individuals. A major component of transgender health care is gender-affirming care, the medical aspect of gender transition. Questions implicated in transgender health care include gender variance, sex reassignment therapy, health risks, and access to healthcare for trans people in different countries around the world. Gender-affirming health care can include psychological, medical, physical, and social behavioral care. The purpose of gender-affirming care is to help a transgender individual conform to their desired gender identity.",
+"title": "Transgender health care",
+"url": "https://en.wikipedia.org/wiki/Transgender_health_care"
 },
 "gene-drive": {
 "desc": "Way to propagate genes throughout a population",
