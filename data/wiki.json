@@ -578,11 +578,23 @@
 "title": "Bureau of Land Management",
 "url": "https://en.wikipedia.org/wiki/Bureau_of_Land_Management"
 },
+"bureaucracy": {
+"desc": "Administrative system governing any large institution",
+"extract": "Bureaucracy is a system of organization where laws or regulatory authority are implemented by civil servants. Historically, a bureaucracy was a government administration managed by departments staffed with non-elected officials. Today, bureaucracy is the administrative system governing any large institution, whether publicly owned or privately owned. The public administration in many jurisdictions is an example of bureaucracy, as is any centralized hierarchical structure of an institution, including corporations, professional associations, nonprofit organizations, and clubs.",
+"title": "Bureaucracy",
+"url": "https://en.wikipedia.org/wiki/Bureaucracy"
+},
 "business-model": {
 "desc": "Description of how businesses operate",
 "extract": "A business model describes how a business organization creates, delivers, and captures value, in economic, social, cultural or other contexts. The model describes the specific way in which the business conducts itself, spends, and earns money in a way that generates profit. The process of business model construction and modification is also called business model innovation and forms a part of business strategy.",
 "title": "Business model",
 "url": "https://en.wikipedia.org/wiki/Business_model"
+},
+"business-roundtable": {
+"desc": "American nonprofit association",
+"extract": "The Business Roundtable (BRT) is a nonprofit lobbyist association based in Washington, D.C. whose members are chief executive officers of major U.S. companies. Unlike the United States Chamber of Commerce, whose members are entire businesses, BRT members are exclusively CEOs. The BRT lobbies for public policy that is favorable to business interests, such as lowering corporate taxes in the U.S. and internationally, as well as international trade policy like the North American Free Trade Agreement.",
+"title": "Business Roundtable",
+"url": "https://en.wikipedia.org/wiki/Business_Roundtable"
 },
 "byd-company": {
 "desc": "Chinese manufacturing company",
@@ -631,6 +643,12 @@
 "extract": "The Cartagena Protocol on Biosafety to the Convention on Biological Diversity is an international agreement on biosafety as a supplement to the Convention on Biological Diversity (CBD) effective since 2003. The Biosafety Protocol seeks to protect biological diversity from the potential risks posed by genetically modified organisms resulting from modern biotechnology.",
 "title": "Cartagena Protocol on Biosafety",
 "url": "https://en.wikipedia.org/wiki/Cartagena_Protocol_on_Biosafety"
+},
+"catholic-church": {
+"desc": "Christian church based in Rome",
+"extract": "The Catholic Church, also called the Roman Catholic Church, is the largest Christian denomination, with an estimated 1.28 to 1.41 billion baptized members worldwide as of 2026. It consists of 24 autonomous churches. The largest of these churches is the Latin Church. In addition to it, there are 23 smaller Eastern Catholic Churches. Together, the Latin Church and the Eastern Catholic churches are organized into nearly 3,500 dioceses and eparchies governed by bishops. Throughout history, the church has had a large role in the development of Western civilization. Catholic communities are present worldwide through missions, immigration, and conversions. The majority of Catholics live in the Glob",
+"title": "Catholic Church",
+"url": "https://en.wikipedia.org/wiki/Catholic_Church"
 },
 "catl": {
 "desc": "Chinese battery manufacturer",
@@ -899,6 +917,12 @@
 "title": "United States Consumer Product Safety Commission",
 "url": "https://en.wikipedia.org/wiki/United_States_Consumer_Product_Safety_Commission"
 },
+"consumer-spending": {
+"desc": "Total spending by a set of households",
+"extract": "Consumer spending is the total money spent on final goods and services by individuals and households.",
+"title": "Consumer spending",
+"url": "https://en.wikipedia.org/wiki/Consumer_spending"
+},
 "convention-on-biological-diversity": {
 "desc": "Multilateral environmental agreement",
 "extract": "The Convention on Biological Diversity (CBD), known informally as the Biodiversity Convention, is a multilateral treaty. The Convention has three main goals: the conservation of biological diversity ; the sustainable use of its components; and the fair and equitable sharing of benefits arising from genetic resources. Its objective is to develop national strategies for the conservation and sustainable use of biological diversity, and it is often seen as the key document regarding sustainable development.",
@@ -967,6 +991,9 @@
 "extract": "CRISPR gene editing (; is a genetic engineering technique in molecular biology by which the genomes of living organisms may be modified. It is based on a simplified version of the bacterial CRISPR-Cas9 antiviral defense system. By delivering the Cas9 nuclease complexed with a synthetic guide RNA into a cell, the cell's genome can be cut at a desired location, allowing existing genes to be removed or new ones added in vivo.",
 "title": "CRISPR gene editing",
 "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+},
+"cristosal": {
+"missing": true
 },
 "cryobiology": {
 "desc": "Study of effects of extreme low temperatures on life",
@@ -1361,11 +1388,23 @@
 "title": "El Ni\u00f1o\u2013Southern Oscillation",
 "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
 },
+"el-salvador": {
+"desc": "Country in Central America",
+"extract": "El Salvador, officially the Republic of El Salvador, is a sovereign nation in Central America. Situated along the Pacific coast, it is bounded by Guatemala to the northwest and Honduras to the northeast. The country's political, economic, and cultural center is its capital and largest city, San Salvador. As of 2024, El Salvador's population was estimated at approximately 6 million inhabitants.",
+"title": "El Salvador",
+"url": "https://en.wikipedia.org/wiki/El_Salvador"
+},
 "election-administration": {
 "desc": "Preparing and implementing elections",
 "extract": "\nElection administration is the process of preparing for and then implementing an election. Elections may be administered in either democracies or autocracies, and some countries or jurisdictions have more experienced and effective election administrations than others. Factors that affect the quality and legitimacy of election administration include the institutional rules of a country and the size of the election jurisdiction, while election administration can in turn determine the legitimacy of the election and shape voters' confidence in election results.",
 "title": "Election administration",
 "url": "https://en.wikipedia.org/wiki/Election_administration"
+},
+"electric-vehicle": {
+"desc": "Vehicle propelled fully or mostly by electricity",
+"extract": "An electric vehicle (EV) is a vehicle propelled mostly by electric power. EVs encompass electric cars and other electric road vehicles as well as other types of land vehicles, such as electric rail vehicles. It also includes electric watercraft, aircraft, and spacecraft.",
+"title": "Electric vehicle",
+"url": "https://en.wikipedia.org/wiki/Electric_vehicle"
 },
 "electroencephalography": {
 "desc": "Electrophysiological method to record electrical activity of the brain",
@@ -1414,6 +1453,12 @@
 "extract": "Eminent domain, also known as land acquisition, compulsory purchase, resumption, compulsory acquisition, or expropriation, is the compulsory acquisition of private property for public use. It does not include the power to take and transfer ownership of private property from one property owner to another private property owner without a valid public purpose and the payment of just compensation. This power can be legislatively delegated by the state to municipalities, government subdivisions, or even to private persons or corporations, when they are authorized to exercise the functions of a public character.",
 "title": "Eminent domain",
 "url": "https://en.wikipedia.org/wiki/Eminent_domain"
+},
+"employee-stock-ownership-plan": {
+"desc": "Type of retirement plan in the United States",
+"extract": "An employee stock ownership plan (ESOP) in the United States is a defined contribution plan, a form of retirement plan as defined by 4975(e)(7) of Internal Revenue Service (IRS) codes, which became a qualified retirement plan in 1974. It is one of the methods of employee participation in corporate ownership.",
+"title": "Employee stock ownership plan",
+"url": "https://en.wikipedia.org/wiki/Employee_stock_ownership_plan"
 },
 "entrepreneurship": {
 "desc": "Taking financial risks in the hope of profit",
@@ -1511,6 +1556,12 @@
 "title": "Ezekiel Emanuel",
 "url": "https://en.wikipedia.org/wiki/Ezekiel_Emanuel"
 },
+"fact-checking": {
+"desc": "Process of verifying information in non-fictional text",
+"extract": "Fact-checking is the process of verifying the factual accuracy of questioned reporting and statements. Fact-checking can be conducted before or after the text or content is published or otherwise disseminated. Internal fact-checking is such checking done in-house by the publisher to prevent inaccurate content from being published; when the text is analyzed by a third party, the process is called external fact-checking.",
+"title": "Fact-checking",
+"url": "https://en.wikipedia.org/wiki/Fact-checking"
+},
 "fair-division": {
 "desc": "Problem of sharing resources",
 "extract": "Fair division is an optimisation problem in game theory of dividing a set of resources among several parties who have an entitlement to them so that each party receives their due share. The central tenet of fair division is that such a division should be performed by the players themselves, without the need for external arbitration, as only the players themselves really know how they value the goods.",
@@ -1576,6 +1627,12 @@
 "extract": "\nFine motor skill or dexterity is the coordination of small muscles in movement with the eyes, hands and fingers. The complex levels of manual dexterity that humans exhibit can be related to the nervous system. Fine motor skills aid in the growth of intelligence and develop continuously throughout the stages of human development.",
 "title": "Fine motor skill",
 "url": "https://en.wikipedia.org/wiki/Fine_motor_skill"
+},
+"fiscal-policy-of-the-united-states": {
+"desc": "",
+"extract": "The United States government uses fiscal policy to manage its federal budget and advance the American economy. It is primarily carried out through a combination of taxation and public spending. American fiscal policy is characterized by structural deficit spending, rising national debt, and the dominance of entitlement programs.",
+"title": "Fiscal policy of the United States",
+"url": "https://en.wikipedia.org/wiki/Fiscal_policy_of_the_United_States"
 },
 "food-and-drug-administration": {
 "desc": "Federal agency of the United States Department of Health and Human Services",
@@ -1688,6 +1745,12 @@
 "title": "Fusion power",
 "url": "https://en.wikipedia.org/wiki/Fusion_power"
 },
+"g20": {
+"desc": "Intergovernmental forum",
+"extract": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.",
+"title": "G20",
+"url": "https://en.wikipedia.org/wiki/G20"
+},
 "gadi-eisenkot": {
 "desc": "Prime Minister of Israel since 2026",
 "extract": "Gad \"Gadi\" Eisenkot is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.",
@@ -1790,6 +1853,12 @@
 "title": "World economy",
 "url": "https://en.wikipedia.org/wiki/World_economy"
 },
+"global-governance": {
+"desc": "Movement towards political cooperation among transnational actors",
+"extract": "Global governance comprises institutions that coordinate the behavior of transnational actors, facilitate cooperation, resolve disputes, and alleviate collective-action problems. Global governance entails making, monitoring, and enforcing rules. Within global governance, a variety of types of actors \u2013 not just states \u2013 exercise power.",
+"title": "Global governance",
+"url": "https://en.wikipedia.org/wiki/Global_governance"
+},
 "glucagon-like-peptide-1-receptor-agonist": {
 "desc": "Class of medication",
 "extract": "Glucagon-like peptide-1 (GLP-1) receptor agonists, also known as GLP-1 agonists, GLP-1RAs, and informally as simply GLP-1s, are a class of medications that activate the GLP-1 receptor, causing reduced blood sugar, reduced appetite, and reduced energy intake. GLP-1 analogs are molecules that are structurally almost identical to the endogenous GLP-1 hormone. Incretin mimetics are substances that mimic the actions of incretin hormones such as GLP-1 and GIP.",
@@ -1867,6 +1936,12 @@
 "extract": "Handwriting is the personal and unique style of writing with a writing instrument, such as a pen or pencil in the hand. Handwriting includes both block and cursive styles and is separate from generic and formal handwriting script/style, calligraphy or typeface. Because each person's handwriting is unique and different, it can be used to verify a document's writer. The deterioration of a person's handwriting is also a symptom or result of several different diseases. The inability to produce clear and coherent handwriting is also known as dysgraphia.",
 "title": "Handwriting",
 "url": "https://en.wikipedia.org/wiki/Handwriting"
+},
+"hank-green": {
+"desc": "American vlogger, entrepreneur, and science communicator (born 1980)",
+"extract": "William Henry Green II, is an American YouTuber, science communicator, novelist, stand-up comedian, and entrepreneur. He produces the YouTube channel Vlogbrothers with his older brother, author John Green, and hosts the educational YouTube channels Crash Course and SciShow. He has advocated for and organized social activism, created and hosted a number of other YouTube channels and podcasts, released music albums, and has over 8 million followers on TikTok.",
+"title": "Hank Green",
+"url": "https://en.wikipedia.org/wiki/Hank_Green"
 },
 "hannah-arendt": {
 "desc": "German, Jewish, and American historian and philosopher (1906\u20131975)",
@@ -1952,11 +2027,23 @@
 "title": "Hugging Face",
 "url": "https://en.wikipedia.org/wiki/Hugging_Face"
 },
+"human-computer-interaction": {
+"desc": "",
+"extract": "Human\u2013computer interaction (HCI) is the process through which people operate and engage with computer systems. Research in HCI covers the design and the use of computer technology, which focuses on the interfaces between people (users) and computers. HCI researchers observe how people interact with computers and design technologies that allow humans to interact with computers in new ways. These include visual, auditory, and tactile (haptic) feedback systems, which serve as channels for interaction in both traditional interfaces and mobile computing contexts. A device that allows interaction between human and a computer is known as a \"human\u2013computer interface\". For example: the design of a sm",
+"title": "Human\u2013computer interaction",
+"url": "https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction"
+},
 "human-development-index": {
 "desc": "Composite statistic of life expectancy, education, and income indices",
 "extract": "The Human Development Index (HDI) is a statistical composite index of life expectancy, education, and per capita income indicators, which is used to rank countries into four tiers of human development. A country scores a higher level of HDI when the lifespan, education level and gross national income GNI (PPP) per capita are higher. It was developed by Pakistani economist Mahbub ul-Haq and was further used to measure a country's development by the United Nations Development Programme (UNDP)'s Human Development Report Office.",
 "title": "Human Development Index",
 "url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+},
+"human-rights": {
+"desc": "Fundamental rights belonging to all humans",
+"extract": "Human rights are moral principles or norms that establish standards of human behavior and are often protected by both national and international laws. These rights are considered inherent and inalienable, meaning they belong to every individual simply by virtue of being human. They encompass a broad range of civil, political, economic, social, and cultural rights, such as the right to life, freedom of speech, protection against enslavement, and right to education.",
+"title": "Human rights",
+"url": "https://en.wikipedia.org/wiki/Human_rights"
 },
 "iambic-therapeutics": {
 "missing": true
@@ -1972,5 +2059,11 @@
 "extract": "Donald Trump was inaugurated for his second term as president of the United States on January 20, 2025, with one of his key campaign promises being to crack down on immigration. Since then, through a combination of executive orders and policymaking, Trump and his administration have sought to restrict immigration, including declaring a national emergency at the Mexico\u2013United States border, blocking asylum seekers from entering the U.S., expanding the detention of apprehended migrants pending removal proceedings, suspending almost all refugee admissions to the U.S., seeking to restrict birthright citizenship for new children born to parents who are not U.S. permanent residents, and officially",
 "title": "Immigration policy of the second Trump administration",
 "url": "https://en.wikipedia.org/wiki/Immigration_policy_of_the_second_Trump_administration"
+},
+"immunotherapy": {
+"desc": "Activation or suppression of the immune system to treat disease",
+"extract": "Immunotherapy, also known as biological therapy or biotherapy, encompasses a diverse set of therapeutic strategies that harness or modify the immune system to prevent, control, or eliminate disease. In its narrowest definition, immunotherapy refers to treatments designed to stimulate or guide the immune system to recognize and fight cancer, often by enhancing or restoring immune responses to eradicate malignant cells while sparing healthy tissue.",
+"title": "Immunotherapy",
+"url": "https://en.wikipedia.org/wiki/Immunotherapy"
 }
 }
