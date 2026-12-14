@@ -101,6 +101,12 @@
 "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
 "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
 },
+"algorithmic-bias": {
+"desc": "Technological phenomenon with social implications",
+"extract": "Algorithmic bias describes the systematic and repeatable harmful tendency in a computerized sociotechnical system to create \"unfair\" outcomes, such as \"privileging\" one category over another in ways that may or may not be different from the intended function of the algorithm.",
+"title": "Algorithmic bias",
+"url": "https://en.wikipedia.org/wiki/Algorithmic_bias"
+},
 "ali-khamenei": {
 "desc": "Supreme Leader of Iran from 1989 to 2026",
 "extract": "Ali Hosseini Khamenei was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination by Israeli airstrikes in 2026. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989. His 36-year tenure makes him Iran's longest-serving supreme leader.",
@@ -311,6 +317,12 @@
 "title": "Asymmetric warfare",
 "url": "https://en.wikipedia.org/wiki/Asymmetric_warfare"
 },
+"athens-county-ohio": {
+"desc": "County in Ohio, United States",
+"extract": "Athens County is a county in southeastern Ohio. As of the 2020 census, the population was 62,431. Its county seat and largest city is Athens. The county was formed in 1805 from Washington County. Because Ohio's first state university, Ohio University, was established here in 1804, the town and the county are named for the ancient center of learning, Athens, Greece.",
+"title": "Athens County, Ohio",
+"url": "https://en.wikipedia.org/wiki/Athens_County%2C_Ohio"
+},
 "atom-interferometer": {
 "desc": "Interferometer which uses the wave-like nature of atoms",
 "extract": "An atom interferometer is a type of interferometer that uses the wave-like nature of atoms in order to produce interference. In atom interferometers, the roles of matter and light are reversed compared to the laser based interferometers, i.e. the beam splitter and mirrors are lasers while the source emits matter waves rather than light. In this sense, atom interferometers are the matter wave analog of double-slit, Michelson-Morley, or Mach-Zehnder interferometers typically used for light. Atom interferometers measure the difference in phase acquired by atomic matter waves traversing different paths. Matter waves may be controlled and manipulated using systems of lasers. Atom interferometers ",
@@ -400,6 +412,12 @@
 "extract": "A ballistic missile is a type of missile that follows a ballistic trajectory and is powered only during a relatively brief initial period\u2014most of the flight is unpowered. Short-range ballistic missiles (SRBM) typically stay within the Earth's atmosphere, while most larger missiles travel outside the atmosphere. The type of ballistic missile with the greatest range is an intercontinental ballistic missile (ICBM). The largest ICBMs are capable of full orbital flight.",
 "title": "Ballistic missile",
 "url": "https://en.wikipedia.org/wiki/Ballistic_missile"
+},
+"barry-posen": {
+"desc": "American political scientist",
+"extract": "Barry Ross Posen is Ford International Professor of Political Science at MIT and the director of MIT's Security Studies Program. An expert in the field of security studies, he currently serves on the editorial boards of the journals International Security and Security Studies and is a member of the Council on Foreign Relations and served as a study group member for the Hart-Rudman Commission. Posen is a structural realist.",
+"title": "Barry Posen",
+"url": "https://en.wikipedia.org/wiki/Barry_Posen"
 },
 "base-editing": {
 "desc": "Type of genetic engineering",
@@ -632,6 +650,12 @@
 "title": "CAR T cell",
 "url": "https://en.wikipedia.org/wiki/CAR_T_cell"
 },
+"cardiac-arrest": {
+"desc": "Sudden or unexpected loss of heartbeat",
+"extract": "Cardiac arrest, also known as sudden cardiac arrest (SCA), is a condition in which the heart suddenly and unexpectedly stops beating or beats in a way that fails to produce a sufficient pulse. When the heart stops, blood cannot circulate properly through the body and the blood flow to the brain and other organs is decreased. When the brain does not receive enough blood, this can cause a person to lose consciousness and brain cells begin to die within minutes due to a lack of oxygen. Coma and persistent vegetative state may result from cardiac arrest. Cardiac arrest is typically identified by the absence of a central pulse and abnormal or absent breathing.",
+"title": "Cardiac arrest",
+"url": "https://en.wikipedia.org/wiki/Cardiac_arrest"
+},
 "carl-sagan": {
 "desc": "American scientist and science communicator (1934\u20131996)",
 "extract": "Carl Edward Sagan was an American astronomer, planetary scientist and science communicator. Initially an assistant professor at Harvard, Sagan later moved to Cornell, where he was the David Duncan Professor of Astronomy and Space Sciences and directed the Laboratory for Planetary Studies. He played an active role in the Mariner, Viking and Voyager programs. He published more than 600 scientific papers and articles and several popular science books, starting with The Cosmic Connection. He won the Pulitzer Prize for General Nonfiction for The Dragons of Eden.",
@@ -755,6 +779,12 @@
 "climate-impact-lab": {
 "missing": true
 },
+"clinical-governance": {
+"desc": "Approach to maintaining and improving quality of patient care",
+"extract": "Clinical governance is a systematic approach to maintaining and improving the quality of patient care within the National Health Service (NHS) and private sector health care. Clinical governance became important in health care after the Bristol heart scandal in 1995, during which an anaesthetist, Dr Stephen Bolsin, exposed the high mortality rate for paediatric cardiac surgery at the Bristol Royal Infirmary. It was originally elaborated within the United Kingdom National Health Service (NHS), and its most widely cited formal definition describes it as:A framework through which NHS organisations are accountable for continually improving the quality of their services and safeguarding high stan",
+"title": "Clinical governance",
+"url": "https://en.wikipedia.org/wiki/Clinical_governance"
+},
 "clinical-trial": {
 "desc": "Phase of clinical research in medicine",
 "extract": "Clinical trials are prospective biomedical or behavioral research studies on human participants designed to answer specific questions about biomedical or behavioral interventions, including new treatments and known interventions that warrant further study and comparison. Clinical trials generate data on dosage, safety and efficacy. They are conducted only after they have received health authority/ethics committee approval in the country where approval of the therapy is sought. These authorities are responsible for vetting the risk/benefit ratio of the trial\u2014their approval does not mean the therapy is \"safe\" or effective, only that the trial may be conducted.",
@@ -833,6 +863,12 @@
 "title": "Common Cause",
 "url": "https://en.wikipedia.org/wiki/Common_Cause"
 },
+"common-crawl": {
+"desc": "Nonprofit web crawling and archive organization",
+"extract": "The Common Crawl Foundation is a nonprofit 501(c)(3) organization that crawls the web and freely provides its archives and datasets to the public. Access to the data is free on Amazon Web Services, but users may incur storage and compute costs.",
+"title": "Common Crawl",
+"url": "https://en.wikipedia.org/wiki/Common_Crawl"
+},
 "common-security-and-defence-policy": {
 "desc": "Defence policy of the European Union",
 "extract": "The Common Security and Defence Policy (CSDP) is the European Union's (EU) course of action in the fields of defence and crisis management, and a main component of the EU's Common Foreign and Security Policy (CFSP).",
@@ -844,6 +880,12 @@
 "extract": "Community health refers to non-treatment based health services that are delivered outside hospitals and clinics. Community health is a subset of public health that is taught to and practiced by clinicians as part of their normal duties. Community health volunteers and community health workers work with primary care providers to facilitate entry into, exit from and utilization of the formal health system by community members as well as providing supplementary services such as support groups or wellness events that are not offered by medical institutions.",
 "title": "Community health",
 "url": "https://en.wikipedia.org/wiki/Community_health"
+},
+"compiler": {
+"desc": "Software that translates code from one programming language to another",
+"extract": "In computing, a compiler is software that translates computer code written in one programming language into another language. The name \"compiler\" is primarily used for programs that translate source code from a high-level programming language to a low-level programming language to create an executable program.",
+"title": "Compiler",
+"url": "https://en.wikipedia.org/wiki/Compiler"
 },
 "computational-complexity-theory": {
 "desc": "Inherent difficulty of computational problems",
@@ -938,6 +980,12 @@
 "title": "Copyright",
 "url": "https://en.wikipedia.org/wiki/Copyright"
 },
+"copyright-infringement": {
+"desc": "Illegal usage of copyrighted works",
+"extract": "Copyright infringement is the use of works protected by copyright without permission for usage where such permission is required, thereby infringing certain exclusive rights granted to the copyright holder, such as the right to reproduce, distribute, display or perform the protected work, or to produce derivative works. The copyright holder is usually the work's creator, or a publisher or other business to whom copyright has been assigned. Copyright holders routinely invoke legal and technological measures to prevent and penalize copyright infringement.",
+"title": "Copyright infringement",
+"url": "https://en.wikipedia.org/wiki/Copyright_infringement"
+},
 "coronagraph": {
 "desc": "Telescopic attachment designed to block out the direct light from a star",
 "extract": "A coronagraph is a telescopic attachment designed to block out the direct light from a star or other bright object so that nearby objects \u2013 which otherwise would be hidden in the object's bright glare \u2013 can be resolved. Most coronagraphs are intended to view the corona of the Sun, but a new class of conceptually similar instruments are being used to find extrasolar planets and circumstellar disks around nearby stars as well as host galaxies in quasars and other similar objects with active galactic nuclei (AGN).",
@@ -949,6 +997,12 @@
 "extract": "Cosmology is the study of the nature of the universe, the cosmos. The term cosmology was first used in English in 1656 in Thomas Blount's Glossographia, with the meaning of \"a speaking of the world\". In 1731, German philosopher Christian Wolff used the term cosmology in Latin (cosmologia) to denote a branch of metaphysics that deals with the general nature of the physical world. Cosmology is investigated by scientists, including astronomers and physicists, as well as philosophers, such as metaphysicians, philosophers of physics, and philosophers of space and time. Because of this shared scope with philosophy, theories in cosmology may include both scientific and non-scientific propositions a",
 "title": "Cosmology",
 "url": "https://en.wikipedia.org/wiki/Cosmology"
+},
+"cost-plus-drugs": {
+"desc": "Online pharmacy in Texas",
+"extract": "Mark Cuban Cost Plus Drug Company (MCCPDC), doing business as Cost Plus Drugs, is an American public benefit corporation, founded in 2022 with its main headquarters located in Dallas, Texas. The company is focused on the pharmacy distribution of drugs with a stated goal to lower the prices for generic drugs by removing middlemen, such as pharmacy benefit managers, and by moving to a cost-plus pricing strategy.",
+"title": "Cost Plus Drugs",
+"url": "https://en.wikipedia.org/wiki/Cost_Plus_Drugs"
 },
 "covid-19-pandemic": {
 "desc": "Pandemic caused by SARS-CoV-2",
@@ -1093,6 +1147,12 @@
 "extract": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks.",
 "title": "Adversarial machine learning",
 "url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning"
+},
+"dave-kerner": {
+"desc": "American politician",
+"extract": "David M. Kerner currently serves as the executive director of the Florida Department of Highway Safety and Motor Vehicles and the director of the Florida Highway Patrol. He is the former county mayor and a county commissioner for, Palm Beach County and a former Democratic member of the Florida House of Representatives. He is a sworn law enforcement officer and is a former special prosecutor. He also is a practicing complex litigation trial attorney in West Palm Beach, Florida, and is known as a leader on issues relating to constitutional law, criminal law, judicial issues, and law enforcement issues. He lives in Lake Worth Beach.",
+"title": "Dave Kerner",
+"url": "https://en.wikipedia.org/wiki/Dave_Kerner"
 },
 "david-brooks-commentator": {
 "desc": "American journalist, commentator, editor (born 1961)",
@@ -1460,6 +1520,12 @@
 "title": "Employee stock ownership plan",
 "url": "https://en.wikipedia.org/wiki/Employee_stock_ownership_plan"
 },
+"energy-drink": {
+"desc": "Beverage containing stimulants",
+"extract": "An energy drink is a type of non-alcoholic psychoactive functional beverage containing stimulant compounds, usually caffeine and taurine, which is marketed as reducing tiredness and improving performance and concentration. They may or may not be carbonated and may also contain sugar, as well as other sweeteners, or herbal extracts, among numerous other possible ingredients. Energy drinks are different from sugar-sweetened beverages. While both energy drinks and sugar-sweetened beverages typically contain high levels of sugar, energy drinks include stimulants like caffeine and taurine and are marketed for energy, and sugar-sweetened beverages like sodas and fruit juices usually are not.",
+"title": "Energy drink",
+"url": "https://en.wikipedia.org/wiki/Energy_drink"
+},
 "entrepreneurship": {
 "desc": "Taking financial risks in the hope of profit",
 "extract": "Entrepreneurship is the creation or extraction of economic value through identification and commercialization of opportunities to deliver products or services, a process that typically requires considerable innovation, initiative, and risk-taking to establish and grow an enterprise.",
@@ -1633,6 +1699,12 @@
 "extract": "The United States government uses fiscal policy to manage its federal budget and advance the American economy. It is primarily carried out through a combination of taxation and public spending. American fiscal policy is characterized by structural deficit spending, rising national debt, and the dominance of entitlement programs.",
 "title": "Fiscal policy of the United States",
 "url": "https://en.wikipedia.org/wiki/Fiscal_policy_of_the_United_States"
+},
+"florida-highway-patrol": {
+"desc": "Law enforcement agency in Florida, United States",
+"extract": "The Florida Highway Patrol (FHP) is a division of the Florida Department of Highway Safety and Motor Vehicles and the primary law enforcement agency charged with investigating traffic crashes and criminal laws on the state's highways.",
+"title": "Florida Highway Patrol",
+"url": "https://en.wikipedia.org/wiki/Florida_Highway_Patrol"
 },
 "food-and-drug-administration": {
 "desc": "Federal agency of the United States Department of Health and Human Services",
@@ -1973,6 +2045,18 @@
 "title": "Health professional",
 "url": "https://en.wikipedia.org/wiki/Health_professional"
 },
+"health-equity": {
+"desc": "Social equity in health",
+"extract": "Health equity is social equity in health. Disparities in health outcomes can be related to differences in access to social determinants of health, specifically from wealth, power and prestige. Individuals who have consistently been deprived of these three determinants are significantly disadvantaged from health inequities, and face worse health outcomes than those who are able to access certain resources. This is especially important in areas with increased diversity across social, ethnic, and racial groups, as underrepresentation in healthcare systems is a global issue. In order to achieve health equity, resources must be allocated based on an individual need-based principle.",
+"title": "Health equity",
+"url": "https://en.wikipedia.org/wiki/Health_equity"
+},
+"henry-kissinger": {
+"desc": "American diplomat and politician (1923\u20132023)",
+"extract": "Henry Alfred Kissinger was an American diplomat, political scientist, and politician. A member of the Republican Party, he served as the 7th national security advisor from 1969 to 1975 and as the 56th United States secretary of state from 1973 to 1977, serving under presidents Richard Nixon and Gerald Ford.",
+"title": "Henry Kissinger",
+"url": "https://en.wikipedia.org/wiki/Henry_Kissinger"
+},
 "herd-immunity": {
 "desc": "Concept in epidemiology",
 "extract": "Herd immunity is a form of indirect protection that applies only to contagious diseases. It occurs when a sufficient percentage of a population has become immune to an infection, whether through previous infections or vaccination, that the communicable pathogen cannot maintain itself in the population, its low incidence thereby reducing the likelihood of infection for individuals who lack immunity.",
@@ -2054,6 +2138,9 @@
 "title": "Ian Hacking",
 "url": "https://en.wikipedia.org/wiki/Ian_Hacking"
 },
+"immigration-enforcement": {
+"missing": true
+},
 "immigration-policy-of-the-second-trump-administration": {
 "desc": "",
 "extract": "Donald Trump was inaugurated for his second term as president of the United States on January 20, 2025, with one of his key campaign promises being to crack down on immigration. Since then, through a combination of executive orders and policymaking, Trump and his administration have sought to restrict immigration, including declaring a national emergency at the Mexico\u2013United States border, blocking asylum seekers from entering the U.S., expanding the detention of apprehended migrants pending removal proceedings, suspending almost all refugee admissions to the U.S., seeking to restrict birthright citizenship for new children born to parents who are not U.S. permanent residents, and officially",
@@ -2065,5 +2152,17 @@
 "extract": "Immunotherapy, also known as biological therapy or biotherapy, encompasses a diverse set of therapeutic strategies that harness or modify the immune system to prevent, control, or eliminate disease. In its narrowest definition, immunotherapy refers to treatments designed to stimulate or guide the immune system to recognize and fight cancer, often by enhancing or restoring immune responses to eradicate malignant cells while sparing healthy tissue.",
 "title": "Immunotherapy",
 "url": "https://en.wikipedia.org/wiki/Immunotherapy"
+},
+"impeachment": {
+"desc": "Legislative charges against a public official",
+"extract": "Impeachment is a process by which a legislative body or other legally constituted tribunal initiates charges against a public official for misconduct. Impeachment tends to be confined to ministerial officials as the unique nature of their positions may place ministers beyond the reach of the law to prosecute, or their misconduct is not codified into law as an offense except through the unique expectations of their high office. Both \"peers and commoners\" have been subject to the process, however.",
+"title": "Impeachment",
+"url": "https://en.wikipedia.org/wiki/Impeachment"
+},
+"in-vitro-fertilisation": {
+"desc": "Assisted reproductive technology procedure",
+"extract": "In vitro fertilisation (IVF) is a process of fertilisation in which an egg is combined with sperm in vitro. The process involves monitoring and stimulating the ovulatory process, then removing an ovum or ova from the ovaries and enabling sperm to fertilise them in a culture medium in a laboratory. After a fertilised egg (zygote) undergoes embryo culture for 2\u20136 days, it is transferred by catheter into the uterus, with the intention of establishing a successful pregnancy.",
+"title": "In vitro fertilisation",
+"url": "https://en.wikipedia.org/wiki/In_vitro_fertilisation"
 }
 }
