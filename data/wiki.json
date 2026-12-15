@@ -5,6 +5,9 @@
 "title": "1973 Chilean coup d'\u00e9tat",
 "url": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d'%C3%A9tat"
 },
+"3rs-animals": {
+"missing": true
+},
 "abortion-in-the-united-states": {
 "desc": "",
 "extract": "In the United States, abortion is a divisive issue in politics and culture wars. Prior to the mid-19th century, English common law formed the basis of abortion law in the colonies and the early Republic.",
@@ -185,6 +188,12 @@
 "title": "Animal welfare",
 "url": "https://en.wikipedia.org/wiki/Animal_welfare"
 },
+"anne-applebaum": {
+"desc": "American historian (born 1964)",
+"extract": "Anne Elizabeth Applebaum is an American journalist, historian and foreign-policy commentator. She has written extensively about the history of Communism and the development of civil society in Central and Eastern Europe. She became a Polish citizen in 2013, and is married to Rados\u0142aw Sikorski, Poland's deputy prime minister and minister of foreign affairs.",
+"title": "Anne Applebaum",
+"url": "https://en.wikipedia.org/wiki/Anne_Applebaum"
+},
 "anorexia-nervosa": {
 "desc": "Eating disorder",
 "extract": "Anorexia nervosa (, commonly referred to as anorexia, is an eating disorder characterized by predominant food restriction, body image disturbance, fear of gaining weight, and an overwhelming desire to be thin. These characteristics often mean individuals undergo severe malnutrition as a result of the disorder.",
@@ -211,6 +220,12 @@
 "extract": "\n\nAntinatalism or anti-natalism is the view that procreation is morally wrong. Antinatalists thus argue that people should abstain from making children. Some antinatalists consider coming into existence to always be a serious harm. Their views are not necessarily limited only to human beings but may encompass all sentient creatures, arguing that coming into existence is a serious harm for sentient beings in general.",
 "title": "Antinatalism",
 "url": "https://en.wikipedia.org/wiki/Antinatalism"
+},
+"antivenom": {
+"desc": "Medical treatment for venomous bites and stings",
+"extract": "Antivenom, also known as antivenin, venom antiserum, and antivenom immunoglobulin, is a specific treatment for envenomation. It is composed of antibodies and used to treat certain venomous bites and stings. Antivenoms are recommended only if there is significant toxicity or a high risk of toxicity. The specific antivenom needed depends on the species involved. It is given by injection.",
+"title": "Antivenom",
+"url": "https://en.wikipedia.org/wiki/Antivenom"
 },
 "aral-sea": {
 "desc": "Lake in Kazakhstan and Uzbekistan",
@@ -815,6 +830,12 @@
 "title": "Cockroach",
 "url": "https://en.wikipedia.org/wiki/Cockroach"
 },
+"code-review": {
+"desc": "Activity where one or more people check a program's code",
+"extract": "Code review is a software quality assurance activity in which one or more people examine the source code of a computer program, either after implementation or during the development process. The persons performing the checking, excluding the author, are called \"reviewers\". At least one reviewer must not be the code's author.",
+"title": "Code review",
+"url": "https://en.wikipedia.org/wiki/Code_review"
+},
 "codeine": {
 "desc": "Opiate and prodrug of morphine used to treat pain",
 "extract": "Codeine is an opiate and prodrug of morphine mainly used to treat pain, coughing, and diarrhea. It is commonly used as a recreational drug. It is found naturally in the sap of the opium poppy, Papaver somniferum. It is typically used to treat mild to moderate degrees of pain. Greater benefit may occur when combined with paracetamol (acetaminophen) as codeine/paracetamol or a nonsteroidal anti-inflammatory drug (NSAID) such as aspirin or ibuprofen. Evidence does not support its use for acute cough suppression in children. In Europe, it is not recommended as a cough medicine for those under 12 years of age. It is generally taken orally. It usually starts working after half an hour, with maximu",
@@ -1106,6 +1127,12 @@
 "title": "Dafny",
 "url": "https://en.wikipedia.org/wiki/Dafny"
 },
+"dairy-farming": {
+"desc": "Long-term production of milk",
+"extract": "Dairy farming is a class of agriculture for the long-term production of milk, which is processed for the eventual sale of a dairy product. Dairy farming has a history that goes back to the early Neolithic era, around the seventh millennium BC, in many regions of Europe and Africa. Before the 20th century, milking was done by hand on small farms. Beginning in the early 20th century, milking was done in large scale dairy farms with innovations including rotary parlors, the milking pipeline, and automatic milking systems that were commercially developed in the early 1990s.",
+"title": "Dairy farming",
+"url": "https://en.wikipedia.org/wiki/Dairy_farming"
+},
 "dario-amodei": {
 "desc": "American businessman (born 1983)",
 "extract": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.",
@@ -1171,6 +1198,12 @@
 "extract": "In engineering, debugging is the process of finding the root cause, workarounds, and possible fixes for bugs.",
 "title": "Debugging",
 "url": "https://en.wikipedia.org/wiki/Debugging"
+},
+"deepmind": {
+"desc": "AI research laboratory",
+"extract": "DeepMind Technologies Limited, trading as Google DeepMind or simply DeepMind, is a British-American artificial intelligence (AI) research laboratory which is a subsidiary of Alphabet Inc. Founded in the UK on 15 November 2010, a few weeks after its incorporation, it was acquired by Google in 2014, and merged with Google AI's Google Brain division to become Google DeepMind in April 2023. The company is headquartered in London, with research centres in the United States, Canada, France, Germany, and Switzerland.",
+"title": "Google DeepMind",
+"url": "https://en.wikipedia.org/wiki/Google_DeepMind"
 },
 "deepseek": {
 "desc": "Chinese artificial intelligence company",
@@ -1382,6 +1415,12 @@
 "title": "Economic bubble",
 "url": "https://en.wikipedia.org/wiki/Economic_bubble"
 },
+"economic-globalization": {
+"desc": "International economic globalization",
+"extract": "Economic globalization is one of the three main dimensions of globalization commonly found in academic literature, with the two others being political globalization and cultural globalization, as well as the general term of globalization.",
+"title": "Economic globalization",
+"url": "https://en.wikipedia.org/wiki/Economic_globalization"
+},
 "economic-history": {
 "desc": "",
 "extract": "Economic history is the study of history using methodological tools from economics or with a special attention to economic phenomena. Research is conducted using a combination of historical methods, statistical methods, and the application of economic theory to historical situations and institutions. The field can encompass a wide variety of topics, including equality, finance, technology, labour, and business. It emphasizes historicizing the economy itself, analyzing it as a dynamic entity, and providing insights into how it is structured and conceived.",
@@ -1562,6 +1601,12 @@
 "title": "Eurocentrism",
 "url": "https://en.wikipedia.org/wiki/Eurocentrism"
 },
+"european-medicines-agency": {
+"desc": "Agency of the European Union",
+"extract": "The European Medicines Agency (EMA) is an agency of the European Union (EU) in charge of the evaluation and supervision of pharmaceutical products. Prior to 2004, it was known as the European Agency for the Evaluation of Medicinal Products (EAEMP) or European Medicines Evaluation Agency (EMEA).",
+"title": "European Medicines Agency",
+"url": "https://en.wikipedia.org/wiki/European_Medicines_Agency"
+},
 "european-space-agency": {
 "desc": "European organisation dedicated to space exploration",
 "extract": "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around \u20ac8.3\u00a0billion.",
@@ -1639,6 +1684,12 @@
 "extract": "\nA false confession is an admission of guilt for a crime which the individual did not commit. Although such confessions seem counterintuitive, they can be made voluntarily, perhaps to protect a third party, or induced through coercive interrogation techniques. When some degree of coercion is involved, studies have found that subjects with low intelligence or with mental disorders are more likely to make such confessions. Young people are particularly vulnerable to confessing, especially when stressed, tired, or traumatized, and have a significantly higher rate of false confessions than adults. Many people have been convicted and punished for crimes they did not commit.",
 "title": "False confession",
 "url": "https://en.wikipedia.org/wiki/False_confession"
+},
+"far-right-politics": {
+"desc": "Political alignment in the right-wing spectrum",
+"extract": "Far-right politics are politics further to the right on the political spectrum than the standard political right. Far-right politics encompass a range of ideologies that are marked by ultraconservatism, ultranationalism, authoritarianism, and radical anti-communism.",
+"title": "Far-right politics",
+"url": "https://en.wikipedia.org/wiki/Far-right_politics"
 },
 "far-right-politics-in-europe": {
 "missing": true
@@ -1729,6 +1780,18 @@
 "extract": "Foreign Affairs is an American journal of international relations and U.S. foreign policy, published by the Council on Foreign Relations, a nonprofit, nonpartisan, membership organization and think tank specializing in U.S. foreign policy and international affairs. Founded on 15 September 1922, the print magazine is published every two months, while the website publishes articles daily and anthologies every other month.",
 "title": "Foreign Affairs",
 "url": "https://en.wikipedia.org/wiki/Foreign_Affairs"
+},
+"foreign-exchange-reserves": {
+"desc": "Money held by a central bank to pay debts, if needed",
+"extract": "Foreign exchange reserves are cash and other reserve assets such as gold and silver held by a central bank or other monetary authority that are primarily available to balance payments of the country, influence the foreign exchange rate of its currency, and to maintain confidence in financial markets. Reserves are held in one or more reserve currencies, mostly the United States dollar and to a lesser extent the euro.",
+"title": "Foreign exchange reserves",
+"url": "https://en.wikipedia.org/wiki/Foreign_exchange_reserves"
+},
+"foreign-policy-of-china": {
+"desc": "",
+"extract": "The People's Republic of China emerged as a great power and one of the three big players in the tri-polar geopolitics (PRC-US-USSR) during the Cold War, after the Korean War in 1950\u20131953 and the Sino-Soviet split in the 1960s, with its status as a recognized nuclear weapons state. Currently, China has one of the world's largest populations, second largest GDP (nominal) and the largest economy in the world by PPP. By law, the Chinese Communist Party (CCP) has authority over the country's foreign policy.",
+"title": "Foreign policy of China",
+"url": "https://en.wikipedia.org/wiki/Foreign_policy_of_China"
 },
 "foreign-policy-of-the-donald-trump-administration": {
 "missing": true
@@ -1991,6 +2054,12 @@
 "title": "Gross domestic product",
 "url": "https://en.wikipedia.org/wiki/Gross_domestic_product"
 },
+"h5n1": {
+"desc": "Subtype of influenza A virus",
+"extract": "Influenza A virus subtype H5N1 (A/H5N1) is a subtype of the influenza A virus that causes the disease avian influenza. It is enzootic in many bird populations, and also panzootic. A/H5N1 virus can also infect mammals that have been exposed to infected birds; in these cases, symptoms can be severe or fatal.",
+"title": "Influenza A virus subtype H5N1",
+"url": "https://en.wikipedia.org/wiki/Influenza_A_virus_subtype_H5N1"
+},
 "hadrian-automation": {
 "desc": "American defense manufacturing company",
 "extract": "Hadrian Automation, also referred to as Hadrian, is an American manufacturing company that designs and operates automated, software-driven factories to produce precision components for the aerospace and defense sectors. The company builds modular, AI-enabled production systems that cover the production chain, from raw material sourcing to the building of completed, military-grade systems. The company serves various sectors like shipbuilding, autonomous drones or defense in general.",
@@ -2159,10 +2228,76 @@
 "title": "Impeachment",
 "url": "https://en.wikipedia.org/wiki/Impeachment"
 },
+"in-app-purchase": {
+"desc": "Free product where the extras require payment",
+"extract": "Freemium, a portmanteau of the words \"free\" and \"premium\", is a pricing strategy by which a basic product or service is provided free of charge, but money is charged for additional features, services and virtual (online) or physical (offline) goods that expand the functionality of the free version of the software. This business model has been used in the software industry since the 1980s and is closely related to tiered services. A subset of this model used by the video game industry is called free-to-play.",
+"title": "Freemium",
+"url": "https://en.wikipedia.org/wiki/Freemium"
+},
+"in-vitro": {
+"desc": "Latin term meaning outside a natural biological environment",
+"extract": "In vitro studies are performed with cells or biological molecules outside their normal biological context. Colloquially called \"test-tube experiments\", these studies in biology and its subdisciplines are traditionally done in labware such as test tubes, flasks, Petri dishes, and microtiter plates. Studies conducted using components of an organism that have been isolated from their usual biological surroundings permit a more detailed or more convenient analysis than can be done with whole organisms; however, results obtained from in vitro experiments may not fully or accurately predict the effects on a whole organism. In contrast to in vitro experiments, in vivo studies are those conducted in",
+"title": "In vitro",
+"url": "https://en.wikipedia.org/wiki/In_vitro"
+},
 "in-vitro-fertilisation": {
 "desc": "Assisted reproductive technology procedure",
 "extract": "In vitro fertilisation (IVF) is a process of fertilisation in which an egg is combined with sperm in vitro. The process involves monitoring and stimulating the ovulatory process, then removing an ovum or ova from the ovaries and enabling sperm to fertilise them in a culture medium in a laboratory. After a fertilised egg (zygote) undergoes embryo culture for 2\u20136 days, it is transferred by catheter into the uterus, with the intention of establishing a successful pregnancy.",
 "title": "In vitro fertilisation",
 "url": "https://en.wikipedia.org/wiki/In_vitro_fertilisation"
+},
+"inclusionary-zoning": {
+"desc": "Laws mandating a percentage of affordable units in new housing projects",
+"extract": "Inclusionary zoning (IZ) is a type of urban planning intervention with the aim of increasing the supply of affordable housing. It is sometimes enacted through a local ordinance or development plan requiring a percentage of units in real estate development be affordable by people with low to moderate incomes.",
+"title": "Inclusionary zoning",
+"url": "https://en.wikipedia.org/wiki/Inclusionary_zoning"
+},
+"indian-council-of-medical-research": {
+"desc": "Government organization",
+"extract": "The Indian Council of Medical Research (ICMR), the apex body in India for the formulation, coordination and promotion of biomedical research, is one of the oldest and largest medical research bodies in the world.",
+"title": "Indian Council of Medical Research",
+"url": "https://en.wikipedia.org/wiki/Indian_Council_of_Medical_Research"
+},
+"individualism": {
+"desc": "Political and social philosophy emphasizing the individual",
+"extract": "Individualism is the moral stance, political philosophy, ideology, and social outlook that emphasizes the worth or central role of the individual. Individualists promote realizing one's goals and desires, valuing independence and self-reliance, and advocating that the interests of the individual should take precedence over the state or a social group, while opposing external interference with one's interests by society or institutions such as the government. Individualism focuses on the individual and thus starts \"with the fundamental premise that the human individual is of primary importance in the struggle for liberation\".",
+"title": "Individualism",
+"url": "https://en.wikipedia.org/wiki/Individualism"
+},
+"industrial-espionage": {
+"desc": "Theft of corporate information",
+"extract": "Industrial espionage, also known as economic espionage, corporate spying, or corporate espionage, refers to the systematic and unauthorized acquisition of sensitive business information. This practice typically targets trade secrets, proprietary operational data, and intellectual property belonging to competitors or other organizations. The information is gathered with the intent to gain a competitive advantage, facilitate business decision-making, or for commercial sale to interested parties. Industrial espionage is conducted by various actors, including current or former employees, contractors, corporate competitors, foreign governments, and criminal organizations, and is universally recog",
+"title": "Industrial espionage",
+"url": "https://en.wikipedia.org/wiki/Industrial_espionage"
+},
+"industrial-policy": {
+"desc": "Government strategy promoting industrial development",
+"extract": "Industrial policy is proactive government-led encouragement and development of specific strategic industries for the growth of all or part of the economy, especially in absence of sufficient private sector investments and participation. Historically, it has often focused on the manufacturing sector, militarily important sectors, or on fostering an advantage in new technologies. In industrial policy, the government takes measures \"aimed at improving the competitiveness and capabilities of domestic firms and promoting structural transformation\". A country's infrastructure is a major enabler of industrial policy.",
+"title": "Industrial policy",
+"url": "https://en.wikipedia.org/wiki/Industrial_policy"
+},
+"industrial-revolution": {
+"desc": "1760\u20131840 agrarian to industrial era shift",
+"extract": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution. Beginning in Great Britain around 1760, the Industrial Revolution had spread to continental Europe and the United States by about 1840.",
+"title": "Industrial Revolution",
+"url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+},
+"inertial-confinement-fusion": {
+"desc": "Branch of fusion energy research",
+"extract": "Inertial confinement fusion (ICF) is a fusion energy process that initiates nuclear fusion reactions by compressing and heating targets filled with fuel. The targets are small pellets, typically containing deuterium (2H) and tritium (3H).",
+"title": "Inertial confinement fusion",
+"url": "https://en.wikipedia.org/wiki/Inertial_confinement_fusion"
+},
+"infectious-diseases-society-of-america": {
+"desc": "Medical association",
+"extract": "The Infectious Diseases Society of America (IDSA) is a medical association representing physicians, scientists, and other health care professionals who specialize in infectious diseases. It was founded in 1963 and is based in Arlington, Virginia. As of 2023, IDSA had more than 13,000 members from across the United States and nearly 100 other countries on six different continents. IDSA's purpose is to improve the health of individuals, communities, and society by promoting excellence in patient care, education, research, public health, and prevention relating to infectious diseases. It is a 501(c)(6) organization.",
+"title": "Infectious Diseases Society of America",
+"url": "https://en.wikipedia.org/wiki/Infectious_Diseases_Society_of_America"
+},
+"inflation": {
+"desc": "Devaluation of money's purchasing power",
+"extract": "In economics, inflation is an increase in the average price of goods and services in terms of money, though it originally referred to the increase of the money supply that can cause such a universal shift. This increase is measured using a price index, typically a consumer price index (CPI). When the general price level rises, each unit of currency buys fewer goods and services; consequently, inflation corresponds to a reduction in the purchasing power of money. The opposite of inflation is deflation, a decrease in the general price level of goods and services. The common measure of inflation is the inflation rate, the annualized percentage change in a general price index.",
+"title": "Inflation",
+"url": "https://en.wikipedia.org/wiki/Inflation"
 }
 }
