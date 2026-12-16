@@ -428,6 +428,12 @@
 "title": "Ballistic missile",
 "url": "https://en.wikipedia.org/wiki/Ballistic_missile"
 },
+"barack-obama": {
+"desc": "President of the United States from 2009 to 2017",
+"extract": "Barack Hussein Obama II is an American retired politician who was the 44th president of the United States from 2009 to 2017. A member of the Democratic Party, he was the first African American to serve as president. Obama served as an Illinois state senator from 1997 to 2004 and represented Illinois in the United States Senate from 2005 to 2008.",
+"title": "Barack Obama",
+"url": "https://en.wikipedia.org/wiki/Barack_Obama"
+},
 "barry-posen": {
 "desc": "American political scientist",
 "extract": "Barry Ross Posen is Ford International Professor of Political Science at MIT and the director of MIT's Security Studies Program. An expert in the field of security studies, he currently serves on the editorial boards of the journals International Security and Security Studies and is a member of the Council on Foreign Relations and served as a study group member for the Hart-Rudman Commission. Posen is a structural realist.",
@@ -544,6 +550,12 @@
 "extract": "The Board of Governors of the Federal Reserve System, commonly known as the Federal Reserve Board, is the main governing body of the Federal Reserve System of the United States. It oversees the Federal Reserve Banks and the implementation of the monetary policy of the United States.",
 "title": "Federal Reserve Board of Governors",
 "url": "https://en.wikipedia.org/wiki/Federal_Reserve_Board_of_Governors"
+},
+"body-image": {
+"desc": "Aesthetic perception of one's own body",
+"extract": "Body image is a person's thoughts, feelings and perception of the aesthetics or sexual attractiveness of their own body. The concept of body image is used in several disciplines, including neuroscience, psychology, medicine, psychiatry, psychoanalysis, philosophy, cultural and feminist studies; the media also often uses the term. Across these disciplines, there is no single consensus definition, but broadly speaking, body image consists of the ways people view themselves; their memories, experiences, assumptions, and comparisons about their appearances; and their overall attitudes towards their respective appearances all of which are shaped by prevalent social and cultural ideals.",
+"title": "Body image",
+"url": "https://en.wikipedia.org/wiki/Body_image"
 },
 "boltzmann-brain": {
 "desc": "Philosophical thought experiment",
@@ -793,6 +805,12 @@
 },
 "climate-impact-lab": {
 "missing": true
+},
+"clinical-decision-support-system": {
+"desc": "Health information technology",
+"extract": "\nA clinical decision support system (CDSS) is a form of health information technology that provides clinicians, staff, patients, or other individuals with knowledge and person-specific information to enhance decision-making in clinical workflows. CDSS tools include alerts and reminders, clinical guidelines, condition-specific order sets, patient data summaries, diagnostic support, and context-aware reference information. They often leverage artificial intelligence to analyze clinical data and help improve care quality and safety. CDSSs constitute a major topic in artificial intelligence in medicine.",
+"title": "Clinical decision support system",
+"url": "https://en.wikipedia.org/wiki/Clinical_decision_support_system"
 },
 "clinical-governance": {
 "desc": "Approach to maintaining and improving quality of patient care",
@@ -1133,6 +1151,12 @@
 "title": "Dairy farming",
 "url": "https://en.wikipedia.org/wiki/Dairy_farming"
 },
+"daniel-kahneman": {
+"desc": "Israeli-American psychologist and economist (1934\u20132024)",
+"extract": "Daniel Kahneman was an Israeli-American psychologist best known for his work on the psychology of judgment and decision-making as well as behavioral economics, for which he was awarded the 2002 Nobel Memorial Prize in Economic Sciences together with Vernon L. Smith. Kahneman's published empirical findings challenge the assumption of human rationality prevailing in modern economic theory. Kahneman became known as the \"grandfather of behavioral economics.\"",
+"title": "Daniel Kahneman",
+"url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+},
 "dario-amodei": {
 "desc": "American businessman (born 1983)",
 "extract": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.",
@@ -1433,6 +1457,12 @@
 "title": "Economic inequality",
 "url": "https://en.wikipedia.org/wiki/Economic_inequality"
 },
+"economic-populism": {
+"desc": "Political ideology",
+"extract": "Left-wing populism is a political ideology that combines left-wing politics with populist rhetoric and themes. Its rhetoric often includes elements of anti-elitism, opposition to the Establishment, and speaking for the masses against economic monopolies. Recurring themes for left-wing populists include economic democracy, social justice, and skepticism of globalization.",
+"title": "Left-wing populism",
+"url": "https://en.wikipedia.org/wiki/Left-wing_populism"
+},
 "economic-voting": {
 "desc": "Political science perspective emphasizing the role of the economy in voting decisions",
 "extract": "In political science, economic voting is a theoretical perspective which argues that voter behavior is heavily influenced by the economic conditions in their country at the time of the election. According to the classical form of this perspective, voters tend to vote more in favor of the incumbent candidate and party when the economy is doing well than when it is doing poorly. This view has been supported by considerable empirical evidence. There is a substantial literature which shows that across the world's democracies, economic conditions shape electoral outcomes. Economic voting is less likely when it is harder for voters to attribute economic performance to specific parties and candidat",
@@ -1661,6 +1691,12 @@
 "title": "Export control",
 "url": "https://en.wikipedia.org/wiki/Export_control"
 },
+"exposure-and-response-prevention": {
+"desc": "Treatment method for anxiety disorders",
+"extract": "\nExposure therapy is a technique in behavior therapy to treat anxiety disorders. Exposure therapy involves exposing the patient to the anxiety source or its context. Doing so is thought to help them overcome their anxiety or distress. Numerous studies have demonstrated its effectiveness in the treatment of disorders such as generalized anxiety disorder, social anxiety disorder, obsessive\u2013compulsive disorder (OCD), post-traumatic stress disorder (PTSD), depression, and specific phobias.",
+"title": "Exposure therapy",
+"url": "https://en.wikipedia.org/wiki/Exposure_therapy"
+},
 "ezekiel-emanuel": {
 "desc": "American oncologist and bioethicist (born 1957)",
 "extract": "Ezekiel Jonathan \"Zeke\" Emanuel is an American oncologist and bioethicist. He is a senior fellow at the Center for American Progress. He is the current Vice Provost for Global Initiatives at the University of Pennsylvania and chair of the Department of Medical Ethics and Health Policy. Previously, Emanuel served as the Diane and Robert Levy University Professor at Penn. He holds a joint appointment at the University of Pennsylvania School of Medicine and the Wharton School and was formerly an associate professor at the Harvard Medical School until 1998 when he joined the National Institutes of Health.",
@@ -1696,6 +1732,12 @@
 },
 "fearless-fund": {
 "missing": true
+},
+"federal-bureau-of-investigation": {
+"desc": "U.S. federal law enforcement agency",
+"extract": "The Federal Bureau of Investigation (FBI) is the domestic intelligence and security service of the United States and its principal federal law enforcement agency. An agency of the United States Department of Justice, the FBI is a member of the U.S. Intelligence Community and reports to both the attorney general and the director of national intelligence. A leading American counterterrorism, counterintelligence, and criminal investigative organization, the FBI has jurisdiction over violations of more than 200 categories of federal crimes. The FBI maintains a list of its top 10 most wanted fugitives.",
+"title": "Federal Bureau of Investigation",
+"url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation"
 },
 "federal-reserve": {
 "desc": "Central banking system of the US",
@@ -1994,6 +2036,12 @@
 "title": "Global governance",
 "url": "https://en.wikipedia.org/wiki/Global_governance"
 },
+"globalization": {
+"desc": "Increasing worldwide interdependence",
+"extract": "Globalization is the process of increasing interdependence and integration among the economies, markets, societies, and cultures of different countries worldwide. It can be attributed to a series of factors, including the reduction of barriers to international trade, the liberalization of capital movements, the development of transportation infrastructure, and the advancement of information and communication technologies. The term globalization first appeared in the early 20th century, but came into popular use in the 1990s to describe the growing international connectivity of the post\u2013Cold War world.",
+"title": "Globalization",
+"url": "https://en.wikipedia.org/wiki/Globalization"
+},
 "glucagon-like-peptide-1-receptor-agonist": {
 "desc": "Class of medication",
 "extract": "Glucagon-like peptide-1 (GLP-1) receptor agonists, also known as GLP-1 agonists, GLP-1RAs, and informally as simply GLP-1s, are a class of medications that activate the GLP-1 receptor, causing reduced blood sugar, reduced appetite, and reduced energy intake. GLP-1 analogs are molecules that are structurally almost identical to the endogenous GLP-1 hormone. Incretin mimetics are substances that mimic the actions of incretin hormones such as GLP-1 and GIP.",
@@ -2252,6 +2300,12 @@
 "title": "Inclusionary zoning",
 "url": "https://en.wikipedia.org/wiki/Inclusionary_zoning"
 },
+"income-inequality": {
+"desc": "Distribution of a country's total GDP amongst its population",
+"extract": "In economics, income distribution covers how a country's total GDP is distributed amongst its population. Economic theory and economic policy have long seen income and its distribution as a central concern. Unequal distribution of income causes economic inequality which is a concern in almost all countries around the world.",
+"title": "Income distribution",
+"url": "https://en.wikipedia.org/wiki/Income_distribution"
+},
 "indian-council-of-medical-research": {
 "desc": "Government organization",
 "extract": "The Indian Council of Medical Research (ICMR), the apex body in India for the formulation, coordination and promotion of biomedical research, is one of the oldest and largest medical research bodies in the world.",
@@ -2299,5 +2353,134 @@
 "extract": "In economics, inflation is an increase in the average price of goods and services in terms of money, though it originally referred to the increase of the money supply that can cause such a universal shift. This increase is measured using a price index, typically a consumer price index (CPI). When the general price level rises, each unit of currency buys fewer goods and services; consequently, inflation corresponds to a reduction in the purchasing power of money. The opposite of inflation is deflation, a decrease in the general price level of goods and services. The common measure of inflation is the inflation rate, the annualized percentage change in a general price index.",
 "title": "Inflation",
 "url": "https://en.wikipedia.org/wiki/Inflation"
+},
+"influenza-a-virus-subtype-h5n1": {
+"desc": "Subtype of influenza A virus",
+"extract": "Influenza A virus subtype H5N1 (A/H5N1) is a subtype of the influenza A virus that causes the disease avian influenza. It is enzootic in many bird populations, and also panzootic. A/H5N1 virus can also infect mammals that have been exposed to infected birds; in these cases, symptoms can be severe or fatal.",
+"title": "Influenza A virus subtype H5N1",
+"url": "https://en.wikipedia.org/wiki/Influenza_A_virus_subtype_H5N1"
+},
+"information-literacy": {
+"desc": "Academic discipline",
+"extract": "Information literacy is a set of abilities to recognize when and why information is needed, find and evaluate information, understand how it is produced and valued, and use it to create knowledge and engage ethically in learning communities.",
+"title": "Information literacy",
+"url": "https://en.wikipedia.org/wiki/Information_literacy"
+},
+"information-retrieval": {
+"desc": "Finding information for an information need",
+"extract": "In computing and information science, information retrieval (IR) is the task of identifying and retrieving information system resources that are relevant to an information need. The information need can be specified in the form of a search query. In the case of document retrieval, queries can be based on full-text or other content-based indexing. Information retrieval is the science of searching for information in a document, searching for documents themselves, and also searching for the metadata that describes data, and for databases of texts, images, or sounds. Cross-modal retrieval implies retrieval across modalities.",
+"title": "Information retrieval",
+"url": "https://en.wikipedia.org/wiki/Information_retrieval"
+},
+"informed-consent": {
+"desc": "Ethical principle",
+"extract": "Informed consent is an applied ethics principle that a person must have sufficient information and understanding before making decisions about accepting risk. Pertinent information may include risks and benefits of treatments, alternative treatments, the patient's role in treatment, and their right to refuse treatment. In most systems, healthcare providers have a legal and ethical responsibility to ensure that a patient's consent is informed. This principle applies more broadly than healthcare intervention, for example to conduct research, to disclose a person's medical information, or to participate in high risk sporting and recreational activities.",
+"title": "Informed consent",
+"url": "https://en.wikipedia.org/wiki/Informed_consent"
+},
+"infrastructure": {
+"desc": "Facilities and systems serving society",
+"extract": "Infrastructure is the set of facilities and systems that serve a country, city, or other area, and encompasses the services and facilities necessary for its economy, households and firms to function. Infrastructure is composed of public and private physical structures such as roads, railways, bridges, airports, public transit systems, tunnels, water supply, sewers, electrical grids, and telecommunications. In general, infrastructure has been defined as \"the physical components of interrelated systems providing commodities and services essential to enable, sustain, or enhance societal living conditions\" and maintain the surrounding environment.",
+"title": "Infrastructure",
+"url": "https://en.wikipedia.org/wiki/Infrastructure"
+},
+"insmed": {
+"missing": true
+},
+"institute-for-progress": {
+"desc": "American think tank",
+"extract": "The Institute for Progress, known simply as IFP, is a Washington, D.C.\u2013based non-partisan think tank that researches industrial, technological, and scientific progress. Founded in 2022, IFP seeks to bring ideas from progress studies to policymakers.",
+"title": "Institute for Progress",
+"url": "https://en.wikipedia.org/wiki/Institute_for_Progress"
+},
+"institutional-memory": {
+"desc": "Collective set of facts, concepts, experiences and knowledge held by a group of people",
+"extract": "Institutional memory is a collective set of facts, concepts, experiences and knowledge held by a group of people.",
+"title": "Institutional memory",
+"url": "https://en.wikipedia.org/wiki/Institutional_memory"
+},
+"intellexa": {
+"desc": "Spyware company",
+"extract": "Cytrox is a company established in 2017 that makes malware used for cyberattacks and covert surveillance. Its Predator spyware was used to target Egyptian politician Ayman Nour in 2021 and to spy on 92 phones belonging to businessmen, journalists, politicians, government ministers and their associates in Greece. In 2023, the U.S. Department of Commerce added the Cytrox companies Cytrox AD in North Macedonia, and Cytrox Holdings Zrt in Hungary to its Entity List and on 5 March 2024, the U.S. Department of Treasury imposed sanctions upon Cytrox AD of North Macedonia and the Intellexa Consortium, which is the parent firm of Cytrox AD, \"for trafficking in cyber exploits used to gain access to in",
+"title": "Cytrox",
+"url": "https://en.wikipedia.org/wiki/Cytrox"
+},
+"intensive-care-unit": {
+"desc": "Hospital ward that provides intensive care medicine",
+"extract": "An intensive care unit (ICU), also known as an intensive therapy unit or intensive treatment unit (ITU) or critical care unit (CCU), is a special department of a hospital or health care facility that provides intensive care medicine.",
+"title": "Intensive care unit",
+"url": "https://en.wikipedia.org/wiki/Intensive_care_unit"
+},
+"international-criminal-court": {
+"desc": "International tribunal organisation",
+"extract": "The International Criminal Court (ICC) is an intergovernmental organisation and international tribunal seated in The Hague, Netherlands. Established in 2002 under the multilateral Rome Statute, the ICC is the first and only permanent international court with jurisdiction to prosecute individuals for the international crimes of genocide, crimes against humanity, war crimes, and the crime of aggression. The ICC is intended to complement, not replace, national judicial systems; it can exercise its jurisdiction only when national courts are unwilling or unable to prosecute criminals. It is distinct from the International Court of Justice, an organ of the United Nations that hears disputes betwee",
+"title": "International Criminal Court",
+"url": "https://en.wikipedia.org/wiki/International_Criminal_Court"
+},
+"international-monetary-fund": {
+"desc": "Financial institution and UN specialized agency",
+"extract": "The International Monetary Fund (IMF) is an international financial institution and a specialized agency of the United Nations, headquartered in Washington, D.C. It consists of 191 member countries, and its stated mission is \"working to foster global monetary cooperation, secure financial stability, facilitate international trade, promote high employment and sustainable economic growth, and reduce poverty around the world\". The IMF acts as a lender of last resort to its members experiencing actual or potential balance of payments crises.",
+"title": "International Monetary Fund",
+"url": "https://en.wikipedia.org/wiki/International_Monetary_Fund"
+},
+"international-relations": {
+"desc": "Study of relationships between states",
+"extract": "International relations is an academic discipline. In a broader sense, the study of IR, in addition to multilateral relations, concerns all activities among states\u2014such as war, diplomacy, trade, and foreign policy\u2014as well as relations with and among other international actors, such as intergovernmental organizations (IGOs), international nongovernmental organizations (INGOs), international legal bodies, and multinational corporations (MNCs).",
+"title": "International relations",
+"url": "https://en.wikipedia.org/wiki/International_relations"
+},
+"international-student": {
+"desc": "Foreigner temporarily relocated for tertiary study",
+"extract": "\nInternational students or exchange students, also known as foreign students, are students who undertake all or part of their secondary or tertiary education in a country other than their own.",
+"title": "International student",
+"url": "https://en.wikipedia.org/wiki/International_student"
+},
+"international-union-for-conservation-of-nature": {
+"desc": "Swiss-based international organization",
+"extract": "The International Union for Conservation of Nature (IUCN) is an international organization working in the field of nature conservation and sustainable use of natural resources. Founded in 1948, IUCN has become the global authority on the status of the natural world and the measures needed to safeguard it. It is involved in data gathering and analysis, research, field projects, advocacy, and education. IUCN's mission is to \"influence, encourage and assist societies throughout the world to conserve nature and to ensure that any use of natural resources is equitable and ecologically sustainable\".",
+"title": "International Union for Conservation of Nature",
+"url": "https://en.wikipedia.org/wiki/International_Union_for_Conservation_of_Nature"
+},
+"investigative-journalism": {
+"desc": "Form of journalism in which reporters deeply investigate a single topic",
+"extract": "Investigative journalism is a genre of journalism in which reporters deeply investigate a single or few topics of interest, such as hidden problems and truths, serious crimes, education, racial injustice, corruption and abuse of power, social welfare, and corporate wrongdoing. An investigative journalist may spend months or years researching and preparing a report. Practitioners sometimes use the terms \"watchdog reporting\" or \"accountability reporting\".",
+"title": "Investigative journalism",
+"url": "https://en.wikipedia.org/wiki/Investigative_journalism"
+},
+"iran": {
+"desc": "Country in West Asia",
+"extract": "Iran, officially the Islamic Republic of Iran, and historically known as Persia, is a country in West Asia. It borders Iraq to the west; Turkey, Azerbaijan, and Armenia to the northwest; the Caspian Sea to the north, Turkmenistan to the northeast; Afghanistan to the east; Pakistan to the southeast; and the Gulf of Oman and the Persian Gulf to the south. With a population of over 92 million, Iran ranks 17th globally in both geographic size and population. It is divided into five regions with 31 provinces. Tehran is the nation's capital and largest city and serves as its primary economic center.",
+"title": "Iran",
+"url": "https://en.wikipedia.org/wiki/Iran"
+},
+"iran-saudi-arabia-proxy-conflict": {
+"desc": "Indirect conflict between Iran and Saudi Arabia",
+"extract": "Iran and Saudi Arabia are engaged in a proxy war over influence in the Middle East and other regions of the Muslim world. The two countries have provided varying degrees of support to opposing sides in nearby conflicts, including the civil wars in Syria and Yemen; and disputes in Bahrain, Lebanon, Qatar, and Iraq. The struggle also extends to disputes or broader competition in other countries globally including in West, North, and East Africa; South, and Central Asia; the Balkans, and the Caucasus.",
+"title": "Iran\u2013Saudi Arabia proxy war",
+"url": "https://en.wikipedia.org/wiki/Iran%E2%80%93Saudi_Arabia_proxy_war"
+},
+"islamic-revolutionary-guard-corps": {
+"desc": "Military organization in Iran",
+"extract": "The Islamic Revolutionary Guard Corps (IRGC), also known as Sepah, Pasdaran, and Iranian Revolutionary Guards, is a multi-service military force of Iran and one of Iran's two military forces, the other being the Islamic Republic of Iran Army. It consists of five service branches: Ground Forces, Aerospace Force, Navy, Quds Force, and Basij. It is led by a commander-in-chief, who is appointed by and reports to the supreme leader of Iran.",
+"title": "Islamic Revolutionary Guard Corps",
+"url": "https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps"
+},
+"israel": {
+"desc": "Country in West Asia",
+"extract": "Israel, officially the State of Israel, is a country in the Southern Levant region of West Asia. It is bordered by Lebanon to the north, Syria to the northeast, Jordan to the east, and Egypt to the southwest. Israel's western coast lies on the Mediterranean Sea, its southern tip reaches the Red Sea, and to the east is Earth's lowest point near the Dead Sea. Jerusalem is the government seat and proclaimed capital, while Tel Aviv is Israel's largest urban area and economic centre.",
+"title": "Israel",
+"url": "https://en.wikipedia.org/wiki/Israel"
+},
+"israel-palestine-conflict": {
+"desc": "Ongoing military and political conflict in West Asia",
+"extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.",
+"title": "Israeli\u2013Palestinian conflict",
+"url": "https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict"
+},
+"israeli-palestinian-conflict": {
+"desc": "Ongoing military and political conflict in West Asia",
+"extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.",
+"title": "Israeli\u2013Palestinian conflict",
+"url": "https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict"
 }
 }
