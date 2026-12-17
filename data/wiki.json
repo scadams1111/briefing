@@ -296,6 +296,12 @@
 "title": "Neural network (machine learning)",
 "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
 },
+"arvind-narayanan": {
+"desc": "American computer scientist and professor",
+"extract": "Arvind Narayanan is an American computer scientist and a professor at Princeton University. Narayanan is recognized for his research in machine learning, the societal impacts of technologies such as artificial intelligence and algorithms on social media, the de-anonymization of data, as well as his criticism of hype regarding generative AI. He is currently the director of Princeton's Center for Information Technology Policy.",
+"title": "Arvind Narayanan",
+"url": "https://en.wikipedia.org/wiki/Arvind_Narayanan"
+},
 "association-of-american-medical-colleges": {
 "desc": "Nonprofit organization",
 "extract": "The Association of American Medical Colleges (AAMC) is a 501(c)(3) nonprofit organization based in Washington, D.C. that was established in June 1876. It represents medical schools, teaching hospitals, and academic and scientific societies, while providing services to its member institutions that include data from medical, education, and health studies, as well as consulting. The AAMC administers the Medical College Admission Test and operates the American Medical College Application Service and the Electronic Residency Application Service. Along with the American Medical Association (AMA), the AAMC co-sponsors the Liaison Committee on Medical Education (LCME), the accrediting body for all U",
@@ -307,6 +313,12 @@
 "extract": "The Association of Southeast Asian Nations is an intergovernmental forum of all 11 states in Southeast Asia. ASEAN primarily focuses on Southeast Asian economic development, peaceful coexistence and adherence to international norms. ASEAN operates on the principle of consensus and respecting national sovereignty, meaning that ASEAN as a whole cannot force another member state to change its domestic laws.",
 "title": "ASEAN",
 "url": "https://en.wikipedia.org/wiki/ASEAN"
+},
+"asteroid": {
+"desc": "Minor planet found within the inner Solar System",
+"extract": "An asteroid is a minor planet that orbits within the inner Solar System or is co-orbital with a planet. These objects are larger than a meteoroid and are neither a planet nor an identified comet. Asteroids are rocky, metallic, or icy bodies with no atmosphere, and are broadly classified into C-type (carbonaceous), M-type (metallic), or S-type (silicaceous). The size and shape of asteroids vary significantly, ranging from small rubble piles under a kilometer across to Ceres, a dwarf planet almost 1000\u00a0km in diameter. A body is classified as a comet, not an asteroid, if it shows a coma (tail) when warmed by solar radiation, although recent observations suggest a continuum between these types o",
+"title": "Asteroid",
+"url": "https://en.wikipedia.org/wiki/Asteroid"
 },
 "astrometry": {
 "desc": "Branch of astronomy involving positioning and movements of celestial bodies",
@@ -545,6 +557,12 @@
 "title": "Blindsight",
 "url": "https://en.wikipedia.org/wiki/Blindsight"
 },
+"blue-cross-blue-shield-association": {
+"desc": "Federation of 36 separate United States health insurance organizations and companies",
+"extract": "Blue Cross Blue Shield Association, also known as BCBS, BCBSA, or The Blues, is a United States\u2013based federation with 33 independent and locally operated BCBSA companies that provide health insurance to more than 115 million people in the U.S. as of 2022.",
+"title": "Blue Cross Blue Shield Association",
+"url": "https://en.wikipedia.org/wiki/Blue_Cross_Blue_Shield_Association"
+},
 "board-of-governors-of-the-federal-reserve-system": {
 "desc": "Governing body of the U.S. Federal Reserve System",
 "extract": "The Board of Governors of the Federal Reserve System, commonly known as the Federal Reserve Board, is the main governing body of the Federal Reserve System of the United States. It oversees the Federal Reserve Banks and the implementation of the monetary policy of the United States.",
@@ -562,6 +580,9 @@
 "extract": "The Boltzmann brain thought experiment suggests that it is more plausible for a brain to spontaneously form, complete with a memory of having existed in our universe, than for the entire universe to come about in the manner cosmologists think it did. Physicists use the Boltzmann brain thought experiment as a reductio ad absurdum argument for evaluating competing scientific theories.",
 "title": "Boltzmann brain",
 "url": "https://en.wikipedia.org/wiki/Boltzmann_brain"
+},
+"bonnie-lu-nettles": {
+"missing": true
 },
 "boolean-satisfiability-problem": {
 "desc": "Problem of determining if a Boolean formula could be made true",
@@ -652,6 +673,12 @@
 "extract": "Cadillac Desert: The American West and Its Disappearing Water  is a 1986 American history book by Marc Reisner about land development and water policy in the western United States. The book largely focuses on the history of two federal agencies, the Bureau of Reclamation and the U.S. Army Corps of Engineers, and their struggles to remake the American West in ways to satisfy national settlement and energy generation goals. The book concludes that the development-driven policies, formed when settling the West was the country's main concern, have had serious long-term negative effects on the environment and water quantity.",
 "title": "Cadillac Desert",
 "url": "https://en.wikipedia.org/wiki/Cadillac_Desert"
+},
+"caine-prize-for-african-writing": {
+"desc": "Annual award for best original short story by an African writer",
+"extract": "The Caine Prize for African Writing is an annual literary award for the best short story by an African writer, whether in Africa or elsewhere, published in the English language. Founded in the United Kingdom in 2000, the \u00a310,000 prize was named in memory of businessman and philanthropist Sir Michael Harris Caine, former chairman of Booker Group and of the Booker Prize management committee. The Caine Prize is sometimes referred to as the \"African Booker\". The Chair of the Board is Ellah Wakatama, appointed in 2019.",
+"title": "Caine Prize",
+"url": "https://en.wikipedia.org/wiki/Caine_Prize"
 },
 "camera-lens": {
 "desc": "Optical device used with a camera to create images",
@@ -860,6 +887,12 @@
 "title": "Codeine",
 "url": "https://en.wikipedia.org/wiki/Codeine"
 },
+"cognitive-dissonance": {
+"desc": "Mental phenomenon of holding contradictory beliefs",
+"extract": "In the field of psychology, cognitive dissonance is described as a mental phenomenon in which people unknowingly or subconsciously hold fundamentally conflicting cognitions. Being confronted by situations that create this dissonance or highlight these inconsistencies motivates change in their cognitions or actions to reduce this dissonance, maybe by changing a belief, by explaining something away, or by taking actions that reduce perceived inconsistency.",
+"title": "Cognitive dissonance",
+"url": "https://en.wikipedia.org/wiki/Cognitive_dissonance"
+},
 "cognitive-psychology": {
 "desc": "Subdiscipline of psychology",
 "extract": "Cognitive psychology is the scientific study of human mental processes such as attention, language use, memory, perception, problem solving, creativity, and reasoning. It deals with the perception of information, understanding, thoughts, and formulation and production of answers. Cognitive psychology originated in the 1960s in a break from behaviorism, which held from the 1920s to 1950s that unobservable mental processes were outside the realm of empirical science. This break came as researchers in linguistics, cybernetics, and applied psychology used models of mental processing to explain human behavior. Work derived from cognitive psychology was integrated into other branches of psychology",
@@ -979,6 +1012,12 @@
 "extract": "Consciousness is being aware of something internal to one's self, or of states or objects in one's external environment. It has been the topic of extensive explanations, analyses, and debate among philosophers, scientists, and theologians for millennia. There is no consensus on what exactly needs to be studied, or whether consciousness can be considered a scientific concept. In some explanations it is synonymous with mind, while in others it is considered an aspect of it.",
 "title": "Consciousness",
 "url": "https://en.wikipedia.org/wiki/Consciousness"
+},
+"conservation-biology": {
+"desc": "Study of threats to biological diversity",
+"extract": "Conservation biology is the study of the conservation of nature and of Earth's biodiversity with the aim of protecting species, their habitats, and ecosystems from excessive rates of extinction and the erosion of biotic interactions. It is an interdisciplinary subject drawing on natural and social sciences, and the practice of natural resource management.",
+"title": "Conservation biology",
+"url": "https://en.wikipedia.org/wiki/Conservation_biology"
 },
 "conservatism-in-the-united-states": {
 "desc": "",
@@ -1181,6 +1220,12 @@
 "title": "Dark-sky preserve",
 "url": "https://en.wikipedia.org/wiki/Dark-sky_preserve"
 },
+"daron-acemoglu": {
+"desc": "Turkish-American economist (born 1967)",
+"extract": "Kamer Daron Acemo\u011flu is a Turkish-American economist who has been at the Massachusetts Institute of Technology since 1993, where he is currently the Elizabeth and James Killian Professor of Economics. He was named an Institute Professor at MIT in 2019. His primary research fields include political economy, development economics, and labor economics. He received the John Bates Clark Medal in 2005, and the Nobel Memorial Prize in Economic Sciences in 2024.",
+"title": "Daron Acemoglu",
+"url": "https://en.wikipedia.org/wiki/Daron_Acemoglu"
+},
 "data-center": {
 "desc": "Facility used to house computer servers",
 "extract": "A data center is a facility dedicated to housing computer equipment for the storage, manipulation, and transmission of digital information. It typically includes computer servers, data storage devices, networking and telecommunication equipment, electricity distribution, cooling systems, and security measures.",
@@ -1358,6 +1403,12 @@
 "title": "Donanemab",
 "url": "https://en.wikipedia.org/wiki/Donanemab"
 },
+"double-asteroid-redirection-test": {
+"desc": "2021 NASA planetary defense mission",
+"extract": "The Double Asteroid Redirection Test (DART) was a NASA space mission to test a method of planetary defense against near-Earth objects (NEOs). It was designed to assess how much a spacecraft impact can deflect an asteroid by hitting it head-on. The target asteroid, Dimorphos, is a 525 feet (160\u00a0m) wide moonlet of the asteroid Didymos; neither asteroid poses an impact threat to Earth, but their joint characteristics made them an ideal target.",
+"title": "Double Asteroid Redirection Test",
+"url": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"
+},
 "down-syndrome": {
 "desc": "Genetic disorder",
 "extract": "Down syndrome or Down's syndrome, also known as trisomy 21, is a genetic disorder caused by the presence of all or part of a third copy of chromosome 21. It is usually associated with developmental delays, mild to moderate intellectual disability, and characteristic physical features.",
@@ -1487,6 +1538,12 @@
 "title": "Ecosystem",
 "url": "https://en.wikipedia.org/wiki/Ecosystem"
 },
+"ecotourism": {
+"desc": "Touring natural habitats while minimizing environmental impact",
+"extract": "Ecotourism is a form of nature-oriented tourism intended to contribute to the conservation of the natural environment, generally defined as being minimally impactful, and contributing to both conservation and environmental education. The definition sometimes also includes being financially beneficial to the host community or making conservation financially possible. There is no single agreed definition of ecotourism. Different definitions place different emphasis on protecting nature, supporting local communities and distinguishing ecotourism from other forms of nature-based tourism. The term is also used more widely by many organizations offering nature tourism, which do not focus on being ",
+"title": "Ecotourism",
+"url": "https://en.wikipedia.org/wiki/Ecotourism"
+},
 "ectopic-pregnancy": {
 "desc": "Attachment of an embryo outside the uterus",
 "extract": "\n\t\nEctopic pregnancy is a complication of pregnancy in which the embryo attaches outside the uterus. This complication has also been referred to as an extrauterine pregnancy. Signs and symptoms classically include abdominal pain and vaginal bleeding, but fewer than 50 percent of affected women have both of these symptoms. The pain may be described as sharp, dull, or crampy. Pain may also spread to the shoulder if bleeding into the abdomen has occurred. Severe bleeding may result in a fast heart rate, fainting, or shock. With very rare exceptions, the fetus is unable to survive, and the risk of maternal death is high.",
@@ -1546,6 +1603,12 @@
 "extract": "Electronic Arts Inc. (EA) is an American video game company headquartered in Redwood City, California, United States. Founded in May 1982 by former Apple employee Trip Hawkins, the company was a pioneer of the early home computer game industry and promoted the designers and programmers responsible for its games as \"software artists\". EA published numerous games and some productivity software for personal computers, all of which were developed by external individuals or groups until 1987's Skate or Die! The company shifted toward internal game studios, often through acquisitions, such as Distinctive Software becoming EA Canada in 1991.",
 "title": "Electronic Arts",
 "url": "https://en.wikipedia.org/wiki/Electronic_Arts"
+},
+"elevance-health": {
+"desc": "American healthcare company",
+"extract": "Elevance Health, Inc. is an American health insurance company. Prior to June 2022, Elevance Health was named Anthem, Inc. The company is the world's seventh largest healthcare company based on revenue. Its services include medical, pharmaceutical, dental, behavioral health, long-term care, and disability plans through affiliated companies such as Anthem Blue Cross and Blue Shield, Anthem Blue Cross in California, Wellpoint, and Carelon. It is the largest for-profit managed health care company in the Blue Cross Blue Shield Association. As of 2022, the company had 46.8 million members within its affiliated companies' health plans.",
+"title": "Elevance Health",
+"url": "https://en.wikipedia.org/wiki/Elevance_Health"
 },
 "eli-lilly-and-company": {
 "desc": "American pharmaceutical company",
@@ -1792,6 +1855,12 @@
 "extract": "The United States government uses fiscal policy to manage its federal budget and advance the American economy. It is primarily carried out through a combination of taxation and public spending. American fiscal policy is characterized by structural deficit spending, rising national debt, and the dominance of entitlement programs.",
 "title": "Fiscal policy of the United States",
 "url": "https://en.wikipedia.org/wiki/Fiscal_policy_of_the_United_States"
+},
+"florida": {
+"desc": "U.S. state",
+"extract": "Florida is a state in the Southeastern and South Atlantic\nregions of the United States. It borders the Gulf of Mexico to the west, Alabama to the northwest, Georgia to the north, the Atlantic Ocean to the east, the Straits of Florida to the south, and The Bahamas to the southeast. About two-thirds of Florida occupies a peninsula between the Gulf of Mexico and the Atlantic Ocean. It has the longest coastline in the contiguous United States, spanning approximately 1,350 miles (2,170\u00a0km), not including its many barrier islands. It is the only state that borders both the Gulf of Mexico and the Atlantic Ocean. With a population of over 23 million, it is the third-most populous state in the United",
+"title": "Florida",
+"url": "https://en.wikipedia.org/wiki/Florida"
 },
 "florida-highway-patrol": {
 "desc": "Law enforcement agency in Florida, United States",
@@ -2156,17 +2225,41 @@
 "title": "Healthcare in the United States",
 "url": "https://en.wikipedia.org/wiki/Healthcare_in_the_United_States"
 },
+"health-care-reform-in-the-united-states": {
+"desc": "",
+"extract": "Healthcare reform in the United States is the comprehensive change in the law and conduct of the healthcare system in the United States. Reforms have often been proposed but have rarely been accomplished. In 2010, landmark reform was passed through two federal statutes: the Affordable Care Act (ACA), signed March 23, 2010, and the Health Care and Education Reconciliation Act of 2010, which amended the ACA and became law on March 30, 2010.",
+"title": "Healthcare reform in the United States",
+"url": "https://en.wikipedia.org/wiki/Healthcare_reform_in_the_United_States"
+},
 "health-care-workers": {
 "desc": "Individual who provides medical treatments and health advice",
 "extract": "A health professional, healthcare professional (HCP), or healthcare worker is a provider of health care treatment and advice based on formal training and experience. The field includes those who work as a nurse, physician, perfusionist, physician assistant, registered dietitian, emergency medical technicians and paramedics, veterinarian, veterinary technician, optometrist, pharmacist, pharmacy technician, medical assistant, physical therapist (physiotherapist), occupational therapist, dentist, midwife, psychologist, audiologist, or healthcare scientist, or who perform services in allied health professions. Experts in public health and community health are also health professionals.",
 "title": "Health professional",
 "url": "https://en.wikipedia.org/wiki/Health_professional"
 },
+"health-economics": {
+"desc": "Branch of economics",
+"extract": "Health economics is a branch of economics concerned with issues related to efficiency, effectiveness, value and behavior in the production and consumption of health and healthcare. Health economics is important in determining how to improve health outcomes and lifestyle patterns through interactions between individuals, healthcare providers and clinical settings. Health economists study the functioning of healthcare systems and health-affecting behaviors such as smoking, diabetes, and obesity.",
+"title": "Health economics",
+"url": "https://en.wikipedia.org/wiki/Health_economics"
+},
 "health-equity": {
 "desc": "Social equity in health",
 "extract": "Health equity is social equity in health. Disparities in health outcomes can be related to differences in access to social determinants of health, specifically from wealth, power and prestige. Individuals who have consistently been deprived of these three determinants are significantly disadvantaged from health inequities, and face worse health outcomes than those who are able to access certain resources. This is especially important in areas with increased diversity across social, ethnic, and racial groups, as underrepresentation in healthcare systems is a global issue. In order to achieve health equity, resources must be allocated based on an individual need-based principle.",
 "title": "Health equity",
 "url": "https://en.wikipedia.org/wiki/Health_equity"
+},
+"health-insurance": {
+"desc": "Insurance covering health-related expenses",
+"extract": "Health insurance or medical insurance is a type of insurance that covers the whole or a part of the risk of a person incurring medical expenses. As with other types of insurance, risk is shared among many individuals. By estimating the overall risk of health risk and health system expenses over the risk pool, an insurer can develop a routine finance structure, such as a monthly premium or payroll tax, to provide the money to pay for the health care benefits specified in the insurance agreement. The benefit is administered by a central organization, such as a government agency, private business, or not-for-profit entity.",
+"title": "Health insurance",
+"url": "https://en.wikipedia.org/wiki/Health_insurance"
+},
+"heaven-s-gate-religious-group": {
+"desc": "American UFO religion (1974\u20131997)",
+"extract": "Heaven's Gate was an American new religious movement primarily known for the mass suicide of its members in 1997. Often described as a cult, it was founded in 1974 and led by Marshall Applewhite (1931\u20131997) and Bonnie Nettles (1927\u20131985), known within the movement as Do and Ti, respectively. Nettles and Applewhite first met in 1972 and went on a journey of spiritual discovery, identifying themselves as the two witnesses of the Book of Revelation, attracting a following of several hundred people in the mid-1970s. In 1976, a core group of a few dozen members stopped recruiting and instituted a monastic lifestyle.",
+"title": "Heaven's Gate (religious group)",
+"url": "https://en.wikipedia.org/wiki/Heaven's_Gate_(religious_group)"
 },
 "henry-kissinger": {
 "desc": "American diplomat and politician (1923\u20132023)",
@@ -2371,6 +2464,12 @@
 "extract": "In computing and information science, information retrieval (IR) is the task of identifying and retrieving information system resources that are relevant to an information need. The information need can be specified in the form of a search query. In the case of document retrieval, queries can be based on full-text or other content-based indexing. Information retrieval is the science of searching for information in a document, searching for documents themselves, and also searching for the metadata that describes data, and for databases of texts, images, or sounds. Cross-modal retrieval implies retrieval across modalities.",
 "title": "Information retrieval",
 "url": "https://en.wikipedia.org/wiki/Information_retrieval"
+},
+"information-security": {
+"desc": "Protecting information by mitigating risk",
+"extract": "Information security (infosec) is the practice of protecting information by mitigating information risks. It is part of information risk management. It typically involves preventing or reducing the probability of unauthorized or inappropriate access to data or the unlawful use, disclosure, disruption, deletion, corruption, modification, inspection, recording, or devaluation of information. It also involves actions intended to reduce the adverse impacts of such incidents. Protected information may take any form, e.g., electronic or physical, tangible, or intangible. Information security's primary focus is the balanced protection of data confidentiality, integrity, and availability while maint",
+"title": "Information security",
+"url": "https://en.wikipedia.org/wiki/Information_security"
 },
 "informed-consent": {
 "desc": "Ethical principle",
