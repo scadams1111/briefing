@@ -302,6 +302,12 @@
 "title": "Arvind Narayanan",
 "url": "https://en.wikipedia.org/wiki/Arvind_Narayanan"
 },
+"asp-net": {
+"desc": "Open-source web application framework",
+"extract": "ASP.NET is a server-side web-application framework designed for web development to produce dynamic web pages. It was developed by Microsoft to allow programmers to build dynamic web sites, applications and services. The name stands for Active Server Pages Network Enabled Technologies.",
+"title": "ASP.NET",
+"url": "https://en.wikipedia.org/wiki/ASP.NET"
+},
 "association-of-american-medical-colleges": {
 "desc": "Nonprofit organization",
 "extract": "The Association of American Medical Colleges (AAMC) is a 501(c)(3) nonprofit organization based in Washington, D.C. that was established in June 1876. It represents medical schools, teaching hospitals, and academic and scientific societies, while providing services to its member institutions that include data from medical, education, and health studies, as well as consulting. The AAMC administers the Medical College Admission Test and operates the American Medical College Application Service and the Electronic Residency Application Service. Along with the American Medical Association (AMA), the AAMC co-sponsors the Liaison Committee on Medical Education (LCME), the accrediting body for all U",
@@ -469,6 +475,12 @@
 "extract": "The Belt and Road Initiative, also known as One Belt One Road and sometimes called the New Silk Road, is a global infrastructure and economic development strategy pursued by the government of China since 2013. It includes projects in more than 150 countries spanning ports, railways, highways, power stations, aviation, and telecommunications.",
 "title": "Belt and Road Initiative",
 "url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative"
+},
+"benchmarking": {
+"desc": "Comparing business metrics in an industry",
+"extract": "Benchmarking is the practice of comparing business processes and performance metrics to industry bests and best practices from other companies. Dimensions typically measured are quality, time and cost.",
+"title": "Benchmarking",
+"url": "https://en.wikipedia.org/wiki/Benchmarking"
 },
 "benjamin-netanyahu": {
 "desc": "Prime Minister of Israel (1996\u20131999; 2009\u20132021; 2022\u2013present)",
@@ -1196,6 +1208,9 @@
 "title": "Daniel Kahneman",
 "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
 },
+"daniel-rockmore": {
+"missing": true
+},
 "dario-amodei": {
 "desc": "American businessman (born 1983)",
 "extract": "Dario Gabriele Amodei is an American artificial intelligence (AI) entrepreneur and researcher, who is the co-founder and CEO of Anthropic, the company behind the large language model series Claude. At over US$1.5 trillion as of November 2026, Anthropic is one of the most valuable AI pure play companies, rivaled by OpenAI. As of November 2026, Bloomberg Billionaires Index estimates his net worth to be $21.6 billion.",
@@ -1682,6 +1697,12 @@
 "title": "Ernst Mach",
 "url": "https://en.wikipedia.org/wiki/Ernst_Mach"
 },
+"esp32": {
+"desc": "Low-cost, low-power SoC microcontrollers with Bluetooth and Wi-Fi",
+"extract": "ESP32 is a family of low-cost, energy-efficient microcontrollers that support both Wi-Fi and Bluetooth. These chips feature several processing options, including the Tensilica Xtensa LX6 microprocessor available in dual-core and single-core variants, the Xtensa LX7 dual-core processor, or a RISC-V microprocessor. The ESP32 incorporates components for wireless data communication such as built-in antenna switches, an RF balun, power amplifiers, low-noise receivers, filters, and power-management modules.",
+"title": "ESP32",
+"url": "https://en.wikipedia.org/wiki/ESP32"
+},
 "espionage": {
 "desc": "Clandestine acquisition of confidential information",
 "extract": "Espionage, spying, or intelligence gathering, as a subfield of the intelligence field, is the act of obtaining secret, confidential, or in some way valuable information. Such information is also referred to as intelligence. A professional trained in conducting intelligence operations by their government may be employed as an intelligence officer. Espionage may be conducted in a foreign country, domestically or remotely. The practice is clandestine, as it is by definition unwelcome. In some circumstances, it may be a legal tool of law enforcement and in others, it may be illegal and punishable by law.",
@@ -1711,6 +1732,12 @@
 "extract": "The European Union (EU) is a political and economic union of 27 member states that are located primarily in Europe. A supranational union with a total area of 4,233,255\u00a0km2 (1,634,469\u00a0sq\u00a0mi) and an estimated population of just under 452\u00a0million as of 2026, its member states generated a nominal gross domestic product (GDP) of around \u20ac18.802 trillion in 2025, accounting for approximately one sixth of global economic output. The EU is often described as a sui generis political entity combining characteristics of both a federation and a confederation.",
 "title": "European Union",
 "url": "https://en.wikipedia.org/wiki/European_Union"
+},
+"evaluation": {
+"desc": "Characterizing and appraising something",
+"extract": "In common usage, evaluation is a systematic determination and assessment of a subject's merit and worth, using criteria governed by a set of standards. It can assist an organization, program, design, project or any other intervention or initiative to assess any aim, realizable concept/proposal, or any alternative, to help in decision-making; or to generate the degree of achievement or value in regard to the aim and objectives and results of any such action that has been completed.",
+"title": "Evaluation",
+"url": "https://en.wikipedia.org/wiki/Evaluation"
 },
 "evan-gershkovich": {
 "desc": "American journalist (born 1991)",
@@ -1801,6 +1828,12 @@
 "extract": "The Federal Bureau of Investigation (FBI) is the domestic intelligence and security service of the United States and its principal federal law enforcement agency. An agency of the United States Department of Justice, the FBI is a member of the U.S. Intelligence Community and reports to both the attorney general and the director of national intelligence. A leading American counterterrorism, counterintelligence, and criminal investigative organization, the FBI has jurisdiction over violations of more than 200 categories of federal crimes. The FBI maintains a list of its top 10 most wanted fugitives.",
 "title": "Federal Bureau of Investigation",
 "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation"
+},
+"federal-bureau-of-prisons": {
+"desc": "U.S. federal law enforcement agency",
+"extract": "The Federal Bureau of Prisons (FBOP) is a federal law enforcement agency of the United States Department of Justice that is responsible for all federal prisons in the country and provides for the care, custody, and control of federal prisoners.",
+"title": "Federal Bureau of Prisons",
+"url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Prisons"
 },
 "federal-reserve": {
 "desc": "Central banking system of the US",
@@ -2261,6 +2294,12 @@
 "title": "Heaven's Gate (religious group)",
 "url": "https://en.wikipedia.org/wiki/Heaven's_Gate_(religious_group)"
 },
+"henri-poincar": {
+"desc": "French mathematician, physicist and engineer (1854\u20131912)",
+"extract": "Jules Henri Poincar\u00e9 was a French mathematician, theoretical physicist, engineer, and philosopher of science. He is often described as a polymath, and in mathematics as \"The Last Universalist\", since he excelled in all fields of the discipline as it existed during his lifetime. He has further been called \"the Gauss of modern mathematics\". Due to his success in science, along with his influence in philosophy, he has also been called \"the philosopher par excellence of modern science\".",
+"title": "Henri Poincar\u00e9",
+"url": "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9"
+},
 "henry-kissinger": {
 "desc": "American diplomat and politician (1923\u20132023)",
 "extract": "Henry Alfred Kissinger was an American diplomat, political scientist, and politician. A member of the Republican Party, he served as the 7th national security advisor from 1969 to 1975 and as the 56th United States secretary of state from 1973 to 1977, serving under presidents Richard Nixon and Gerald Ford.",
@@ -2570,16 +2609,76 @@
 "title": "Israel",
 "url": "https://en.wikipedia.org/wiki/Israel"
 },
+"israel-hamas-war": {
+"desc": "Ongoing armed conflict in the Middle East",
+"extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli\u2013Palestinian and Gaza\u2013Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage. Since the start of the Israeli offensive that followed, over 74,000 Palestinians in Gaza have been killed; several studies in The Lancet indicate this figure is likely a significant undercount. Many scholarly sources and international organizations\u2014including UN bodies, NGOs, and the International Association of Genocide Scholars\u2014have concluded that Israel's actions in Gaz",
+"title": "Gaza war",
+"url": "https://en.wikipedia.org/wiki/Gaza_war"
+},
 "israel-palestine-conflict": {
 "desc": "Ongoing military and political conflict in West Asia",
 "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.",
 "title": "Israeli\u2013Palestinian conflict",
 "url": "https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict"
 },
+"israel-united-states-relations": {
+"desc": "Bilateral relations",
+"extract": "Since the 1960s, the relationship between Israel and the United States has grown into a close alliance in economic, strategic and military aspects. The U.S.\u00a0has provided strong support for Israel; it has played a key role in the promotion of good relations between Israel and its neighboring Arab states. In turn, Israel provides a strategic American foothold in the region as well as intelligence and advanced technological partnerships. Relations with Israel are an important factor in the United States foreign policy in the Middle East.",
+"title": "Israel\u2013United States relations",
+"url": "https://en.wikipedia.org/wiki/Israel%E2%80%93United_States_relations"
+},
 "israeli-palestinian-conflict": {
 "desc": "Ongoing military and political conflict in West Asia",
 "extract": "Israelis and the Palestinians are engaged in an ongoing military and political conflict about land and self-determination within the former territory of Mandatory Palestine. Key aspects of the conflict have included Palestinian refugees, the Israeli occupation of the West Bank and Gaza Strip, the status of Jerusalem, Israeli settlements, borders, security, water rights, the permit regime in the West Bank and in the Gaza Strip, Palestinian freedom of movement, and the Palestinian right of return.",
 "title": "Israeli\u2013Palestinian conflict",
 "url": "https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict"
+},
+"italy": {
+"desc": "Country in Southern and Western Europe",
+"extract": "Italy, officially the Italian Republic, is a country in Southern and Western Europe. It consists of a peninsula, which extends into the Mediterranean Sea, with the Alps on its northern land border, as well as nearly 800 islands, notably Sicily and Sardinia. Italy shares land borders with France to the west; Switzerland and Austria to the north; Slovenia to the east; and the two enclaves of Vatican City and San Marino. It is the tenth-largest country in Europe by area, covering 301,340\u00a0km2 (116,350\u00a0sq\u00a0mi), and the third-most populous member state of the European Union (EU), with nearly 59 million inhabitants. Rome is the capital of Italy; other major cities include Milan, Naples, Turin, Paler",
+"title": "Italy",
+"url": "https://en.wikipedia.org/wiki/Italy"
+},
+"ivonescimab": {
+"desc": "Monoclonal antibody",
+"extract": "Ivonescimab is a humanized bispecific monoclonal antibody currently being trialed for use against non-small-cell lung cancer. Developed by Akeso, it has been approved in China for the treatment of epidermal growth factor receptor-mutated locally advanced or metastatic non-squamous NSCLC in patients who have progressed past tyrosine kinase inhibitor therapy, and is undergoing clinical trials elsewhere.",
+"title": "Ivonescimab",
+"url": "https://en.wikipedia.org/wiki/Ivonescimab"
+},
+"j-d-vance": {
+"desc": "Vice President of the United States since 2025",
+"extract": "James David Vance is an American politician, author, venture capitalist, and Marine Corps veteran serving as the 50th vice president of the United States. A member of the Republican Party, he represented the state of Ohio in the United States Senate from 2023 to 2025.",
+"title": "JD Vance",
+"url": "https://en.wikipedia.org/wiki/JD_Vance"
+},
+"jama-pediatrics": {
+"desc": "Academic journal",
+"extract": "JAMA Pediatrics is a monthly peer-reviewed medical journal published by the American Medical Association. It covers all aspects of pediatrics. The journal was established in 1911 as the American Journal of Diseases of Children and renamed in 1994 to Archives of Pediatrics & Adolescent Medicine, before obtaining its current title in 2013.",
+"title": "JAMA Pediatrics",
+"url": "https://en.wikipedia.org/wiki/JAMA_Pediatrics"
+},
+"japan": {
+"desc": "Country in East Asia",
+"extract": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south. The Japanese archipelago consists of four major islands alongside over 14,000 smaller islands. Japan is divided into 47 administrative prefectures and eight traditional regions. Around 75% of its terrain is mountainous and heavily forested, concentrating its agriculture and highly urbanized population along its eastern coastal plains. With a population of almost 123\u00a0million as of 2026, it is the world's 11th most populous country. Tokyo is the country's capital",
+"title": "Japan",
+"url": "https://en.wikipedia.org/wiki/Japan"
+},
+"jared-kushner": {
+"desc": "American businessman (born 1981)",
+"extract": "Jared Corey Kushner is an American businessman, investor, government official, diplomat and politician. Through his marriage to Ivanka Trump, he is the son-in-law of the 45th and 47th president of the United States Donald Trump. Kushner has served in both official and informal roles in the first and second Trump administrations.",
+"title": "Jared Kushner",
+"url": "https://en.wikipedia.org/wiki/Jared_Kushner"
+},
+"jay-bhattacharya": {
+"desc": "American physician-scientist and health economist (born 1968)",
+"extract": "Jayanta Bhattacharya is an American health economist, trained as a physician, who has served as the 18th director of the National Institutes of Health since 2025. Bhattacharya additionally served as the acting director of the Centers for Disease Control and Prevention in 2026.",
+"title": "Jay Bhattacharya",
+"url": "https://en.wikipedia.org/wiki/Jay_Bhattacharya"
+},
+"jd-vance": {
+"desc": "Vice President of the United States since 2025",
+"extract": "James David Vance is an American politician, author, venture capitalist, and Marine Corps veteran serving as the 50th vice president of the United States. A member of the Republican Party, he represented the state of Ohio in the United States Senate from 2023 to 2025.",
+"title": "JD Vance",
+"url": "https://en.wikipedia.org/wiki/JD_Vance"
 }
 }
