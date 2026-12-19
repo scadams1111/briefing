@@ -26,6 +26,12 @@
 "title": "Academic freedom",
 "url": "https://en.wikipedia.org/wiki/Academic_freedom"
 },
+"adaptation": {
+"desc": "Evolutionary process",
+"extract": "In biology, adaptation has three related meanings. Firstly, it is the dynamic evolutionary process of natural selection that fits organisms to their environment, enhancing their evolutionary fitness. Secondly, it is a state reached by the population during that process. Thirdly, it is a phenotypic trait or adaptive trait, with a functional role in each individual organism, that is maintained and has evolved through natural selection.",
+"title": "Adaptation",
+"url": "https://en.wikipedia.org/wiki/Adaptation"
+},
 "addy-osmani": {
 "missing": true
 },
@@ -104,6 +110,12 @@
 "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
 "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
 },
+"alexandria-ocasio-cortez": {
+"desc": "American politician and activist (born 1989)",
+"extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
+"title": "Alexandria Ocasio-Cortez",
+"url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+},
 "algorithmic-bias": {
 "desc": "Technological phenomenon with social implications",
 "extract": "Algorithmic bias describes the systematic and repeatable harmful tendency in a computerized sociotechnical system to create \"unfair\" outcomes, such as \"privileging\" one category over another in ways that may or may not be different from the intended function of the algorithm.",
@@ -142,6 +154,12 @@
 "extract": "Alzheimer's disease (AD) is a neurodegenerative disease and is the most common cause of dementia, accounting for around 60\u201370% of cases. The most common early symptom is difficulty in remembering recent events. As the disease advances, symptoms can include problems with language, disorientation, mood swings, loss of motivation, self-neglect, and behavioral issues. As a person's condition declines, they often withdraw from family and society. Gradually, bodily functions are lost, ultimately leading to death. The median life expectancy following diagnosis of dementia is three to twelve years. Co-occurring movement disorder, also known as extrapyramidal signs, multiplies risk of death by 1.6.",
 "title": "Alzheimer's disease",
 "url": "https://en.wikipedia.org/wiki/Alzheimer's_disease"
+},
+"american-cancer-society": {
+"desc": "Nonprofit organization",
+"extract": "The American Cancer Society (ACS) is a nationwide non-profit organization dedicated to eliminating cancer. The ACS publishes the journals Cancer, CA: A Cancer Journal for Clinicians and Cancer Cytopathology.",
+"title": "American Cancer Society",
+"url": "https://en.wikipedia.org/wiki/American_Cancer_Society"
 },
 "american-civil-liberties-union": {
 "desc": "Legal advocacy organization in the United States",
@@ -517,6 +535,12 @@
 "extract": "Bioethics is both a field of study and professional practice, interested in ethical issues related to health, including those emerging from advances in biology, medicine, and technologies. It proposes the discussion about moral discernment in society and it is often related to medical policy and practice, but also to broader questions as environment, well-being and public health. Bioethics is concerned with the ethical questions that arise in the relationships among life sciences, biotechnology, medicine, politics, law, theology and philosophy. It includes the study of values relating to primary care, other branches of medicine, ethical education in science, animal, and environmental ethics,",
 "title": "Bioethics",
 "url": "https://en.wikipedia.org/wiki/Bioethics"
+},
+"biological-anthropology": {
+"desc": "Branch of anthropology that studies the physical development of the human species",
+"extract": "Biological anthropology, also known as physical anthropology, is a natural science discipline concerned with the biological and behavioral aspects of human beings, their extinct hominin ancestors, and related non-human primates, particularly from an evolutionary perspective. This subfield of anthropology systematically studies human beings from a biological perspective.",
+"title": "Biological anthropology",
+"url": "https://en.wikipedia.org/wiki/Biological_anthropology"
 },
 "biomedical-sciences": {
 "desc": "Application of science to healthcare",
@@ -989,6 +1013,12 @@
 "title": "Computer-aided design",
 "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
 },
+"computer-architecture": {
+"desc": "Set of rules describing computer system",
+"extract": "In computer science and computer engineering, a computer architecture is the conceptual design and operational structure of a computer system that define how component parts are organized and interact to execute programs efficiently. It is often a general description that ignores precise implementation details. It covers the instruction set architecture, CPU microarchitecture, memory, and input/output systems.",
+"title": "Computer architecture",
+"url": "https://en.wikipedia.org/wiki/Computer_architecture"
+},
 "computer-monitor": {
 "desc": "Computer output device",
 "extract": "A computer monitor is an output device that displays information in pictorial or textual form. A discrete monitor comprises a visual display, support electronics, power supply, housing, electrical connectors, and external user controls.",
@@ -1202,6 +1232,9 @@
 "title": "Dairy farming",
 "url": "https://en.wikipedia.org/wiki/Dairy_farming"
 },
+"dan-patrick": {
+"missing": true
+},
 "daniel-kahneman": {
 "desc": "Israeli-American psychologist and economist (1934\u20132024)",
 "extract": "Daniel Kahneman was an Israeli-American psychologist best known for his work on the psychology of judgment and decision-making as well as behavioral economics, for which he was awarded the 2002 Nobel Memorial Prize in Economic Sciences together with Vernon L. Smith. Kahneman's published empirical findings challenge the assumption of human rationality prevailing in modern economic theory. Kahneman became known as the \"grandfather of behavioral economics.\"",
@@ -1343,6 +1376,12 @@
 "title": "Diabetes, Obesity and Metabolism",
 "url": "https://en.wikipedia.org/wiki/Diabetes%2C_Obesity_and_Metabolism"
 },
+"diagnostic-error": {
+"desc": "Preventable adverse effect of medical care",
+"extract": "A medical error is a preventable adverse effect of care (\"iatrogenesis\"), whether or not it is evident or harmful to the patient. This might include an inaccurate or incomplete diagnosis or treatment of a disease, injury, syndrome, behavior, infection, or other ailments.",
+"title": "Medical error",
+"url": "https://en.wikipedia.org/wiki/Medical_error"
+},
 "digital-detox": {
 "desc": "Process of not using digital devices",
 "extract": "A digital detox is a deliberate break from digital devices to mitigate screen overuse and promote offline activities. Emerging in response to increasing technology use, the practice addresses concerns about screen addiction's impact on health and mental well-being. Detox approaches range from setting limits on device usage to complete abstinence, sometimes supported by dedicated retreats or travel packages. Though digital detoxes have shown positive effects on focus, relationships, and overall well-being, they may also raise social pressures and fear of missing out (FOMO).",
@@ -1381,6 +1420,12 @@
 "extract": "The Dissent Channel is a messaging framework open to Foreign Service officers and other U.S. citizens employed by the United States Department of State and Agency for International Development (USAID), through which they are invited to express constructive criticism of government policy.",
 "title": "Dissent Channel",
 "url": "https://en.wikipedia.org/wiki/Dissent_Channel"
+},
+"diversity-equity-and-inclusion": {
+"desc": "Organizational frameworks and programs",
+"extract": "Diversity, equity, and inclusion are organizational frameworks that seek to promote the fair treatment of groups that have historically been underrepresented, marginalized, or subject to discrimination based on identity or disability. These three notions together represent \"three closely linked values\", which organizations seek to institutionalize through DEI frameworks.",
+"title": "Diversity, equity, and inclusion",
+"url": "https://en.wikipedia.org/wiki/Diversity%2C_equity%2C_and_inclusion"
 },
 "divorce": {
 "desc": "Termination of a marital union",
@@ -1474,6 +1519,12 @@
 "extract": "Due process of law is application by the state of all legal rules and principles pertaining to a case so all legal rights that are owed to a person are respected. Due process balances the power of law of the land and protects the individual person from it. When a government harms a person without following the exact course of the law, this constitutes a due process violation, which offends the rule of law.",
 "title": "Due process",
 "url": "https://en.wikipedia.org/wiki/Due_process"
+},
+"dune-novel": {
+"desc": "1965 science fiction novel by Frank Herbert",
+"extract": "Dune is a 1965 science fiction novel by American author Frank Herbert, originally published as two separate serials in Analog magazine. It tied with Roger Zelazny's This Immortal for the Hugo Award for Best Novel and won the inaugural Nebula Award for Best Novel in 1966. It is the first installment of the Dune Chronicles. It is one of the world's best-selling science fiction novels.",
+"title": "Dune (novel)",
+"url": "https://en.wikipedia.org/wiki/Dune_(novel)"
 },
 "dupilumab": {
 "desc": "Drug used to treat allergic diseases",
@@ -1667,6 +1718,12 @@
 "title": "Employee stock ownership plan",
 "url": "https://en.wikipedia.org/wiki/Employee_stock_ownership_plan"
 },
+"endurance-sports": {
+"desc": "Exercising to increase endurance",
+"extract": "Endurance training is the act of exercising to increase endurance. The term endurance training generally refers to training the aerobic system as opposed to the anaerobic system. The need for endurance in sports is often predicated as the need of cardiovascular and simple muscular endurance, but the issue of endurance is far more complex. Endurance can be divided into two categories including: general endurance and specific endurance. Endurance in sport is closely tied to the execution of skill and technique. A well conditioned athlete can be defined as, the athlete who executes their technique consistently and effectively with the least effort. Key for measuring endurance are heart rate, po",
+"title": "Endurance training",
+"url": "https://en.wikipedia.org/wiki/Endurance_training"
+},
 "energy-drink": {
 "desc": "Beverage containing stimulants",
 "extract": "An energy drink is a type of non-alcoholic psychoactive functional beverage containing stimulant compounds, usually caffeine and taurine, which is marketed as reducing tiredness and improving performance and concentration. They may or may not be carbonated and may also contain sugar, as well as other sweeteners, or herbal extracts, among numerous other possible ingredients. Energy drinks are different from sugar-sweetened beverages. While both energy drinks and sugar-sweetened beverages typically contain high levels of sugar, energy drinks include stimulants like caffeine and taurine and are marketed for energy, and sugar-sweetened beverages like sodas and fruit juices usually are not.",
@@ -1758,6 +1815,12 @@
 "url": "https://en.wikipedia.org/wiki/Global_catastrophic_risk"
 },
 "existential-risk-from-artificial-general-intelligence": {
+"desc": "Hypothesized risk to human existence",
+"extract": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values.",
+"title": "Existential risk from artificial intelligence",
+"url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
+},
+"existential-risk-from-artificial-intelligence": {
 "desc": "Hypothesized risk to human existence",
 "extract": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values.",
 "title": "Existential risk from artificial intelligence",
@@ -1982,6 +2045,12 @@
 "title": "Foundation model",
 "url": "https://en.wikipedia.org/wiki/Foundation_model"
 },
+"frank-herbert": {
+"desc": "American science-fiction author (1920\u20131986)",
+"extract": "Franklin Patrick Herbert Jr. was an American science fiction author, best known for his 1965 novel Dune and its five sequels. He also wrote short stories and worked as a newspaper journalist, photographer, book reviewer, ecological consultant, and lecturer.",
+"title": "Frank Herbert",
+"url": "https://en.wikipedia.org/wiki/Frank_Herbert"
+},
 "freedom-of-information-act-united-states": {
 "desc": "1967 U.S. statute on access to government information",
 "extract": "The Freedom of Information Act, 5\u00a0U.S.C.\u00a0\u00a7\u00a0552, is the United States federal freedom of information law that requires the full or partial disclosure of previously unreleased or uncirculated information and documents controlled by the United States federal government upon request. The act defines agency records subject to disclosure, outlines mandatory disclosure procedures, and includes nine exemptions that define categories of information not subject to disclosure. The act was intended to make U.S. government agencies' functions more transparent so that the American public could more easily identify problems in government functioning and put pressure on Congress, agency officials, and the p",
@@ -2041,6 +2110,12 @@
 "extract": "Gaia is a retired space observatory of the European Space Agency (ESA) that was launched in 2013 and operated until March 2025. The spacecraft was designed for astrometry: measuring the positions, distances and motions of stars with unprecedented precision, and the positions of exoplanets by measuring attributes about the stars they orbit such as their apparent magnitude and colour. As of 2026, the mission data processing continues, aiming to construct the largest and most precise 3D space catalogue ever made, totalling approximately 1 billion astronomical objects, mainly stars, but also planets, comets, asteroids and quasars, among others.",
 "title": "Gaia (spacecraft)",
 "url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)"
+},
+"gastrointestinal-system": {
+"desc": "Organ system within humans and other animals",
+"extract": "The gastrointestinal tract is the tract or passageway of the digestive system that leads from the mouth to the anus. The tract is one of the largest of the body's systems. The GI tract contains all the major organs of the digestive system, in humans and other animals, including the esophagus, stomach, and intestines. Food taken in through the mouth is digested to extract nutrients and absorb energy, and the waste expelled at the anus as feces. Gastrointestinal is an adjective meaning of or pertaining to the stomach and intestines.",
+"title": "Gastrointestinal tract",
+"url": "https://en.wikipedia.org/wiki/Gastrointestinal_tract"
 },
 "gaussian-splatting": {
 "desc": "Volume rendering technique",
@@ -2312,6 +2387,12 @@
 "title": "Herd immunity",
 "url": "https://en.wikipedia.org/wiki/Herd_immunity"
 },
+"higher-education-in-the-united-states": {
+"desc": "Tertiary education in the United States",
+"extract": "In the United States, higher education is an optional stage of formal learning following secondary education. It is also referred to as post-secondary education, third-stage, third-level, or tertiary education. It covers stages 5 to 8 on the international ISCED 2011 scale. It is delivered at 3,931 Title\u00a0IV degree-granting institutions, known as colleges or universities. These may be public or private universities, research universities, liberal arts colleges, community colleges, or for-profit colleges. U.S. higher education is loosely regulated by the government and by several third-party organizations and is in the process of being even more decentralized.",
+"title": "Higher education in the United States",
+"url": "https://en.wikipedia.org/wiki/Higher_education_in_the_United_States"
+},
 "home-care": {
 "desc": "Health care and/or supportive care provided in a patient's home",
 "extract": "Homecare is health care or supportive care provided in the home of the individual where the patient or client is living, generally focusing on paramedical aid by professional caregivers, assistance with daily living for ill, disabled or elderly people, or a combination thereof. Depending on legislation, a wide range of other services can also be included in homecare.",
@@ -2371,6 +2452,12 @@
 "extract": "The Human Development Index (HDI) is a statistical composite index of life expectancy, education, and per capita income indicators, which is used to rank countries into four tiers of human development. A country scores a higher level of HDI when the lifespan, education level and gross national income GNI (PPP) per capita are higher. It was developed by Pakistani economist Mahbub ul-Haq and was further used to measure a country's development by the United Nations Development Programme (UNDP)'s Human Development Report Office.",
 "title": "Human Development Index",
 "url": "https://en.wikipedia.org/wiki/Human_Development_Index"
+},
+"human-evolution": {
+"desc": "Evolutionary process",
+"extract": "Homo sapiens is a distinct species of the hominid family of primates, which includes all the great apes. Over their evolutionary history, humans gradually developed traits such as bipedalism, dexterity, and complex language. Modern humans interbred with archaic humans, indicating that their evolution was not linear but weblike. The study of the origins of humans involves several scientific disciplines, including physical and evolutionary anthropology, paleontology, and genetics; the field is also known by the terms anthropogeny, anthropogenesis, and anthropogony\u2014with the latter two sometimes used to refer to the related subject of hominization.",
+"title": "Human evolution",
+"url": "https://en.wikipedia.org/wiki/Human_evolution"
 },
 "human-rights": {
 "desc": "Fundamental rights belonging to all humans",
@@ -2578,6 +2665,12 @@
 "extract": "The International Union for Conservation of Nature (IUCN) is an international organization working in the field of nature conservation and sustainable use of natural resources. Founded in 1948, IUCN has become the global authority on the status of the natural world and the measures needed to safeguard it. It is involved in data gathering and analysis, research, field projects, advocacy, and education. IUCN's mission is to \"influence, encourage and assist societies throughout the world to conserve nature and to ensure that any use of natural resources is equitable and ecologically sustainable\".",
 "title": "International Union for Conservation of Nature",
 "url": "https://en.wikipedia.org/wiki/International_Union_for_Conservation_of_Nature"
+},
+"internet": {
+"desc": "Global system of connected computer networks",
+"extract": "The internet is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.",
+"title": "Internet",
+"url": "https://en.wikipedia.org/wiki/Internet"
 },
 "investigative-journalism": {
 "desc": "Form of journalism in which reporters deeply investigate a single topic",

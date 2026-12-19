@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-19",
+ "deep": {
+  "field": "Unsolved Mysteries",
+  "topic": "The Voynich Manuscript",
+  "hook": "This mysterious 15th-century codex written in an undecipherable script challenges our understanding of linguistics, cryptography, and the limits of historical analysis.",
+  "headline": "The Voynich Manuscript: An Unsolved Medieval Mystery",
+  "why": "This mysterious codex represents one of history's most enduring linguistic and cryptographic puzzles. It continues to challenge professional codebreakers and scholars who seek to understand its origins and purpose.",
+  "points": [
+   {
+    "point": "The manuscript is a 15th-century hand-written book of unknown origin.",
+    "detail": "Carbon dating of the parchment places its creation between 1404 and 1438, likely in the region of modern-day Southern Germany, Switzerland, or Northern Italy. The book contains approximately 240 pages, though some are missing, and features fantastical illustrations of plants, astrological symbols, and people. It was named after Wilfrid Voynich, a book dealer who purchased it in 1912. Since 1969, the manuscript has been housed at Yale University's Beinecke Rare Book and Manuscript Library. Despite its age and physical analysis, scholars lack the necessary context to confirm who wrote it or why it was created, leaving its fundamental purpose a complete mystery."
+   },
+   {
+    "point": "The physical construction suggests a practical, heavily used reference work.",
+    "detail": "The manuscript is made from at least fourteen or fifteen calfskins, prepared with such care that the skin and flesh sides are nearly indistinguishable. Medievalist Lisa Fagin Davis notes that the parchment is soft, a texture characteristic of books that have been heavily thumbed. This indicates the manuscript was handled frequently, suggesting it served a routine, workmanlike function, such as a medical manual or celestial almanac, rather than being a sacred or ceremonial object. The lack of luxurious materials like gold leaf further supports this interpretation. While the current goatskin binding is not original, insect holes suggest the book once had wooden covers, pointing to a long history of use."
+   },
+   {
+    "point": "The text is written in an undeciphered script called Voynichese.",
+    "detail": "The manuscript contains roughly 38,000 words written in an unknown script from left to right. Most characters are simple pen strokes, and a set of 20 to 25 characters accounts for nearly all the text. There is no obvious punctuation, and the writing style flows smoothly, which differs from typical encoded text where one might expect delays between characters. While the bulk of the book is in this mysterious script, there are occasional instances of Latin script, including month names and a few phrases. Researchers have created transcription alphabets, such as the Extensible Voynich Alphabet, to help convert these symbols into machine-readable formats for analysis."
+   },
+   {
+    "point": "Statistical analysis reveals patterns similar to natural human languages.",
+    "detail": "The text follows complex statistical rules, such as Zipf's law, where the most frequent word appears with a specific mathematical regularity found in organic languages. The distribution of word lengths and the ratio of unique words to total words also mirror known human languages. Some characters appear only at the beginning, middle, or end of words, similar to grammatical markers. While the manuscript's spelling is unusual, with frequent letter repetitions, studies suggest the text is not random gibberish. Researchers have identified clusters of words that differ by section, implying the book may contain distinct chapters on different subjects, much like a standard reference volume."
+   },
+   {
+    "point": "Decipherment efforts have remained unsuccessful for over a century.",
+    "detail": "Despite the efforts of professional cryptographers, including British and American codebreakers from both World Wars, the manuscript has never been demonstrably deciphered. Proposed hypotheses are vast, ranging from a natural or constructed language to a complex cipher, a hoax, or even glossolalia. Every attempt to decode the text using single-substitution alphabets has resulted in babble-like output. While some researchers argue that statistical models indicate the presence of an actual language, others remain skeptical. Because no hypothesis has been independently verified, the manuscript remains an enigma, provoking ongoing study and speculation regarding its true meaning, authorship, and the potential for it to be a work of fiction or a sophisticated code."
+   }
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Voynich_Manuscript_%2832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wiki_title": "Voynich manuscript",
+  "wiki_url": "https://en.wikipedia.org/wiki/Voynich_manuscript",
+  "reading": []
+ },
+ "picks": [
+  {
+   "id": "bb92c802396c",
+   "url": "https://publicdomainreview.org/collection/marian-wawrzeniecki",
+   "title": "Slavdom Unearthed: Marian Wawrzeniecki\u2019s Neopagan Paintings (1891\u20131923)",
+   "headline": "Marian Wawrzeniecki and the intersection of archaeology, neopaganism, and Polish visual identity",
+   "source": "The Public Domain Review",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 806,
+   "minutes": 4,
+   "bullets": [
+    {
+     "point": "Marian Wawrzeniecki\u2019s career illustrates the tension between academic archaeological discovery and the subjective, imaginative reconstruction of a region's pre-Christian cultural essence.",
+     "detail": "Wawrzeniecki, a minor painter but a significant archaeologist, discovered the first obsidian artifacts and early earthen shelters in Poland. His work highlights the inherent challenge in archaeology: the necessity of using imagination to interpret fragmentary remains. While his early work, such as 'The Excavated Burial Mound' (1891\u20131892), used traditional history painting to depict the distance between the present and the prehistoric past, his later career shifted toward an obsessive, neopagan visual archive. He viewed the Christianization of the West as a form of cultural colonization, leading him to reject Gothic and Renaissance styles in favor of creating a distinct Slavic visual language. This evolution demonstrates how professional scientific inquiry can sometimes be subsumed by an artist's desire to reclaim a perceived, lost cultural paradise, ultimately leading to a departure from conventional academic standards of artistic success."
+    },
+    {
+     "point": "Wawrzeniecki\u2019s work serves as a precursor to modern explorations of 'Uncanny Slavdom,' where pagan history is viewed as a persistent, haunting presence in national culture.",
+     "detail": "Though Wawrzeniecki was often dismissed during his lifetime as a purveyor of pulp-adjacent erotica due to his repetitive illustrations of female nudes in pagan rituals, his intellectual legacy persists. His speculative theories regarding a suppressed pagan Slavic essence were later validated in Maria Janion\u2019s 2006 book, 'Niesamowita S\u0142owia\u0144szczyzna' (Uncanny Slavdom). Janion argues that Polish culture remains perpetually haunted by ghosts and monsters, suggesting that the pagan past never truly vanished but continues to influence contemporary art and poetry. Wawrzeniecki\u2019s influence also extended to artists like Stanis\u0142aw Szukalski, whose neopagan experimental style gained renewed attention via a 2018 documentary. This trajectory highlights how marginalized or 'minor' artistic figures can provide the foundational, if controversial, visual vocabulary for later cultural movements that seek to define national identity outside of dominant Western Christian narratives."
+    },
+    {
+     "point": "The artist\u2019s transition from academic oil painting to illustrative neopagan tableaux reflects a deliberate rejection of Western European aesthetic hegemony.",
+     "detail": "Trained in the academic style of Krak\u00f3w, Wawrzeniecki initially engaged with the maximalist history painting common to his era, which blended folk forms with historical subjects to assert Polish identity against imperial powers. However, he eventually abandoned these traditional oil painting techniques for the brighter, flatter aesthetic of textbook illustrations. This shift was not merely stylistic but ideological; Wawrzeniecki used his art as a vehicle to challenge what he considered 'Germanic and Italic aberrations'\u2014the Gothic and Renaissance traditions that dominated European art. By producing open letters to critics and ethnographic studies, he engaged in a pugnacious defense of his neopagan vision. His work suggests that for some artists, the pursuit of a 'true' cultural essence requires the total abandonment of established professional markers, prioritizing the creation of a symbolic archive over the achievement of mainstream artistic 'escape velocity'."
+    }
+   ],
+   "room_line": "Wawrzeniecki is a fascinating case study in how an archaeologist\u2019s frustration with the 'Christianized' historical record can drive an artist to invent an entirely new, albeit controversial, visual mythology.",
+   "ai": true,
+   "image": "https://pdr-assets.b-cdn.net/collections/marian-wawrzeniecki/marian-wawrzeniecki-00011.jpg",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "a0daaa8b0a63",
+   "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+   "title": "When I vanished",
+   "headline": "Thomas Metzinger and the philosophical implications of altered states of consciousness",
+   "source": "Aeon",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 3622,
+   "minutes": 16,
+   "bullets": [
+    {
+     "point": "The 'ego' is an evolutionary interface rather than an intrinsic reality, acting as a low-dimensional projection of a much more complex physical world.",
+     "detail": "Philosopher Thomas Metzinger argues that human consciousness functions as an 'ego tunnel.' Our sensory organs evolved for survival rather than accurate depiction, creating a model of reality that prioritizes social hierarchy and reproduction. Metzinger posits that the felt sense of a stable, unified 'I' residing behind the eyes is a representation, not a fundamental fact of physics. By studying altered states\u2014such as seizures, out-of-body experiences, or deep meditation\u2014researchers can identify the fine structure of this 'phenomenal self-model.' These states briefly reshape the walls of the ego tunnel, allowing individuals to recognize that their standard perception is merely a biological virtual reality. Metzinger\u2019s work, including his Minimal Phenomenal Experience (MPE) Project, seeks to analyze firsthand reports to understand the simplest forms of consciousness where the subjective ego is absent, effectively 'surfing the edge' of experience."
+    },
+    {
+     "point": "Mainstream science often dismisses subjective experience, yet altered states provide critical data for understanding the human mind's architecture.",
+     "detail": "The author recounts a personal experience with a grand mal seizure at age 18, which resulted in a total dissolution of identity and internal dialogue. While medical professionals categorized the event as a neurological abnormality treatable with anticonvulsants, the author found this materialist explanation insufficient to account for the profound shift in consciousness. Metzinger contends that a science of mind focusing solely on objective measurement is incomplete. He advocates for an approach that treats first-person reports as equally relevant to neural data. By integrating subjective accounts with analytic philosophy, Metzinger aims to move beyond 'naive realism'\u2014the tendency to mistake sensory evidence for absolute reality. He warns that while altered states can be transformative, they should be treated with philosophical humility rather than as evidence of cosmic secrets, which can ironically reinforce the ego's grip."
+    },
+    {
+     "point": "The Minimal Phenomenal Experience (MPE) Project explores consciousness without a self, challenging traditional Cartesian notions of the mind.",
+     "detail": "Metzinger\u2019s research, particularly through the MPE Project launched in 2020, investigates states like dreamless sleep and advanced meditation to define the simplest form of phenomenal consciousness. This work builds on the concept of 'pure awareness,' where an organism is conscious but lacks the subjective 'I.' Metzinger\u2019s own intellectual trajectory was sparked by an out-of-body experience in 1977, which initially led him to believe the mind was separable from the body. He later evolved this into a more rigorous framework, using his background in the analytic tradition to explain concepts like agency and will. He suggests that the Cartesian idea of an immaterial soul often stems from such subjective experiences. By formalizing these reports, Metzinger attempts to bridge the gap between neuroscientific observation and the lived experience of the self, providing a structured way to contemplate the mystery of consciousness."
+    }
+   ],
+   "room_line": "Thomas Metzinger\u2019s work on the 'ego tunnel' suggests our sense of self is an evolutionary interface, making altered states a vital, underutilized data point for mapping the architecture of consciousness.",
+   "ai": true,
+   "image": "https://images.aeonmedia.co/images/cd03847d-2315-482e-878e-94207b1e5bf7/essay-nn11525145.jpg?width=1200&quality=75&format=jpeg",
+   "date": "2026-12-19"
+  }
+ ]
+}
