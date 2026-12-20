@@ -1,0 +1,93 @@
+[
+ {
+  "id": "efa738a1510f",
+  "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+  "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+  "headline": "National Cancer Institute Funding Faces Disruption Under New Administration Policies",
+  "takeaway": "Shifting federal science funding priorities threaten to stall critical cancer research breakthroughs, highlighting the vulnerability of long-term medical innovation to changing political agendas.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "23cbb425170f",
+  "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
+  "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
+  "headline": "The Paradox of Rapid AI Development and Minimal Real-World Impact",
+  "takeaway": "Despite the breakneck pace of AI advancement, the technology's actual integration and transformative effects remain uneven, raising questions about its true utility in professional and scientific workflows.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "f3290635f2ab",
+  "url": "https://www.nytimes.com/2026/12/20/opinion/trump-republicans-democrats-industrial-policy.html",
+  "title": "The Urge to Build Is Not Just a Trump Thing",
+  "headline": "Industrial Policy Emerges as a Rare Point of Bipartisan Consensus",
+  "takeaway": "The push for domestic industrial growth has transcended partisan divides, signaling a long-term shift in economic strategy that will likely influence future biotech and pharmaceutical infrastructure investments.",
+  "source": "The New York Times",
+  "topic_name": "Opinion",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "0c20367eb2c0",
+  "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+  "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+  "headline": "Older Workers Face Brutal Job Market Realities and Forced Early Retirement",
+  "takeaway": "A difficult labor market for older professionals is forcing premature exits and financial strain, underscoring systemic challenges in workforce retention and economic security for experienced talent.",
+  "source": "The New York Times",
+  "topic_name": "Business",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 5.0
+ },
+ {
+  "id": "3c55335a72b5",
+  "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+  "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+  "headline": "U.S. Policy Contradictions Regarding Sudan Conflict and Refugee Deportations",
+  "takeaway": "The U.S. government faces scrutiny for its inconsistent stance on the Sudanese crisis, balancing public condemnation of atrocities with the active deportation of refugees fleeing the violence.",
+  "source": "The New York Times",
+  "topic_name": "U.S.",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 5.0
+ },
+ {
+  "id": "e4f3fed2a568",
+  "url": "https://www.theatlantic.com/photography/2026/12/day-19-2026-space-telescope-advent-calendar-distant-cluster-galaxies/689742/?utm_source=feed",
+  "title": "A Distant Cluster of Galaxies",
+  "headline": "James Webb Telescope Captures Distant MACS J1149 Galaxy Cluster",
+  "takeaway": "The James Webb Space Telescope has identified over 300 galaxies within the MACS J1149 cluster, providing a detailed look at the gravitational dynamics of this distant cosmic structure.",
+  "source": "The Atlantic",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "premium",
+  "score": 5.0
+ },
+ {
+  "id": "d95677ccd9d4",
+  "url": "https://www.nature.com/articles/d41586-026-04164-y",
+  "title": "100 Years of Attenborough: a festive song by Nature",
+  "headline": "Nature Celebrates David Attenborough\u2019s 100th Birthday With a Science Song",
+  "takeaway": "To honor David Attenborough\u2019s centennial, Nature released a song highlighting the numerous species and scientific discoveries named in his honor throughout his career.",
+  "source": "Nature",
+  "topic_name": "Science & Medicine",
+  "date": "2026-12-20",
+  "subscriber": true,
+  "section": "premium",
+  "score": 2.0
+ }
+]

@@ -182,6 +182,12 @@
 "title": "Amusia",
 "url": "https://en.wikipedia.org/wiki/Amusia"
 },
+"andrew-wiles": {
+"desc": "British mathematician who proved Fermat's Last Theorem",
+"extract": "Sir Andrew John Wiles is an English mathematician and a Royal Society research professor at the University of Oxford, specialising in number theory. He is best known for proving Fermat's Last Theorem, for which he was awarded the 2016 Abel Prize and the 2017 Copley Medal and for which he was appointed a Knight Commander of the Order of the British Empire in 2000. In 2018, Wiles was appointed the first Regius Professor of Mathematics at Oxford. Wiles is also a 1997 MacArthur Fellow.",
+"title": "Andrew Wiles",
+"url": "https://en.wikipedia.org/wiki/Andrew_Wiles"
+},
 "andy-burnham": {
 "desc": "Prime Minister of the United Kingdom since 2026",
 "extract": "Andrew Murray Burnham is a British politician who has served as Prime Minister of the United Kingdom and Leader of the Labour Party since July 2026. He has been the member of Parliament (MP) for Makerfield in Greater Manchester since June 2026 and was Mayor of Greater Manchester from 2017 to 2026. He was previously the MP for Leigh from 2001 to 2017 and held several Cabinet positions. Burnham identifies as a socialist and is associated with the Labour Party's soft left; he is also a member of the Co-operative Party, which is allied with Labour. His political ideology has been called \"Manchesterism\".",
@@ -218,6 +224,12 @@
 "title": "Anorexia",
 "url": "https://en.wikipedia.org/wiki/Anorexia"
 },
+"ant-nio-guterres": {
+"desc": "Secretary-General of the United Nations since 2017",
+"extract": "Ant\u00f3nio Manuel de Oliveira Guterres is a Portuguese politician and diplomat who, since 2017, has served as the ninth secretary-general of the United Nations. A member of the Portuguese Socialist Party, Guterres served as the prime minister of Portugal from 1995 to 2002.",
+"title": "Ant\u00f3nio Guterres",
+"url": "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Guterres"
+},
 "antalya": {
 "desc": "City in Turkey",
 "extract": "Antalya is one of the largest cities in Turkey and the capital of Antalya Province, the fifth-most populous province. Recognized as the \"capital of tourism\" in Turkey and a pivotal part of the Turkish Riviera, Antalya sits on Anatolia's southwest coast, flanked by the Taurus Mountains. The urban population of the city is around 1.5 million, with a provincial population of 2,722,103.",
@@ -232,6 +244,12 @@
 },
 "anthropic-company": {
 "missing": true
+},
+"anti-vaccination-movement": {
+"desc": "",
+"extract": "Anti-vaccine activism, which collectively constitutes the \"anti-vax\" or \"anti-vaxx\" movement, is a set of organized activities expressing opposition to vaccination. These collaborating networks often seek to increase vaccine hesitancy by disseminating vaccine misinformation and disinformation. As a social movement, it employs tools ranging from traditional news media to various forms of online communication. Activists have primarily\u2014though not exclusively\u2014focused on opposing childhood vaccination, and have sought to expand their influence from niche subgroups into national political debates.",
+"title": "Anti-vaccine activism",
+"url": "https://en.wikipedia.org/wiki/Anti-vaccine_activism"
 },
 "antinatalism": {
 "desc": "Value judgment that procreation is unethical",
@@ -280,6 +298,12 @@
 "extract": "Vladimiro Ariel Dorfman is an Argentine and American novelist, playwright, essayist, academic and human rights activist. A citizen of the United States since 2004, he has been a professor of literature and Latin American studies at Duke University, in Durham, North Carolina, since 1985.",
 "title": "Ariel Dorfman",
 "url": "https://en.wikipedia.org/wiki/Ariel_Dorfman"
+},
+"arlene-blum": {
+"desc": "American mountaineer and scientist (born 1945)",
+"extract": "Arlene Blum is an American mountaineer, writer, and environmental health scientist. She is best known for leading the first successful American ascent of Annapurna (I), a climb that was also an all-woman ascent. She led the first all-woman ascent of Denali, and was the first American woman to attempt Mount Everest. She is executive director of the Green Science Policy Institute, an organization of scientists who develop and communicate peer-reviewed research to develop innovative solutions to reduce the use of toxic chemicals.",
+"title": "Arlene Blum",
+"url": "https://en.wikipedia.org/wiki/Arlene_Blum"
 },
 "arthur-tansley": {
 "desc": "English botanist and pioneer in ecology",
@@ -349,6 +373,12 @@
 "extract": "Astrometry is a branch of astronomy that involves precise measurements of the positions and movements of stars and other celestial bodies. It provides the kinematics and physical origin of the Solar System and this galaxy, the Milky Way.",
 "title": "Astrometry",
 "url": "https://en.wikipedia.org/wiki/Astrometry"
+},
+"astronomy": {
+"desc": "Scientific study of celestial objects",
+"extract": "Astronomy is a natural science that studies celestial objects and the phenomena that occur in the cosmos. It uses mathematics, physics, and chemistry to explain their origin and their overall evolution. Objects of interest include planets, moons, stars, nebulae, galaxies, meteoroids, asteroids, and comets. Relevant phenomena include supernova explosions, gamma ray bursts, quasars, blazars, pulsars, and cosmic microwave background radiation. More generally, astronomy studies everything that originates beyond Earth's atmosphere. Cosmology is the branch of astronomy that studies the universe as a whole.",
+"title": "Astronomy",
+"url": "https://en.wikipedia.org/wiki/Astronomy"
 },
 "astrophotography": {
 "desc": "Imaging of astronomical objects",
@@ -568,6 +598,12 @@
 "extract": "Biotechnology is a multidisciplinary field that involves the integration of natural sciences and engineering sciences to achieve the application of organisms and parts thereof for products and services.",
 "title": "Biotechnology",
 "url": "https://en.wikipedia.org/wiki/Biotechnology"
+},
+"birch-and-swinnerton-dyer-conjecture": {
+"desc": "Conjecture about rational solutions to elliptic curves",
+"extract": "In mathematics, the Birch and Swinnerton-Dyer conjecture describes the set of rational solutions to equations defining an elliptic curve. It is an open problem in the field of number theory and is widely recognized as one of the most challenging unsolved mathematical problems. It is named after mathematicians Bryan John Birch and Sir Peter Swinnerton-Dyer, who formulated the conjecture in the 1960s with the help of machine computation. Only special cases of the conjecture have been proven.",
+"title": "Birch and Swinnerton-Dyer conjecture",
+"url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
 },
 "bitcoin": {
 "desc": "Decentralized digital cryptocurrency",
@@ -953,6 +989,12 @@
 "title": "Color management",
 "url": "https://en.wikipedia.org/wiki/Color_management"
 },
+"columbia-university": {
+"desc": "Private university in New York City, New York, US",
+"extract": "Columbia University in the City of New York, commonly referred to as Columbia University, is a private Ivy League research university in New York City, United States. Established in 1754 as King's College by royal charter under George II of Great Britain on the grounds of Trinity Church in Manhattan, it is the oldest institution of higher education in New York and the fifth-oldest in the United States.",
+"title": "Columbia University",
+"url": "https://en.wikipedia.org/wiki/Columbia_University"
+},
 "columbus-ohio": {
 "desc": "Capital and most populous city of Ohio, United States",
 "extract": "Columbus is the capital and most populous city of the U.S. state of Ohio. With a population of 905,748 at the 2020 census, it is the 14th-most populous city in the U.S., second-most populous city in the Midwest, and third-most populous U.S. state capital. The Columbus metropolitan area, with an estimated 2.23 million residents, is the largest metropolitan area entirely in Ohio and 32nd-largest metropolitan area in the U.S. Columbus is the county seat of Franklin County; it also extends into Delaware and Fairfield counties.",
@@ -1310,6 +1352,12 @@
 "title": "David Frum",
 "url": "https://en.wikipedia.org/wiki/David_Frum"
 },
+"david-rudisha": {
+"desc": "Kenyan middle-distance runner (born 1988)",
+"extract": "David Lekuta Rudisha, MBS is a retired Kenyan middle-distance runner who is the world and Olympic record holder in the 800 metres. Rudisha won gold medals in the 800 m at the 2012 London and 2016 Rio Olympic Games; at the former, he set the current world record with a time of 1:40.91. He is also a two-time World champion and two-time Diamond League champion in the 800 m. Rudisha is the first and only person to ever run 800 m under 1:41, and holds the three fastest times ever in the event, each being a world record at the time.",
+"title": "David Rudisha",
+"url": "https://en.wikipedia.org/wiki/David_Rudisha"
+},
 "debugging": {
 "desc": "Fixing defects in an engineered system",
 "extract": "In engineering, debugging is the process of finding the root cause, workarounds, and possible fixes for bugs.",
@@ -1393,6 +1441,12 @@
 "extract": "Digital sovereignty is the concept that a state, organisation, or individual should possess meaningful control over the digital infrastructure, data, hardware, and software upon which it depends. It encompasses the capacity to regulate digital markets, protect citizens' data, ensure cybersecurity resilience, and reduce structural dependence on foreign technology providers, particularly from dominant US and Chinese multinational technology companies.",
 "title": "Digital sovereignty",
 "url": "https://en.wikipedia.org/wiki/Digital_sovereignty"
+},
+"digitization": {
+"desc": "Converting information into digital form",
+"extract": "Digitization is the process of converting information into a digital format, i.e., a format that can be read by computers. The result is the representation of an object, image, sound, document, or signal obtained by generating a series of numbers that describe a discrete set of points or samples. The result of this conversion is called digital representation or, more specifically, a digital image for the object and digital form for the signal. In contemporary practice, the digitized data is expressed as binary numbers, thereby enabling processing by digital computers and other operations. However, the fundamental process of digitizing entails \"the conversion of analog source material into a ",
+"title": "Digitization",
+"url": "https://en.wikipedia.org/wiki/Digitization"
 },
 "diplomacy": {
 "desc": "Practice of conducting negotiations between representatives of groups or states",
@@ -1562,6 +1616,12 @@
 "title": "Economic globalization",
 "url": "https://en.wikipedia.org/wiki/Economic_globalization"
 },
+"economic-growth": {
+"desc": "Measure of increase in market value of goods",
+"extract": "In economics, economic growth is an increase in the quantity and quality of the economic goods and services that a society produces. It can be measured as the increase in the inflation-adjusted output of an economy in a given year or over a period of time. It focuses on the economic activities of a country.",
+"title": "Economic growth",
+"url": "https://en.wikipedia.org/wiki/Economic_growth"
+},
 "economic-history": {
 "desc": "",
 "extract": "Economic history is the study of history using methodological tools from economics or with a special attention to economic phenomena. Research is conducted using a combination of historical methods, statistical methods, and the application of economic theory to historical situations and institutions. The field can encompass a wide variety of topics, including equality, finance, technology, labour, and business. It emphasizes historicizing the economy itself, analyzing it as a dynamic entity, and providing insights into how it is structured and conceived.",
@@ -1687,6 +1747,12 @@
 "extract": "Elizabeth Ann Warren is an American politician and former law professor serving as the senior United States senator from Massachusetts, a seat she has held since 2013. A member of the Democratic Party and regarded as a progressive, Warren has focused on consumer protection, equitable economic opportunity, and the social safety net while in the Senate. Warren was also a candidate in the 2020 Democratic Party presidential primaries, ultimately finishing third after Joe Biden and Bernie Sanders.",
 "title": "Elizabeth Warren",
 "url": "https://en.wikipedia.org/wiki/Elizabeth_Warren"
+},
+"elliptic-curve": {
+"desc": "Algebraic curve in mathematics",
+"extract": "In mathematics, an elliptic curve is a smooth, projective, algebraic curve of genus one, on which there is a specified point O. An elliptic curve is defined over a field K and describes points in K2, the Cartesian product of K with itself. If the field's characteristic is different from 2 and 3, then the curve can be described as a plane algebraic curve which consists of solutions (x, y) for:",
+"title": "Elliptic curve",
+"url": "https://en.wikipedia.org/wiki/Elliptic_curve"
 },
 "elliptic-curve-cryptography": {
 "desc": "Approach to public-key cryptography",
@@ -2393,6 +2459,12 @@
 "title": "Higher education in the United States",
 "url": "https://en.wikipedia.org/wiki/Higher_education_in_the_United_States"
 },
+"himalayas": {
+"desc": "Mountain range in Asia",
+"extract": "The Himalayas, or Himalaya, is a mountain range in Asia separating the plains of the Indian subcontinent from the Tibetan Plateau. The range has some of the highest peaks on Earth, including the highest, Mount Everest. More than 100 peaks exceeding elevations of 7,200 metres above sea level lie in the Himalayas.",
+"title": "Himalayas",
+"url": "https://en.wikipedia.org/wiki/Himalayas"
+},
 "home-care": {
 "desc": "Health care and/or supportive care provided in a patient's home",
 "extract": "Homecare is health care or supportive care provided in the home of the individual where the patient or client is living, generally focusing on paramedical aid by professional caregivers, assistance with daily living for ill, disabled or elderly people, or a combination thereof. Depending on legislation, a wide range of other services can also be included in homecare.",
@@ -2473,6 +2545,12 @@
 "extract": "Ian MacDougall Hacking was a Canadian philosopher specializing in the philosophy of science. Throughout his career, he won numerous awards, such as the Killam Prize for the Humanities and the Balzan Prize, and was a member of many prestigious groups, including the Order of Canada, the Royal Society of Canada and the British Academy.",
 "title": "Ian Hacking",
 "url": "https://en.wikipedia.org/wiki/Ian_Hacking"
+},
+"identity-management": {
+"desc": "Systems to give users appropriate access",
+"extract": "Identity and access management or Identity management (IdM) is a framework of policies and technologies to ensure that the right users have the appropriate access to technology resources. IAM systems fall under the overarching umbrellas of IT security and data management. Identity and access management systems not only identify, authenticate, and control access for individuals who will be utilizing IT resources but also the hardware and applications employees need to access.",
+"title": "Identity and access management",
+"url": "https://en.wikipedia.org/wiki/Identity_and_access_management"
 },
 "immigration-enforcement": {
 "missing": true
@@ -2624,6 +2702,12 @@
 "title": "Institutional memory",
 "url": "https://en.wikipedia.org/wiki/Institutional_memory"
 },
+"integrated-circuit": {
+"desc": "Electronic circuit formed on a small, flat piece of semiconductor material",
+"extract": "An integrated circuit (IC), also known as a microchip or simply chip, is a compact assembly of electronic circuits formed from various electronic components, such as transistors, resistors, and capacitors, and their interconnections. These components are fabricated onto a thin, flat piece (\"chip\") of semiconductor material, most commonly silicon.",
+"title": "Integrated circuit",
+"url": "https://en.wikipedia.org/wiki/Integrated_circuit"
+},
 "intellexa": {
 "desc": "Spyware company",
 "extract": "Cytrox is a company established in 2017 that makes malware used for cyberattacks and covert surveillance. Its Predator spyware was used to target Egyptian politician Ayman Nour in 2021 and to spy on 92 phones belonging to businessmen, journalists, politicians, government ministers and their associates in Greece. In 2023, the U.S. Department of Commerce added the Cytrox companies Cytrox AD in North Macedonia, and Cytrox Holdings Zrt in Hungary to its Entity List and on 5 March 2024, the U.S. Department of Treasury imposed sanctions upon Cytrox AD of North Macedonia and the Intellexa Consortium, which is the parent firm of Cytrox AD, \"for trafficking in cyber exploits used to gain access to in",
@@ -2671,6 +2755,9 @@
 "extract": "The internet is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.",
 "title": "Internet",
 "url": "https://en.wikipedia.org/wiki/Internet"
+},
+"interpretability-ai": {
+"missing": true
 },
 "investigative-journalism": {
 "desc": "Form of journalism in which reporters deeply investigate a single topic",
@@ -2773,5 +2860,89 @@
 "extract": "James David Vance is an American politician, author, venture capitalist, and Marine Corps veteran serving as the 50th vice president of the United States. A member of the Republican Party, he represented the state of Ohio in the United States Senate from 2023 to 2025.",
 "title": "JD Vance",
 "url": "https://en.wikipedia.org/wiki/JD_Vance"
+},
+"jean-twenge": {
+"desc": "American psychologist (born 1971)",
+"extract": "Jean Marie Twenge is an American psychologist researching generational differences, including work values, life goals, and social attitudes. She is a professor of psychology at San Diego State University, author, consultant, and public speaker. In the September 2017 issue of The Atlantic, Twenge argued that smartphones were the most likely cause behind the sudden increases in mental health issues among teens after 2012. Twenge co-authored a 2017 corpus linguistics analysis that said that George Carlin's \"seven dirty words you can't say on television\" were used 28 times more frequently in 2008 than in 1950 in the texts at Google Books. Twenge said the increase is due to the dominance of self ",
+"title": "Jean Twenge",
+"url": "https://en.wikipedia.org/wiki/Jean_Twenge"
+},
+"jeffrey-epstein": {
+"desc": "American financier and child sex offender (1953\u20132019)",
+"extract": "Jeffrey Edward Epstein was an American financier and child sex offender. He began his career as a math and physics teacher at the Dalton School in New York City, before entering the banking and finance sector. Over several decades, Epstein made much of his fortune providing tax and estate services to billionaires, and cultivated an elite social circle of prominent individuals. In 2008, he was convicted of soliciting a minor for prostitution, and was indicted in 2019 for sex trafficking minors in the 2000s. He died in custody awaiting his trial and his death was ruled a suicide.",
+"title": "Jeffrey Epstein",
+"url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein"
+},
+"jensen-huang": {
+"desc": "Taiwanese-American business executive (born 1963)",
+"extract": "Jen-Hsun \"Jensen\" Huang is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of 8\u00a0December\u00a02026, Forbes estimates his net worth at US$113.8 billion, making him the 17th-wealthiest person in the world.",
+"title": "Jensen Huang",
+"url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+},
+"jeremy-howard": {
+"missing": true
+},
+"jerome-powell": {
+"desc": "American financier (born 1953)",
+"extract": "Jerome Hayden \"Jay\" Powell is an American central banker, lawyer, and investment banker who served as the 16th chair of the Federal Reserve from 2018 to 2026. Following the conclusion of his term as chair on May 22, 2026, Powell remains a member of the Federal Reserve Board of Governors. His term as a governor runs through January 31, 2028. He was previously both a lawyer and investment banker in the private sector before entering public service.",
+"title": "Jerome Powell",
+"url": "https://en.wikipedia.org/wiki/Jerome_Powell"
+},
+"joe-biden": {
+"desc": "President of the United States from 2021 to 2025",
+"extract": "Joseph Robinette Biden Jr. is an American retired politician who was the 46th president of the United States from 2021 to 2025. A member of the Democratic Party, he represented Delaware in the United States Senate from 1973 to 2009 and also served as the 47th vice president under President Barack Obama from 2009 to 2017.",
+"title": "Joe Biden",
+"url": "https://en.wikipedia.org/wiki/Joe_Biden"
+},
+"john-kenneth-galbraith": {
+"desc": "Canadian-American economist and diplomat (1908\u20132006)",
+"extract": "John Kenneth Galbraith was a Canadian-American economist, diplomat, public official, and intellectual. His books on economic topics were bestsellers from the 1950s through the 2000s. As an economist, he leaned toward post-Keynesian economics from an institutionalist perspective. He served as the deputy director of the powerful Office of Price Administration (OPA) during World War II in charge of stabilizing all prices, wages and rents in the American economy, to combat the threat of inflation and hoarding during a time of shortages and rationing, a task which was successfully accomplished.",
+"title": "John Kenneth Galbraith",
+"url": "https://en.wikipedia.org/wiki/John_Kenneth_Galbraith"
+},
+"john-malkovich": {
+"desc": "American actor (born 1953)",
+"extract": "John Gavin Malkovich is an American actor. Known for his performances as eccentric and amoral characters, his accolades include three Emmy Awards and a Volpi Cup, with nominations for two Academy Awards, a BAFTA Award, three Golden Globes, and a Laurence Olivier Award.",
+"title": "John Malkovich",
+"url": "https://en.wikipedia.org/wiki/John_Malkovich"
+},
+"john-ousterhout": {
+"desc": "American computer scientist",
+"extract": "John Kenneth Ousterhout is an American computer scientist. He is a professor of computer science at Stanford University. He founded Electric Cloud with John Graham-Cumming.",
+"title": "John Ousterhout",
+"url": "https://en.wikipedia.org/wiki/John_Ousterhout"
+},
+"john-von-neumann": {
+"desc": "Hungarian and American mathematician and physicist (1903\u20131957)",
+"extract": "John von Neumann was a Hungarian and American mathematician, physicist, computer scientist and engineer. Von Neumann had perhaps the widest breadth of any mathematician of his time, integrating pure and applied sciences and making major contributions to many fields, including mathematics, physics, economics, computing, and statistics. He was a pioneer in building the mathematical framework of quantum physics, in the development of functional analysis, and in game theory, introducing or codifying concepts including cellular automata, the universal constructor and the digital computer. His analysis of the structure of self-replication preceded the discovery of the structure of DNA.",
+"title": "John von Neumann",
+"url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+},
+"jonathan-haidt": {
+"desc": "American social psychologist (born 1963)",
+"extract": "Jonathan David Haidt is an American social psychologist and author. He is a professor of business and society and the Thomas Cooley Chair in Ethical Leadership at the New York University Stern School of Business. Haidt's main areas of study are the psychology of morality and moral emotions.",
+"title": "Jonathan Haidt",
+"url": "https://en.wikipedia.org/wiki/Jonathan_Haidt"
+},
+"juan-per-n": {
+"desc": "President of Argentina (1946\u20131955, 1973\u20131974)",
+"extract": "Juan Domingo Per\u00f3n was an Argentine military officer and politician who was the 29th and 40th president of Argentina, serving from 1946 to his overthrow in 1955, and from 1973 until his death in 1974. He was the only Argentine president elected three times and holds the highest percentage of votes in clean elections. Per\u00f3n was one of the most important, and controversial, Argentine politicians of the 20th century; his influence extends to today. Per\u00f3n's ideas, policies and movement are known as Peronism, which continues to be a force in Argentine politics.",
+"title": "Juan Per\u00f3n",
+"url": "https://en.wikipedia.org/wiki/Juan_Per%C3%B3n"
+},
+"julia-cole": {
+"missing": true
+},
+"jury": {
+"desc": "Group of people to render a verdict in a court",
+"extract": "A jury is a sworn body of people (jurors) convened to hear evidence, make findings of fact, and render an impartial verdict officially submitted to them by a court, or to set a penalty or judgment. Most trial juries are \"petit juries\", and consist of up to 15 people. Primarily in the United States, a larger jury known as a grand jury is used to investigate potential crimes and render indictments against suspects, and consists of between 16 and 23 jurors.",
+"title": "Jury",
+"url": "https://en.wikipedia.org/wiki/Jury"
+},
+"kras": {
+"desc": "Protein-coding gene in humans",
+"extract": "KRAS (Kirsten rat sarcoma virus oncogene homologue) is a gene that provides instructions for making a protein called K-Ras, a part of the RAS/MAPK pathway, which helps regulate cell growth and other important cellular activities. This protein helps control how cells grow, how they divide, and develop through signal transmission from specific receptors found on the surface of the cells to other proteins inside the cell. The protein relays signals from outside the cell to the cell's nucleus when in an active state. It is called KRAS because it was first identified as a viral oncogene in the Kirsten RAt Sarcoma virus (current viral nomenclature: Kirsten murine sarcoma virus, Gammaretrovirus Kim",
+"title": "KRAS",
+"url": "https://en.wikipedia.org/wiki/KRAS"
 }
 }
