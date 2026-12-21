@@ -110,6 +110,12 @@
 "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
 "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
 },
+"alex-jones": {
+"desc": "American far-right conspiracy theorist (born 1974)",
+"extract": "Alexander Emerick Jones is an American far-right political commentator and conspiracy theorist. Since at least 2000, he has hosted The Alex Jones Show from Austin, Texas, originally broadcast by the Genesis Communications Network across the United States via AM radio syndication and internet. He is the founder of Infowars and Banned.Video, websites that promote conspiracy theories and fake news. Jones is regarded as one of the most prominent conspiracy theorists in the U.S.",
+"title": "Alex Jones",
+"url": "https://en.wikipedia.org/wiki/Alex_Jones"
+},
 "alexandria-ocasio-cortez": {
 "desc": "American politician and activist (born 1989)",
 "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
@@ -127,6 +133,12 @@
 "extract": "Ali Hosseini Khamenei was an Iranian politician and Shia cleric who served as the supreme leader of Iran from 1989 until his assassination by Israeli airstrikes in 2026. The patriarch of the Khamenei family prior to his death, Khamenei had previously served as the president of Iran from 1981 to 1989. His 36-year tenure makes him Iran's longest-serving supreme leader.",
 "title": "Ali Khamenei",
 "url": "https://en.wikipedia.org/wiki/Ali_Khamenei"
+},
+"alignment-problem": {
+"desc": "Conformance of AI to intended objectives",
+"extract": "In the field of artificial intelligence (AI), alignment aims to steer AI systems toward a person's or group's intended goals, preferences, or ethical principles. An AI system is considered aligned if it advances the intended objectives. A misaligned AI system pursues unintended objectives.",
+"title": "AI alignment",
+"url": "https://en.wikipedia.org/wiki/AI_alignment"
 },
 "alliance-for-regenerative-medicine": {
 "missing": true
@@ -434,6 +446,9 @@
 "title": "Augmented reality",
 "url": "https://en.wikipedia.org/wiki/Augmented_reality"
 },
+"augustus-doricko": {
+"missing": true
+},
 "austin-texas": {
 "desc": "Capital city of Texas, United States",
 "extract": "Austin is the capital city of the U.S. state of Texas. With a population of 961,855 at the 2020 census, it is the 12th-most populous city in the U.S., fifth-most populous city in Texas, and second-most populous U.S. state capital, while the Austin metro area with an estimated 2.55 million residents is the 25th-largest metropolitan area in the nation. Austin is the county seat and most populous city of Travis County, with portions extending into Hays and Williamson counties. Incorporated on December 27, 1839, it has been one of the fastest-growing large cities in the United States since 2010.",
@@ -524,6 +539,9 @@
 "title": "Belt and Road Initiative",
 "url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative"
 },
+"ben-collins": {
+"missing": true
+},
 "benchmarking": {
 "desc": "Comparing business metrics in an industry",
 "extract": "Benchmarking is the practice of comparing business processes and performance metrics to industry bests and best practices from other companies. Dimensions typically measured are quality, time and cost.",
@@ -577,6 +595,12 @@
 "extract": "Biomedical sciences are a set of sciences applying portions of natural science or formal science, or both, to develop knowledge, interventions, or technology that are of use in healthcare or public health. Such disciplines as medical microbiology, clinical virology, clinical epidemiology, genetic epidemiology, and biomedical engineering are medical sciences. In explaining physiological mechanisms operating in pathological processes, however, pathophysiology can be regarded as basic science.",
 "title": "Biomedical sciences",
 "url": "https://en.wikipedia.org/wiki/Biomedical_sciences"
+},
+"bioprinting": {
+"desc": "3D printing to create biomedical parts",
+"extract": "Three-dimensional (3D) bioprinting is the use of 3D printing\u2013like techniques to combine cells, growth factors, bio-inks, and biomaterials to fabricate functional structures that were traditionally used for tissue engineering applications but in recent times have seen increased interest in other applications such as biosensing, and environmental remediation. Generally, 3D bioprinting uses a layer-by-layer method to deposit materials known as bio-inks to create tissue-like structures that are later used in various medical and tissue engineering fields. 3D bioprinting covers an extensive range of bioprinting techniques and biomaterials. Currently, bioprinting can be used to print tissue and org",
+"title": "3D bioprinting",
+"url": "https://en.wikipedia.org/wiki/3D_bioprinting"
 },
 "biorobotics": {
 "desc": "Hybrid of engineering, cybernetics, and robotics",
@@ -935,6 +959,12 @@
 "title": "Cloud computing",
 "url": "https://en.wikipedia.org/wiki/Cloud_computing"
 },
+"cloud-seeding": {
+"desc": "Weather modification that condenses clouds to cause rainfall",
+"extract": "Cloud seeding is a type of weather modification that aims to change the amount or type of precipitation, mitigate hail, or disperse fog. The usual objective is to increase rain or snow, either for its own sake or to prevent precipitation from occurring in days afterward.",
+"title": "Cloud seeding",
+"url": "https://en.wikipedia.org/wiki/Cloud_seeding"
+},
 "cloudflare": {
 "desc": "American technology company",
 "extract": "Cloudflare, Inc., is an American technology company headquartered in San Francisco, California, that provides a range of internet services, including content delivery network (CDN) services, cloud cybersecurity, DDoS mitigation, and ICANN-accredited domain registration. The company's services act primarily as a reverse proxy between website visitors and a customer's hosting provider, improving performance and protecting against malicious traffic.",
@@ -988,6 +1018,12 @@
 "extract": "Color management is the process of ensuring consistent and accurate colors across various devices, such as monitors, printers, and cameras. It involves the use of color profiles, which are standardized descriptions of how colors should be displayed or reproduced.",
 "title": "Color management",
 "url": "https://en.wikipedia.org/wiki/Color_management"
+},
+"colorado-river": {
+"desc": "Major river in the western United States and Mexico",
+"extract": "The Colorado River is one of the principal rivers in the Southwestern United States and in northern Mexico. The 1,450-mile-long (2,330\u00a0km) river, the fifth-longest in the United States, drains an expansive, arid watershed that encompasses parts of seven U.S. states and two Mexican states. The name Colorado derives from the Spanish language for \"colored reddish\" due to its heavy silt load. Starting in the Rocky Mountains of Colorado, it flows generally southwest across the Colorado Plateau and through the Grand Canyon before reaching Lake Mead on the Arizona\u2013Nevada border, where it turns south toward the international border. After entering Mexico, the Colorado approaches the mostly dry Color",
+"title": "Colorado River",
+"url": "https://en.wikipedia.org/wiki/Colorado_River"
 },
 "columbia-university": {
 "desc": "Private university in New York City, New York, US",
@@ -1060,6 +1096,12 @@
 "extract": "In computer science and computer engineering, a computer architecture is the conceptual design and operational structure of a computer system that define how component parts are organized and interact to execute programs efficiently. It is often a general description that ignores precise implementation details. It covers the instruction set architecture, CPU microarchitecture, memory, and input/output systems.",
 "title": "Computer architecture",
 "url": "https://en.wikipedia.org/wiki/Computer_architecture"
+},
+"computer-chip": {
+"desc": "Electronic circuit formed on a small, flat piece of semiconductor material",
+"extract": "An integrated circuit (IC), also known as a microchip or simply chip, is a compact assembly of electronic circuits formed from various electronic components, such as transistors, resistors, and capacitors, and their interconnections. These components are fabricated onto a thin, flat piece (\"chip\") of semiconductor material, most commonly silicon.",
+"title": "Integrated circuit",
+"url": "https://en.wikipedia.org/wiki/Integrated_circuit"
 },
 "computer-monitor": {
 "desc": "Computer output device",
@@ -1364,6 +1406,12 @@
 "title": "Debugging",
 "url": "https://en.wikipedia.org/wiki/Debugging"
 },
+"deepfake": {
+"desc": "Realistic artificially generated media",
+"extract": "Deepfakes are images, videos, or audio that have been edited or generated using artificial intelligence, AI-based tools or audio-video editing software. They may depict real or fictional people and are considered a form of synthetic media, that is media that is usually created by artificial intelligence systems by combining various media elements into a new media artifact.",
+"title": "Deepfake",
+"url": "https://en.wikipedia.org/wiki/Deepfake"
+},
 "deepmind": {
 "desc": "AI research laboratory",
 "extract": "DeepMind Technologies Limited, trading as Google DeepMind or simply DeepMind, is a British-American artificial intelligence (AI) research laboratory which is a subsidiary of Alphabet Inc. Founded in the UK on 15 November 2010, a few weeks after its incorporation, it was acquired by Google in 2014, and merged with Google AI's Google Brain division to become Google DeepMind in April 2023. The company is headquartered in London, with research centres in the United States, Canada, France, Germany, and Switzerland.",
@@ -1462,6 +1510,12 @@
 },
 "disease-elimination": {
 "missing": true
+},
+"disinformation": {
+"desc": "Deliberately misleading information",
+"extract": "Disinformation is false or misleading information deliberately spread to deceive people, or to secure economic or political gain and which may cause public harm. Disinformation is an orchestrated adversarial activity in which actors employ strategic deceptions and media manipulation tactics to advance political, military, or commercial goals. Disinformation is implemented through coordinated campaigns that \"weaponize multiple rhetorical strategies and forms of knowing\u2014including not only falsehoods but also truths, half-truths, and value judgements\u2014to exploit and amplify culture wars and other identity-driven controversies.\"",
+"title": "Disinformation",
+"url": "https://en.wikipedia.org/wiki/Disinformation"
 },
 "disneyland-measles-outbreak": {
 "desc": "Event at Disneyland Resort, California",
@@ -1784,6 +1838,12 @@
 "title": "Employee stock ownership plan",
 "url": "https://en.wikipedia.org/wiki/Employee_stock_ownership_plan"
 },
+"endotoxin": {
+"desc": "Class of molecules found in the outer membrane of gram-negative bacteria",
+"extract": "Lipopolysaccharide (LPS), now more commonly known as endotoxin, is a collective term for components of the outermost membrane of the cell envelope of gram-negative bacteria, such as E. coli and Salmonella with a common structural architecture. Lipopolysaccharides are large molecules consisting of three parts: an outer core polysaccharide termed the O-antigen, an inner core oligosaccharide and lipid A, all covalently linked. In current terminology, the term endotoxin is often used synonymously with LPS, although there are a few endotoxins that are not related to LPS, such as the so-called delta endotoxin proteins produced by Bacillus thuringiensis.",
+"title": "Lipopolysaccharide",
+"url": "https://en.wikipedia.org/wiki/Lipopolysaccharide"
+},
 "endurance-sports": {
 "desc": "Exercising to increase endurance",
 "extract": "Endurance training is the act of exercising to increase endurance. The term endurance training generally refers to training the aerobic system as opposed to the anaerobic system. The need for endurance in sports is often predicated as the need of cardiovascular and simple muscular endurance, but the issue of endurance is far more complex. Endurance can be divided into two categories including: general endurance and specific endurance. Endurance in sport is closely tied to the execution of skill and technique. A well conditioned athlete can be defined as, the athlete who executes their technique consistently and effectively with the least effort. Key for measuring endurance are heart rate, po",
@@ -1819,6 +1879,12 @@
 "extract": "Ernst Waldfried Josef Wenzel Mach was an Austrian physicist and philosopher who contributed to the understanding of the physics of shock waves. The ratio of the speed of a flow or object to that of sound is named the Mach number in his honor. As a philosopher of science, he was a major influence on logical positivism and American pragmatism. Through his criticism of Isaac Newton's theories of space and time, he foreshadowed Albert Einstein's theory of relativity.",
 "title": "Ernst Mach",
 "url": "https://en.wikipedia.org/wiki/Ernst_Mach"
+},
+"ernst-young": {
+"desc": "Multinational professional services network",
+"extract": "EY, previously known as Ernst & Young, is a multinational professional services network that provides assurance, tax, information technology services, consulting, and transactions advice. Along with Deloitte, KPMG and PwC, it is one of the Big Four professional services firms. The EY network is composed of member firms of Ernst & Young Global Limited, a UK company limited by guarantee headquartered in London, England. EY is one of the largest professional services networks in the world.",
+"title": "Ernst & Young",
+"url": "https://en.wikipedia.org/wiki/Ernst_%26_Young"
 },
 "esp32": {
 "desc": "Low-cost, low-power SoC microcontrollers with Bluetooth and Wi-Fi",
@@ -2134,6 +2200,12 @@
 "extract": "The French Resistance was a resistance movement made of a collection of different revolutionary groups that fought the Nazi occupation and the collaborationist Vichy regime in France during the Second World War. Resistance cells were small groups of armed men and women who conducted guerrilla warfare and published underground newspapers. They also provided first-hand intelligence information, and escape networks that helped Allied soldiers and airmen trapped behind Axis lines. The Resistance's men and women came from many parts of French society, including \u00e9migr\u00e9s, academics, students, aristocrats, conservative Roman Catholics, Protestants, Jews, liberals, communists, and some fascists. The ",
 "title": "French Resistance",
 "url": "https://en.wikipedia.org/wiki/French_Resistance"
+},
+"friedrich-merz": {
+"desc": "Chancellor of Germany since 2025",
+"extract": "Joachim-Friedrich Martin Josef Merz is a German politician who has served as Chancellor of Germany since 6 May 2025. He has also served as Leader of the Christian Democratic Union (CDU) since January 2022, leading the CDU/CSU (Union) parliamentary group as Leader of the Opposition in the Bundestag from February 2022 to May 2025.",
+"title": "Friedrich Merz",
+"url": "https://en.wikipedia.org/wiki/Friedrich_Merz"
 },
 "friendship": {
 "desc": "Mutual affection between people",
