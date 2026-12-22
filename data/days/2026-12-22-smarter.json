@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-22",
+ "deep": {
+  "field": "Economics",
+  "topic": "The Lucas Critique",
+  "hook": "Understanding why economic policies often fail because they ignore how people change their behavior in response to those very policies.",
+  "headline": "The Lucas Critique: Why Historical Economic Data Can Mislead Policy Decisions",
+  "why": "The Lucas critique explains why past economic patterns often fail to predict the outcomes of new government policies. It is essential for understanding why simple statistical models frequently break down when rules of the game change.",
+  "points": [
+   {
+    "point": "Historical data alone is insufficient for predicting the effects of new economic policies.",
+    "detail": "The Lucas critique argues that it is naive to predict policy outcomes solely based on historical data, especially highly aggregated information. This is because the decision rules used by households and firms are not structural, meaning they are not invariant to changes in government policy. When the rules of the game change, the behavior of individuals changes as well. Consequently, models that rely on past relationships to forecast the future often produce misleading conclusions. The critique highlights that because economic agents adapt their behavior to new policies, historical correlations cannot be assumed to persist under different policy regimes."
+   },
+   {
+    "point": "Policy changes alter the very structure of the economy, invalidating static forecasting models.",
+    "detail": "Economic models are built on the optimal decision rules of agents, such as consumers or firms. These rules are not fixed; they vary systematically whenever the environment or policy structure changes. If a government implements a new policy, it alters the incentives for these agents, causing them to adjust their behavior. Because the parameters of large-scale macroeconometric models are not policy-invariant, they shift whenever policy changes. Therefore, any attempt to use these models to predict the results of a policy experiment is fundamentally flawed, as the model itself is transformed by the very policy it is trying to evaluate."
+   },
+   {
+    "point": "The Fort Knox example illustrates how ignoring individual incentives leads to faulty policy conclusions.",
+    "detail": "Consider the security at Fort Knox: historical data shows no robberies, suggesting that guards are unnecessary. However, this conclusion is misleading because it ignores the 'deep parameters' of criminal behavior. Criminals currently avoid the fort because the heavy security makes success unlikely. If the government eliminated the guards, criminals would reappraise the costs and benefits of a robbery. The lack of historical robberies is a result of the current policy, not an inherent fact independent of security. To determine the optimal number of guards, one must model the incentives of potential robbers rather than relying on historical statistics that assume behavior remains constant regardless of security levels."
+   },
+   {
+    "point": "Economic analysis must shift toward 'microfoundations' to accurately predict individual behavior.",
+    "detail": "The Lucas critique serves as a negative result, instructing economists on how to avoid flawed analyses. To predict the effect of a policy change, economists should model 'deep parameters'\u2014the fundamental factors relating to preferences, technology, and resource constraints that govern individual behavior. These are known as microfoundations. By modeling these underlying drivers, researchers can predict how individuals will respond to a new policy. Once these individual responses are understood, they can be aggregated to calculate the macroeconomic effects of the policy change. This approach ensures that the analysis accounts for the fact that people adapt their decision-making in response to new government frameworks."
+   },
+   {
+    "point": "Expectations about future policy fundamentally change how firms and households make decisions.",
+    "detail": "The critique is vital for monetary policy, where historical relationships between interest rates and inflation often break down. If a central bank switches from reacting to current inflation to a forward-looking approach, firms and households will adapt their forecasting behavior to this new framework. Because agents incorporate the central bank's forward-looking strategy into their own decision-making, the old historical patterns no longer hold. Different expectation horizons\u2014how far ahead agents look\u2014produce significantly different economic responses to the same policy action. This demonstrates that policy changes alter the structure of the economy, reinforcing the need for models that explicitly account for how agents form expectations about future policy."
+   }
+  ],
+  "image": "",
+  "wiki_title": "Lucas critique",
+  "wiki_url": "https://en.wikipedia.org/wiki/Lucas_critique",
+  "reading": []
+ },
+ "picks": [
+  {
+   "id": "581009aa7525",
+   "url": "https://www.themarginalian.org/2026/12/21/rebecca-west-music/",
+   "title": "How Not to Be a Victim of Time: Rebecca West on Music and Life",
+   "headline": "Rebecca West on using music to reconcile the human struggle with time",
+   "source": "The Marginalian",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 782,
+   "minutes": 3,
+   "bullets": [
+    {
+     "point": "Music serves as a philosophical tool to transcend the anxiety of time and find harmony within the chaotic, intractable fabric of human existence.",
+     "detail": "In her 1941 work 'Black Lamb and Grey Falcon,' Rebecca West argues that music offers a profound alternative to the 'harassed' human experience of time. While literature and art often struggle to capture the totality of life, West suggests that music\u2014specifically the works of Mozart\u2014provides a unique discipline. By avoiding haste and maintaining a steady, deliberate pace, Mozart\u2019s compositions present a vision of the world where humans are no longer victims of time but participants in its harmony. This perspective is not merely a technical musical achievement but a fundamental shift in how we comprehend our existence. West posits that our internal conflict with time prevents us from achieving the clarity and fulfillment that should justify our lives, and that music acts as a shelter, allowing us to process our longings and losses through a more profound, non-verbal medium."
+    },
+    {
+     "point": "The deliberate use of silence in music teaches us to pause the rush of certainty and remain curious about the universe.",
+     "detail": "West contrasts the structured harmony of Mozart with the raw, elemental nature of Bosnian folk songs she encountered during her travels in Yugoslavia. These songs are characterized by long, intentional pauses between musical sentences. West interprets these silences as a confrontation with the universe, where the singer is forced to pause and reflect on the reality they are attempting to address. This structure serves as a metaphor for a balanced life: by halting the 'rush of certainty,' we create space to listen to the silence of the universe. This practice allows for a more contemplative state of being, where one can remain curious and receptive to the truth of one's own identity. For West, this ability to embrace silence is essential for maintaining a harmonious relationship with time, preventing us from becoming overwhelmed by the urgency of our daily struggles."
+    },
+    {
+     "point": "Art and music function as a 'shelter in time,' helping us process the evolution of our lives and the reality of our becoming.",
+     "detail": "Drawing on the insights of marine biologist Ernest Everett Just, who viewed life as a 'time-thing' akin to music, West frames our existence as a story we are constantly writing. She argues that because our lives are hounded by restlessness and urgency, we require the stillness found in music to hear the 'song of life evolution' encoded within us. West\u2019s reflections, written while observing political tensions in Yugoslavia, emphasize that art does not necessarily bring order to the entire universe, but it does provide a 'benediction' that promises that all shall be well. By engaging with music that acknowledges both pleasure and weariness, we can better navigate the 'contrary winds' of the universe. Ultimately, West suggests that the greatest music offers an amelioration of our subterranean struggles, providing a structure that allows us to accept the discipline of time rather than being crushed by it."
+    }
+   ],
+   "room_line": "Rebecca West\u2019s perspective on music as a 'shelter in time' offers a compelling antidote to the modern tendency to view our lives through a lens of constant, anxious urgency.",
+   "ai": true,
+   "image": "https://www.themarginalian.org/wp-content/uploads/2026/01/stellersjay_time_Marginalian.jpg?fit=1200%2C630&ssl=1",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "148301e2a942",
+   "url": "https://asteriskmag.com/issues/16/the-optimal-amount-of-coercion-is-non-zero",
+   "title": "The Optimal Amount of Coercion Is Non-Zero",
+   "headline": "The Rise and Disappearance of Sweden\u2019s Resignation Syndrome",
+   "source": "Asterisk",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 5331,
+   "minutes": 23,
+   "bullets": [
+    {
+     "point": "Resignation syndrome, a mysterious catatonic-like state in refugee children, vanished once policy incentives shifted and investigative reporting exposed widespread parental coercion.",
+     "detail": "Between 2003 and 2005, Sweden saw 424 cases of 'uppgivenhetssyndrom,' where children of asylum seekers became unresponsive and bed-bound. While initially framed by activists and media as a trauma-induced response to the asylum process, the condition lacked biological markers. A 2019 investigative report by Ola Sandstig revealed that some children were feigning illness under parental pressure to secure residency, while others were coached on tactics for self-harm. Following these revelations and a 2015 tightening of asylum protocols that removed the condition's status as a catalyst for residency, cases plummeted from 67 in 2019 to just 8 by 2022. Dr. Karl Sallin, a researcher who previously studied the syndrome, now acknowledges approximately 40 cases of feigned illness, either through intoxication or coercion, highlighting how institutional policy can inadvertently incentivize the performance of psychiatric pathology."
+    },
+    {
+     "point": "The syndrome illustrates the 'looping effect,' where medical diagnoses interact with social expectations, creating a feedback loop between patient behavior and institutional response.",
+     "detail": "The author explores how psychiatric and functional diagnoses often follow a predictable trajectory: a novel problem arises, a hasty consensus on origin is formed, the condition spreads, and eventually, a faction forces a painful reevaluation. In the Swedish case, the 'looping effect'\u2014a concept coined by philosopher Ian Hacking\u2014suggests that the diagnosis itself shaped the children's presentations. Because the Swedish government and activist doctors treated permanent residency as the only 'cure,' families were incentivized to maintain the symptoms. Rachel Aviv\u2019s 2017 New Yorker piece compared these doctors to Aboriginal medicine men, arguing they created a nocebo effect where families believed their children would waste away without a positive residency decision. This dynamic demonstrates how societal narratives and the promise of specific outcomes can influence the manifestation of somatic symptoms in vulnerable populations, complicating the distinction between genuine illness and strategic behavior."
+    },
+    {
+     "point": "The case serves as a cautionary tale regarding the politicization of medical diagnosis and the dangers of ignoring evidence that contradicts a preferred narrative.",
+     "detail": "For years, Swedish society was effectively paralyzed by the political sensitivity of the issue. Skeptics were often labeled bigots, and official documents frequently ignored signs of family dysfunction or potential abuse in favor of the trauma-based narrative. Pediatricians and psychiatrists disagreed on the necessity of hospitalization, yet no serious effort was made to address the underlying family dynamics. The media further romanticized the condition, using images of 'sleeping' children to advocate for refugee rights, which made critical inquiry difficult. Dr. Karl Sallin noted that there was little room to raise dissenting opinions because the topic was so heavily tied to the prestige of those involved. This case underscores the necessity of maintaining scientific rigor in the face of intense social pressure, as the failure to objectively evaluate the syndrome led to years of institutional ineptitude and potential harm to the very children the system intended to protect."
+    }
+   ],
+   "room_line": "The Swedish resignation syndrome case is a masterclass in how institutional incentives and social narratives can inadvertently manufacture a medical crisis.",
+   "ai": true,
+   "image": "https://asteriskmag.com/media/pages/issues/16/the-optimal-amount-of-coercion-is-non-zero/0e72b9a9d0-1797184973/resignation-syndrome-kelsey-osgood-1600x900-crop-sharpen50.png",
+   "date": "2026-12-22"
+  }
+ ]
+}

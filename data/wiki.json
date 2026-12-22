@@ -8,6 +8,12 @@
 "3rs-animals": {
 "missing": true
 },
+"3sat": {
+"desc": "Problem of determining if a Boolean formula could be made true",
+"extract": "In logic and computer science, the Boolean satisfiability problem (sometimes called propositional satisfiability problem and abbreviated SATISFIABILITY, SAT or B-SAT) asks whether there exists an interpretation that satisfies a given Boolean formula. In other words, it asks whether the formula's variables can be consistently replaced by the values TRUE or FALSE to make the formula evaluate to TRUE. If this is the case, the formula is called satisfiable, else unsatisfiable. For example, the formula \"a AND NOT b\" is satisfiable because one can find the values a = TRUE and b = FALSE, which make (a AND NOT b) = TRUE. In contrast, \"a AND NOT a\" is unsatisfiable.",
+"title": "Boolean satisfiability problem",
+"url": "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem"
+},
 "abortion-in-the-united-states": {
 "desc": "",
 "extract": "In the United States, abortion is a divisive issue in politics and culture wars. Prior to the mid-19th century, English common law formed the basis of abortion law in the colonies and the early Republic.",
@@ -34,6 +40,12 @@
 },
 "addy-osmani": {
 "missing": true
+},
+"adolescence": {
+"desc": "Human transition from puberty to adult",
+"extract": "Adolescence is a transitional stage of human physical and psychological development that generally occurs during the period from puberty to adulthood. Adolescence is usually associated with the teenage years, but its physical, psychological or cultural expressions may begin earlier or end later. Puberty typically begins during preadolescence, particularly in females. Physical growth and cognitive development can extend past the teens. Age provides only a rough marker of adolescence, and scholars have not agreed upon a precise definition. Some definitions start as early as 10 and end as late as 30. The World Health Organization definition officially designates adolescence as the phase of life",
+"title": "Adolescence",
+"url": "https://en.wikipedia.org/wiki/Adolescence"
 },
 "adolescent-psychology": {
 "desc": "Human transition from puberty to adult",
@@ -121,6 +133,12 @@
 "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
 "title": "Alexandria Ocasio-Cortez",
 "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+},
+"alexei-navalny": {
+"desc": "Russian opposition leader and activist (1976\u20132024)",
+"extract": "Alexei Anatolyevich Navalny was a Russian opposition leader, anti-corruption activist and political prisoner. He founded the Anti-Corruption Foundation (FBK) in 2011. He was recognised by Amnesty International as a prisoner of conscience and was awarded the Sakharov Prize for his work on human rights.",
+"title": "Alexei Navalny",
+"url": "https://en.wikipedia.org/wiki/Alexei_Navalny"
 },
 "algorithmic-bias": {
 "desc": "Technological phenomenon with social implications",
@@ -256,6 +274,12 @@
 },
 "anthropic-company": {
 "missing": true
+},
+"anti-corruption-foundation": {
+"desc": "Russian nonprofit organization",
+"extract": "The Anti-Corruption Foundation is a non-profit organisation established in 2011 by the Russian opposition figure Alexei Navalny. The FBK published investigations into alleged corruption by high-ranking Russian government officials. The organisation is funded by private donations.",
+"title": "Anti-Corruption Foundation",
+"url": "https://en.wikipedia.org/wiki/Anti-Corruption_Foundation"
 },
 "anti-vaccination-movement": {
 "desc": "",
@@ -583,6 +607,9 @@
 "extract": "Bioethics is both a field of study and professional practice, interested in ethical issues related to health, including those emerging from advances in biology, medicine, and technologies. It proposes the discussion about moral discernment in society and it is often related to medical policy and practice, but also to broader questions as environment, well-being and public health. Bioethics is concerned with the ethical questions that arise in the relationships among life sciences, biotechnology, medicine, politics, law, theology and philosophy. It includes the study of values relating to primary care, other branches of medicine, ethical education in science, animal, and environmental ethics,",
 "title": "Bioethics",
 "url": "https://en.wikipedia.org/wiki/Bioethics"
+},
+"biohacking": {
+"missing": true
 },
 "biological-anthropology": {
 "desc": "Branch of anthropology that studies the physical development of the human species",
@@ -914,6 +941,12 @@
 "title": "Civil Rights Act of 1866",
 "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866"
 },
+"clean-water-act": {
+"desc": "1972 U.S. federal law regulating water pollution",
+"extract": "The Clean Water Act (CWA) is the primary federal law in the United States governing water pollution. Its objective is to restore and maintain the chemical, physical, and biological integrity of the nation's waters; recognizing the primary responsibilities of the states in addressing pollution and providing assistance to states to do so, including funding for publicly owned treatment works for the improvement of wastewater treatment; and maintaining the integrity of wetlands.",
+"title": "Clean Water Act",
+"url": "https://en.wikipedia.org/wiki/Clean_Water_Act"
+},
 "climate-change": {
 "desc": "Human-caused changes to climate on Earth",
 "extract": "Present-day climate change includes both global warming\u2014the ongoing increase in global average temperature\u2014and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate. The modern-day rise in global temperatures is driven by human activities, especially fossil fuel burning since the Industrial Revolution. Fossil fuel use, deforestation, and some agricultural and industrial practices release greenhouse gases. These gases absorb some of the heat that the Earth radiates after it warms from sunlight, warming the lower atmosphere. Earth's atmosphere now has roughly 50% more carbon dioxide, the main gas driving glob",
@@ -1078,6 +1111,12 @@
 "extract": "In theoretical computer science and mathematics, computational complexity theory focuses on classifying computational problems according to their resource usage, and explores the relationships between these classifications. A computational problem is a task solved by a computer and is solvable by mechanical application of mathematical steps, such as an algorithm.",
 "title": "Computational complexity theory",
 "url": "https://en.wikipedia.org/wiki/Computational_complexity_theory"
+},
+"computational-neuroscience": {
+"desc": "Branch of neuroscience",
+"extract": "Computational neuroscience is a branch of\u00a0neuroscience\u00a0which employs mathematics, computer science, theoretical analysis and abstractions of the brain to understand the principles that govern the development, structure, physiology and cognitive abilities of the nervous system.",
+"title": "Computational neuroscience",
+"url": "https://en.wikipedia.org/wiki/Computational_neuroscience"
 },
 "computational-theory-of-mind": {
 "desc": "Family of views in the philosophy of mind",
@@ -1423,6 +1462,12 @@
 "extract": "Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd., doing business as DeepSeek, is a Chinese artificial intelligence (AI) company that is known for releasing open-weight large language models (LLMs) and agentic systems designed for low-cost inference and high efficiency. Based in Hangzhou, Zhejiang, China, DeepSeek is owned and funded by High-Flyer, a Chinese hedge fund.",
 "title": "DeepSeek",
 "url": "https://en.wikipedia.org/wiki/DeepSeek"
+},
+"defense-industry": {
+"desc": "Industrial sector which manufactures weapons and military technology and equipment",
+"extract": "The arms industry, also known as the defense industry or military industry is a global industry which manufactures and sells weapons and other military technology to a variety of customers, including the armed forces of states and civilian individuals and organizations. Products of the arms industry include weapons, munitions, weapons platforms, communications systems, and other electronics, and related equipment. The arms industry also provides defense-related services, such as logistical and operational support. As a matter of policy, many governments of industrialized countries maintain or support a network of organizations, facilities, and resources to produce weapons and equipment for t",
+"title": "Arms industry",
+"url": "https://en.wikipedia.org/wiki/Arms_industry"
 },
 "defense-industry-of-the-united-states": {
 "desc": "",
@@ -1970,6 +2015,12 @@
 "title": "Expert",
 "url": "https://en.wikipedia.org/wiki/Expert"
 },
+"exponential-time-hypothesis": {
+"desc": "Unproven computational hardness assumption",
+"extract": "In computational complexity theory, the exponential time hypothesis (ETH) states that satisfiability of 3-CNF Boolean formulas (3-SAT) cannot be solved in subexponential time,. More precisely, the usual form of the hypothesis asserts the existence of a number such that all algorithms that correctly solve 3-SAT require time at least ETH is a computational hardness assumption proposed by Russell Impagliazzo and Ramamohan Paturi in 1999 and elaborated on, with Francis Zane, in 2001.",
+"title": "Exponential time hypothesis",
+"url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis"
+},
 "export-control": {
 "desc": "Legislation regulating the export of harmful items",
 "extract": "Export control is legislation that regulates the export of goods, software and technology. Some items could potentially be useful for purposes that are contrary to the interest of the exporting country. These items are considered to be controlled. The export of controlled item is regulated to restrict the harmful use of those items. Many governments implement export controls. Typically, legislation lists and classifies the controlled items, classifies the destinations, and requires exporters to apply for a licence to a local government department.",
@@ -2125,6 +2176,12 @@
 "extract": "Foreign exchange reserves are cash and other reserve assets such as gold and silver held by a central bank or other monetary authority that are primarily available to balance payments of the country, influence the foreign exchange rate of its currency, and to maintain confidence in financial markets. Reserves are held in one or more reserve currencies, mostly the United States dollar and to a lesser extent the euro.",
 "title": "Foreign exchange reserves",
 "url": "https://en.wikipedia.org/wiki/Foreign_exchange_reserves"
+},
+"foreign-policy": {
+"desc": "Government strategy in relating with other nations",
+"extract": "Foreign policy, also known as external policy, is the set of strategies and actions a state employs in its interactions with other states, unions, and international entities. It encompasses a wide range of objectives, including defense and security, economic benefits, and humanitarian assistance. The formulation of foreign policy is influenced by various factors such as domestic considerations, the behavior of other states, and geopolitical strategies. Historically, the practice of foreign policy has evolved from managing short-term crises to addressing long-term international relations, with diplomatic corps playing a crucial role in its development.",
+"title": "Foreign policy",
+"url": "https://en.wikipedia.org/wiki/Foreign_policy"
 },
 "foreign-policy-of-china": {
 "desc": "",
@@ -2315,6 +2372,12 @@
 "title": "Genomics",
 "url": "https://en.wikipedia.org/wiki/Genomics"
 },
+"geoengineering": {
+"desc": "Deliberate and large-scale intervention in Earth's climate system",
+"extract": "Geoengineering is the use of deliberate large-scale interventions in the Earth\u2019s climate system intended to counteract human-caused climate change. The term commonly encompasses two broad categories: large-scale carbon dioxide removal (CDR) and solar radiation modification (SRM). CDR involves techniques to remove carbon dioxide from the atmosphere and is generally considered a form of climate change mitigation. SRM aims to reduce global warming by reflecting a small portion of sunlight away from Earth and back into space. Although historically grouped together, these approaches differ substantially in mechanisms, timelines, and risk profiles, and are now typically discussed separately. Some ",
+"title": "Geoengineering",
+"url": "https://en.wikipedia.org/wiki/Geoengineering"
+},
 "geopolitics": {
 "desc": "Study of geography's effects on politics",
 "extract": "Geopolitics is the study of the effects of Earth's geography on politics and international relations. Geopolitics usually refers to countries and relations between them; it may also focus on two other kinds of states: de facto independent states with limited international recognition and relations between sub-national geopolitical entities, such as the federated states that make up a federation, confederation, or a quasi-federal system.",
@@ -2392,6 +2455,18 @@
 "extract": "A government shutdown occurs when the legislative branch does not pass key bills which fund or authorize the operations of the executive branch, resulting in the cessation of some or all operations of a government. Government shutdowns can reduce public trust in politics.",
 "title": "Government shutdown",
 "url": "https://en.wikipedia.org/wiki/Government_shutdown"
+},
+"grand-staircase-escalante-national-monument": {
+"desc": "National monument in Utah, United States",
+"extract": "The Grand Staircase\u2013Escalante National Monument (GSENM) is a United States national monument protecting the Grand Staircase, the Kaiparowits Plateau, and the Canyons of the Escalante in southern Utah. It was established in 1996 by President Bill Clinton under the authority of the Antiquities Act with 1.7 million acres of land, later expanded to 1,880,461 acres (7,610\u00a0km2). In 2017, the monument's size was reduced by half in a succeeding presidential proclamation, and it was restored in 2021. President Trump again cut out most of the monument by proclamation on July 13, 2026. The land is among the most remote in the country; it was the last to be mapped in the contiguous United States.",
+"title": "Grand Staircase\u2013Escalante National Monument",
+"url": "https://en.wikipedia.org/wiki/Grand_Staircase%E2%80%93Escalante_National_Monument"
+},
+"grand-theft-auto-vi": {
+"desc": "2026 video game",
+"extract": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Florida, the story follows Jason Duval and Lucia Caminos as they lead a life of crime to secure a better future for themselves and their son, Tom\u00e1s. After a botched score, they uncover a state-wide criminal conspiracy and are forced to flee police persecution as fugitives.",
+"title": "Grand Theft Auto VI",
+"url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
 },
 "graphics-processing-unit": {
 "desc": "Specialized electronic circuit that accelerates graphics",
