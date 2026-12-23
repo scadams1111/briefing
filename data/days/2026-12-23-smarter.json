@@ -1,12 +1,60 @@
 {
  "date": "2026-12-23",
- "deep": null,
+ "deep": {
+  "field": "Psychology",
+  "topic": "Cognitive Dissonance",
+  "hook": "Understanding this psychological tension explains why humans frequently double down on false beliefs rather than admitting they were wrong when presented with contradictory evidence.",
+  "headline": "Understanding Cognitive Dissonance: Why Our Brains Crave Internal Consistency",
+  "why": "Cognitive dissonance explains the psychological stress we feel when our actions clash with our beliefs. This phenomenon influences everything from how we consume news to how we justify our daily habits.",
+  "points": [
+   {
+    "point": "Cognitive dissonance is the mental discomfort experienced when holding conflicting beliefs, attitudes, or behaviors.",
+    "detail": "Introduced by Leon Festinger in 1957, this theory describes a state of psychological stress that occurs when a person's cognitions\u2014which include ideas, values, feelings, and actions\u2014are inconsistent. For example, if you believe in the importance of health but eat unhealthy food, the clash between that belief and your action creates dissonance. Because humans strive for internal consistency to function effectively in the real world, this state of tension is naturally unpleasant. When new information challenges existing beliefs or when we act in ways that contradict our values, we experience this mental phenomenon, which serves as a powerful motivator to change our thoughts or behaviors to restore a sense of balance."
+   },
+   {
+    "point": "The magnitude of dissonance depends on the personal importance of the conflicting elements and their ratio.",
+    "detail": "The intensity of the discomfort felt is not uniform; it is determined by two main factors. First, the importance of the cognitions involved: the more value a person places on the conflicting beliefs or actions, the greater the resulting stress. Second, the ratio of dissonant to consonant elements matters. If a person has many consistent thoughts that outweigh the inconsistent ones, the discomfort remains manageable. However, when dissonant factors become abundant, the mental unease increases. Because this is a subjective experience, there is no objective way to measure it, but individuals generally possess a threshold of acceptable discomfort before they feel compelled to act to resolve the contradiction."
+   },
+   {
+    "point": "People naturally attempt to reduce dissonance by changing their actions, beliefs, or by justifying the conflict.",
+    "detail": "To alleviate the stress of inconsistency, individuals employ several strategies to restore harmony. One can change the behavior itself, such as deciding to stop eating unhealthy food. Alternatively, one might justify the behavior by adding new cognitions, like promising to exercise more to compensate for the poor diet. Another common approach is to rationalize the inconsistency by changing a belief, such as convincing oneself that the behavior is acceptable in certain situations. Finally, people may simply ignore or deny information that conflicts with their existing views. These mental maneuvers allow individuals to maintain a positive self-image and avoid the persistent psychological tension that arises when reality fails to align with their expectations."
+   },
+   {
+    "point": "Selective exposure is a strategy used to avoid information that increases cognitive dissonance.",
+    "detail": "People often actively choose to consume media, news, or experiences that align with their current beliefs while avoiding information that challenges them. This behavior, known as selective exposure, is driven by the desire to avoid the discomfort of dissonance. Research shows that individuals prefer media that confirms their existing mood or political views. For instance, studies indicate that people trust news sources more when they are attitudinally consistent, regardless of the source's actual credibility. By surrounding themselves with consonant information\u2014information that agrees with their existing state\u2014people protect themselves from the negative emotions associated with encountering contradictory facts, effectively shielding their established worldview from the stress of being proven wrong."
+   },
+   {
+    "point": "Cognitive dissonance theory provides a framework for understanding human biases and facilitating behavioral change.",
+    "detail": "Festinger's theory remains one of the most influential concepts in social psychology because it explains why humans often act in ways that seem irrational. It sheds light on biases like the 'just-world fallacy'\u2014the belief that people get what they deserve\u2014and confirmation bias, where we interpret information to support what we already think. Beyond explaining these tendencies, the theory is used as a tool for intervention. By understanding how people reframe situations to reduce discomfort, experts can shape pro-social behaviors or work to deradicalize extremists. Ultimately, the theory highlights that our behavior is often a continuous effort to reconcile our internal world with the external reality, ensuring we can function despite the inevitable contradictions we encounter."
+   }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Greek_uc_psi_icon.svg/1280px-Greek_uc_psi_icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki_title": "Cognitive dissonance",
+  "wiki_url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+  "reading": [
+   {
+    "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+    "title": "The Myth of Closure",
+    "source": "The Marginalian"
+   },
+   {
+    "url": "https://bigthink.com/the-well/the-classroom-skill-were-forgetting-to-teach/",
+    "title": "America has spent generations teaching children to know the answers. New research asks if it\u2019s time to teach them how to not know.",
+    "source": "Big Think"
+   },
+   {
+    "url": "https://fs.blog/knowledge-project-podcast/kaz-nejatian/",
+    "title": "Truth Over Feelings: Inside Opendoor\u2019s Turnaround",
+    "source": "Farnam Street"
+   }
+  ]
+ },
  "picks": [
   {
    "id": "7dec0db448c1",
    "url": "https://psyche.co/ideas/the-ethics-of-having-a-good-time-at-disney-world-florida",
    "title": "The ethics of having a good time at Disney World, Florida",
-   "headline": "The ethics of having a good time at Disney World, Florida",
+   "headline": "The Ethical Tension of Finding Universal Values Within a Profit-Driven Corporate Environment",
    "source": "Psyche",
    "topic": "smarter",
    "topic_name": "Get smarter",
@@ -14,28 +62,36 @@
    "minutes": 9,
    "bullets": [
     {
-     "point": "The sun has set on Orlando, Florida, the theme-park capital of the world.",
-     "detail": "The sun has set on Orlando, Florida, the theme-park capital of the world. Inside one of those parks, Walt Disney World\u2019s EPCOT, thousands of visitors make their way toward a manmade lagoon surrounded by pavilions representing cultures and histories from around the world. Of the many times that I have visited Disney World with my family, some of my favourite moments have come at this point in our trip, while we prepare for EPCOT\u2019s fireworks display to begin. My daughter is generally sitting in her mobility chair as the rest of the family debriefs about the day\u2019s activities, our legs tired from all the time we\u2019ve spent on our feet. The temperature has usually cooled off a bit, and the collective nature of the experience is palpable. Around us, families and groups of friends are huddled together, anticipating the start of the show. Everyone on this Earth is part of the great Symphony of Us. Each of us a unique instrument playing harmony to one another. And even though we are all playing different parts, it\u2019s our unified heartbeat that connects us, reminding us that we are more alike than we are different. A rhapsody of rhythms that unites us\u2026"
+     "point": "The author argues that corporate-manufactured experiences can still provide genuine, meaningful human connection despite the underlying profit motives of the Walt Disney Company.",
+     "detail": "The author explores the tension between enjoying Disney World\u2019s 'Symphony of Us' messaging\u2014which promotes cosmopolitan values and common humanity\u2014and the reality that it is a product sold by a corporation focused on profit maximization. Drawing on John Kenneth Galbraith\u2019s 'dependence effect,' the author acknowledges that Disney actively manufactures the desire for these experiences. However, the author finds common ground with economist Friedrich Hayek, suggesting that the origin of a desire is less important than whether its satisfaction improves one's life. For the author, the park's universalistic design allows for shared family experiences that are difficult to replicate elsewhere, even if the corporation\u2019s history of labor controversies, such as the 2024 union negotiations where 73% of employees struggled to cover basic living expenses, and its past reliance on racist or sexist tropes, remains deeply problematic and worthy of ongoing public criticism."
     },
     {
-     "point": "Everyone on this Earth is part of the great Symphony of Us.",
-     "detail": "Everyone on this Earth is part of the great Symphony of Us. Each of us a unique instrument playing harmony to one another. And even though we are all playing different parts, it\u2019s our unified heartbeat that connects us, reminding us that we are more alike than we are different. A rhapsody of rhythms that unites us and connects us through commonalities of the heart. It\u2019s high-minded, sentimental stuff for a theme park with rides featuring a talking snowman and a rat who becomes a chef. But at a time of rising scepticism about multiculturalism and universal values, it\u2019s also a message that has come to resonate with me."
+     "point": "Universal design in theme parks provides rare accessibility for families with diverse developmental needs, creating value that transcends the commercial context of the experience.",
+     "detail": "The author highlights that Disney parks offer a unique environment where family members with varying developmental trajectories and physical abilities can engage together. While natural settings like the Grand Canyon or urban centers like Las Vegas often present significant accessibility or interest gaps for families with disabled members, Disney\u2019s infrastructure allows for inclusive participation. The author notes that attractions like 'It\u2019s a Small World' or 'The Haunted Mansion' are designed to be engaging for adults while remaining accessible for children, regardless of their specific interests or developmental stages. This functional inclusivity creates a sense of shared experience that the author argues is not trivial. By providing a space where a family can exist on equal terms, the park creates memories that the author feels are distinct from the corporate machinery that produced them, even while acknowledging the inherent risk of trusting a company with a mixed ethical record."
     },
     {
-     "point": "It\u2019s high-minded, sentimental stuff for a theme park with rides featuring a talking snowman and a rat who becomes a chef.",
-     "detail": "It\u2019s high-minded, sentimental stuff for a theme park with rides featuring a talking snowman and a rat who becomes a chef. But at a time of rising scepticism about multiculturalism and universal values, it\u2019s also a message that has come to resonate with me. Like many families, we have formed meaningful memories at Disney World because of the entertainment-rich environment the Disney company has created. Its theme parks are enjoyable, in part, because they appeal to each member of my family. But our Disney memories are also meaningful because Disney World reflects my values: this is a place that is ostensibly committed to the idea that we are all, in some sense, citizens of the world bound together by a common humanity. It\u2019s a simple ideal. But it\u2019s one I believe in deeply and strive to embody, however imperfectly, in my life."
+     "point": "Corporate consumption of aspirational values does not absolve a company of its historical or ongoing ethical failures regarding labor and cultural representation.",
+     "detail": "The author emphasizes that finding personal value in Disney\u2019s parks does not equate to an endorsement of the company\u2019s broader corporate behavior. The article catalogs a history of criticism against Disney, including labor disputes dating back to the 1941 animators' strike, recent layoffs, and the perpetuation of harmful stereotypes in films like 'Dumbo,' 'Aladdin,' and 'Peter Pan.' Furthermore, the author notes that Disney\u2019s portrayals of women have historically reinforced narrow, often exclusionary beauty standards. The author concludes that these experiences should not be seen as a redemption of the company, but rather as a reason to hold the corporation to a higher standard. The author suggests that because we are all 'mixed bags,' it is acceptable to appreciate aspirational moments of human connection while simultaneously maintaining a critical stance toward the profit-seeking entities that facilitate them, ultimately challenging Disney to live up to the cosmopolitan ideals it promotes."
     }
    ],
-   "room_line": "",
-   "ai": false,
+   "room_line": "It is a fascinating paradox that we can derive genuine, inclusive human value from a corporate product that simultaneously struggles to reconcile its own labor and cultural history.",
+   "ai": true,
    "image": "https://images.aeonmedia.co/images/ff18a74b-939d-4635-bdde-6e865b0ee1ad/sz-final-gettyimages-2254333607.jpg?top=138&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=jpeg",
-   "date": "2026-12-23"
+   "date": "2026-12-23",
+   "tags": [
+    "The Walt Disney Company",
+    "Walt Disney World",
+    "John Kenneth Galbraith",
+    "Friedrich Hayek",
+    "Dependence effect",
+    "Cosmopolitanism"
+   ]
   },
   {
    "id": "9efe4d0963c8",
    "url": "https://www.smithsonianmag.com/smart-news/scientists-flew-a-drone-through-whale-blows-to-collect-the-creatures-snot-its-a-promising-new-way-to-sample-the-animals-dna-180989994/",
    "title": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
-   "headline": "Scientists Flew a Drone Through Whale Blows to Collect the Creatures' Snot. It's a Promising New Way to Sample the Animals' DNA",
+   "headline": "Drone-based whale snot collection enables non-invasive whole-genome sequencing",
    "source": "Smithsonian",
    "topic": "smarter",
    "topic_name": "Get smarter",
@@ -43,22 +99,29 @@
    "minutes": 4,
    "bullets": [
     {
-     "point": "When scientists want to collect DNA from whales, they usually steer a boat close to an animal, then shoot it with a special dart that cuts away a small chunk\u2026",
-     "detail": "When scientists want to collect DNA from whales, they usually steer a boat close to an animal, then shoot it with a special dart that cuts away a small chunk of skin and blubber. But the process can stress the creatures, and it\u2019s not allowed everywhere or for all species. Now, researchers say they have developed a new, non-invasive way of collecting genetic information from the hulking marine mammals. They can attach sterile petri dishes to small commercial drones, then fly them through blows\u2014the powerful exhales the creatures release through their blowholes when they surface\u2014to collect whale snot. This snot can then be used to sequence a whale\u2019s entire genome, or its complete set of genetic instructions, revealing important information about individual whale health, genetic diversity, inbreeding, population size and more."
+     "point": "Researchers successfully sequenced whole whale genomes using DNA collected from drone-captured respiratory blow, providing a viable, non-invasive alternative to traditional biopsy darting.",
+     "detail": "A study published in Molecular Ecology Resources details a method where sterile petri dishes are attached to commercial drones and flown through whale blows to collect mucus. Between 2022 and 2023, the team collected 58 samples from 26 humpback whales in British Columbia, successfully sequencing 22 whole genomes. The blow-derived genomes matched biopsy samples taken from the same individuals, confirming the method's accuracy in determining sex and genetic diversity. This technique minimizes animal stress, as researchers observed almost no behavioral response from the whales, unlike the invasive darting method that involves cutting skin and blubber. The study significantly expands the available genomic data for North Pacific humpback whales, which previously had only one publicly available whole genome."
     },
     {
-     "point": "Now, researchers say they have developed a new, non-invasive way of collecting genetic information from the hulking marine mammals.",
-     "detail": "Now, researchers say they have developed a new, non-invasive way of collecting genetic information from the hulking marine mammals. They can attach sterile petri dishes to small commercial drones, then fly them through blows\u2014the powerful exhales the creatures release through their blowholes when they surface\u2014to collect whale snot. This snot can then be used to sequence a whale\u2019s entire genome, or its complete set of genetic instructions, revealing important information about individual whale health, genetic diversity, inbreeding, population size and more. The novel technique, described in a study published November 17 in the journal Molecular Ecology Resources, could help inform conservation efforts moving forward without causing unnecessary stress for the whales."
+     "point": "The drone sampling method captures both host DNA and respiratory microbiome data, offering insights into whale health, pathogen presence, and social structures.",
+     "detail": "Analysis of the collected samples revealed that 84 percent of the DNA originated from the whales, while 16 percent came from microorganisms within their respiratory tracts. This dual-data capture allows for the assessment of population genetic resilience, inbreeding, and microbiome health. Beyond basic genomics, the method has proven effective for disease surveillance; researchers previously used similar techniques to detect the deadly cetacean morbillivirus in Arctic waters. Looking ahead, the research team plans to utilize these genomes to map kinship networks and social bonds within whale populations. By identifying whether foraging groups are related or long-term social partners, scientists can better understand the complex behavioral ecology of these marine mammals without the ethical and logistical constraints associated with traditional tissue sampling."
     },
     {
-     "point": "The novel technique, described in a study published November 17 in the journal Molecular Ecology Resources, could help inform conservation efforts moving forward without causing unnecessary stress for the whales.",
-     "detail": "The novel technique, described in a study published November 17 in the journal Molecular Ecology Resources, could help inform conservation efforts moving forward without causing unnecessary stress for the whales. \u201cTo have an understanding of the genetic resilience of a population of animals is really important for their long-term protection,\u201d lead author \u00c9adin O\u2019Mahony, a conservation biologist with the University of St. Andrews in Scotland and the North Coast Cetacean Society in Canada, tells the Canadian Press\u2019 Brieanna Charlebois."
+     "point": "While not a total replacement for biopsies, drone-based sampling expands the scenarios where genetic material can be ethically and effectively obtained.",
+     "detail": "Lead author \u00c9adin O\u2019Mahony of the University of St. Andrews notes that while blow sampling will not entirely replace traditional biopsies, it provides a crucial tool for conservation in sensitive or restricted areas. The method is particularly useful for monitoring populations where invasive sampling is prohibited or where the stress of darting is deemed unacceptable. The study highlights that the technique is highly precise, requiring the drone to be positioned carefully behind the blowhole to ensure samples are captured from a single individual. By combining this genetic data with photographic identification of whale flukes, researchers can build comprehensive longitudinal studies. This approach represents a significant advancement in wildlife monitoring technology, balancing the need for rigorous scientific data with the growing imperative to minimize human interference in the lives of protected marine species."
     }
    ],
-   "room_line": "",
-   "ai": false,
+   "room_line": "This drone-based approach to non-invasive genomics is a masterclass in refining field research methods to balance high-quality data collection with animal welfare standards.",
+   "ai": true,
    "image": "https://th-thumbnailer.cdn-si-edu.com/KRuBEiwSUCCDALVJf-U-x_IJ9E8=/fit-in/1600x0/filters:focal(2690x1793:2691x1794)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1c/5b/1c5b22a0-9839-4768-9bf8-c33d298c0a27/drone-blow-sampling-nccs.jpeg",
-   "date": "2026-12-23"
+   "date": "2026-12-23",
+   "tags": [
+    "Whale",
+    "Unmanned aerial vehicle",
+    "Genomics",
+    "Conservation biology",
+    "Microbiome"
+   ]
   }
  ]
 }
