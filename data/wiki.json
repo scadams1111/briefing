@@ -452,6 +452,12 @@
 "title": "Attention deficit hyperactivity disorder",
 "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
 },
+"attention-economy": {
+"desc": "Economic view of human attention as a commodity",
+"extract": "The attention economy refers to the incentives of advertising-driven companies, in particular, to maximize the time and attention their users give to their product.",
+"title": "Attention economy",
+"url": "https://en.wikipedia.org/wiki/Attention_economy"
+},
 "atul-gawande": {
 "desc": "American surgeon (born 1965)",
 "extract": "Atul Atmaram Gawande is an American surgeon, writer, and public health researcher. He practices general and endocrine surgery at Brigham and Women's Hospital in Boston, Massachusetts. He is a professor in the Department of Health Policy and Management at the Harvard T.H. Chan School of Public Health and the Samuel O. Thier Professor of Surgery at Harvard Medical School.",
@@ -901,6 +907,9 @@
 "extract": "Chaco Culture National Historical Park is a United States National Historical Park in the American Southwest hosting a large concentration of pre-Columbian Indigenous ruins of pueblos. The park is in northwestern New Mexico, between Albuquerque and Farmington, in a remote canyon cut by the Chaco Wash. Containing the most sweeping collection of ancient ruins north of Mexico, the park preserves one of the most important cultural and historical areas in the United States.",
 "title": "Chaco Culture National Historical Park",
 "url": "https://en.wikipedia.org/wiki/Chaco_Culture_National_Historical_Park"
+},
+"charity": {
+"missing": true
 },
 "charlie-munger": {
 "desc": "American businessman (1924\u20132023)",
@@ -1574,6 +1583,12 @@
 "title": "Dissent Channel",
 "url": "https://en.wikipedia.org/wiki/Dissent_Channel"
 },
+"district-of-columbia-v-heller": {
+"desc": "2008 United States Supreme Court case",
+"extract": "District of Columbia v. Heller, 554 U.S. 570 (2008), is a landmark decision of the Supreme Court of the United States. It ruled that the Second Amendment to the U.S. Constitution protects an individual's right to keep and bear arms\u2014unconnected with service in a militia\u2014for traditionally lawful purposes such as self-defense within the home, and that the District of Columbia's handgun ban and requirement that lawfully owned rifles and shotguns be kept \"unloaded and disassembled or bound by a trigger lock\" violated this guarantee. It also stated that the right to bear arms is not unlimited and that certain restrictions on guns and gun ownership were permissible. It was the first Supreme Court c",
+"title": "District of Columbia v. Heller",
+"url": "https://en.wikipedia.org/wiki/District_of_Columbia_v._Heller"
+},
 "diversity-equity-and-inclusion": {
 "desc": "Organizational frameworks and programs",
 "extract": "Diversity, equity, and inclusion are organizational frameworks that seek to promote the fair treatment of groups that have historically been underrepresented, marginalized, or subject to discrimination based on identity or disability. These three notions together represent \"three closely linked values\", which organizations seek to institutionalize through DEI frameworks.",
@@ -1985,6 +2000,12 @@
 "title": "Evolutionary biology",
 "url": "https://en.wikipedia.org/wiki/Evolutionary_biology"
 },
+"executive-function": {
+"desc": "Cognitive processes necessary for control of behavior",
+"extract": "In cognitive science and neuropsychology, executive functions are a set of cognitive processes that support goal-directed behavior, by regulating thoughts and actions through cognitive control, selecting and successfully monitoring actions that facilitate the attainment of chosen objectives. Executive functions include basic cognitive processes such as attentional control, cognitive inhibition, inhibitory control, working memory, and cognitive flexibility. Higher-order executive functions require the simultaneous use of multiple basic executive functions and include planning and fluid intelligence.",
+"title": "Executive functions",
+"url": "https://en.wikipedia.org/wiki/Executive_functions"
+},
 "existential-risk": {
 "desc": "Hypothetical global-scale disaster risk",
 "extract": "A global catastrophic risk or a doomsday scenario is a hypothetical event that could damage human well-being on a global scale, endangering or even destroying modern civilization. Existential risk is a related term limited to events that could cause full-blown human extinction or permanently and drastically curtail humanity's existence or potential.",
@@ -2170,6 +2191,12 @@
 "extract": "Foreign Affairs is an American journal of international relations and U.S. foreign policy, published by the Council on Foreign Relations, a nonprofit, nonpartisan, membership organization and think tank specializing in U.S. foreign policy and international affairs. Founded on 15 September 1922, the print magazine is published every two months, while the website publishes articles daily and anthologies every other month.",
 "title": "Foreign Affairs",
 "url": "https://en.wikipedia.org/wiki/Foreign_Affairs"
+},
+"foreign-direct-investment": {
+"desc": "Cross-border investment giving a foreign investor lasting control of an enterprise",
+"extract": "Foreign direct investment (FDI) is an ownership stake in a company, made by a foreign investor, company, or government from another country. More specifically, it describes a controlling ownership of an asset in one country by an entity based in another country. The magnitude and extent of control, therefore, distinguishes it from a foreign portfolio investment or foreign indirect investment. Foreign direct investment includes expanding operations or purchasing a company in the target country.",
+"title": "Foreign direct investment",
+"url": "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 },
 "foreign-exchange-reserves": {
 "desc": "Money held by a central bank to pay debts, if needed",
@@ -2390,6 +2417,12 @@
 "title": "George F. Kennan",
 "url": "https://en.wikipedia.org/wiki/George_F._Kennan"
 },
+"geospatial-analysis": {
+"desc": "Techniques to study geometric data",
+"extract": "Spatial analysis is any of the formal techniques which study entities using their topological, geometric, or geographic properties, primarily used in urban design. Spatial analysis includes a variety of techniques using different analytic approaches, especially spatial statistics. It may be applied in fields as diverse as astronomy, with its studies of the placement of galaxies in the cosmos, or to chip fabrication engineering, with its use of \"place and route\" algorithms to build complex wiring structures. In a more restricted sense, spatial analysis is geospatial analysis, the technique applied to structures at the human scale, most notably in the analysis of geographic data. It may also a",
+"title": "Spatial analysis",
+"url": "https://en.wikipedia.org/wiki/Spatial_analysis"
+},
 "geriatrics": {
 "desc": "Medical specialty that focuses on health care of elderly people",
 "extract": "Geriatrics, or geriatric medicine, is a medical specialty focused on addressing the unique health needs of older adults. The term geriatrics originates from the Greek \u03b3\u03ad\u03c1\u03c9\u03bd geron meaning \"old man\", and \u03b9\u03b1\u03c4\u03c1\u03cc\u03c2 iatros meaning \"healer\". It aims to promote health by preventing, diagnosing and treating disease in older adults. Older adults may be healthy, but they're more likely to have chronic health concerns and require more medical care. There is no defined age at which patients may be under the care of a geriatrician, or geriatric physician, a physician who specializes in the care of older people. Rather, this decision is guided by individual patient needs and the caregiving structures availa",
@@ -2444,6 +2477,12 @@
 "title": "Google DeepMind",
 "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
 },
+"google-research": {
+"desc": "Research division of Google",
+"extract": "Google Research is the research division of Google, a subsidiary of Alphabet. According to its official website, Google Research publishes findings, releases open-source software, and applies research results within Google products and services as well as within the wider scientific community.",
+"title": "Google Research",
+"url": "https://en.wikipedia.org/wiki/Google_Research"
+},
 "government-pension-fund-of-norway": {
 "desc": "Norwegian sovereign-wealth fund",
 "extract": "The Government Pension Fund of Norway is the sovereign wealth fund collectively owned by the Government of Norway. It consists of two entirely separate sovereign wealth funds: the Government Pension Fund Global and the Government Pension Fund Norway.",
@@ -2492,6 +2531,12 @@
 "title": "Gross domestic product",
 "url": "https://en.wikipedia.org/wiki/Gross_domestic_product"
 },
+"gun-control-in-the-united-states": {
+"desc": "",
+"extract": "In the context of gun violence in the United States, there are two primary opposing ideologies regarding private firearm ownership: gun control and gun rights.",
+"title": "Gun politics in the United States",
+"url": "https://en.wikipedia.org/wiki/Gun_politics_in_the_United_States"
+},
 "h5n1": {
 "desc": "Subtype of influenza A virus",
 "extract": "Influenza A virus subtype H5N1 (A/H5N1) is a subtype of the influenza A virus that causes the disease avian influenza. It is enzootic in many bird populations, and also panzootic. A/H5N1 virus can also infect mammals that have been exposed to infected birds; in these cases, symptoms can be severe or fatal.",
@@ -2509,6 +2554,12 @@
 "extract": "Hala Alyan is a Palestinian-American writer, poet, and clinical psychologist specializing in trauma, addiction, and cross-cultural behavior. She is the author of the novels Salt Houses (2017) and The Arsonists' City (2021), the memoir I'll Tell You When I'm Home (2025), and five poetry collections.",
 "title": "Hala Alyan",
 "url": "https://en.wikipedia.org/wiki/Hala_Alyan"
+},
+"hamas": {
+"desc": "Islamist Palestinian political and paramilitary organization",
+"extract": "The Islamic Resistance Movement, abbreviated Hamas, is a Sunni Islamist Palestinian nationalist political organisation with a military wing known as the al-Qassam Brigades. It has governed the Israeli-occupied Gaza Strip since 2007. Hamas and Israel have engaged in the protracted Gaza\u2013Israel conflict, as part of the broader Israeli\u2013Palestinian conflict. In 2023, Hamas launched the surprise October 7 attacks on Israel, resulting in Israel occupying much of the Gaza Strip. In July 2026, it announced the resignation of its civilian administration under the Gaza peace plan and US president Donald Trump announced that his Board of Peace had reached an agreement to disarm Hamas.",
+"title": "Hamas",
+"url": "https://en.wikipedia.org/wiki/Hamas"
 },
 "handwriting": {
 "desc": "Writing created by a person with a writing implement",
@@ -2600,6 +2651,12 @@
 "title": "Herd immunity",
 "url": "https://en.wikipedia.org/wiki/Herd_immunity"
 },
+"hezbollah": {
+"desc": "Islamist movement and militant group based in Lebanon",
+"extract": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament. Its armed strength was assessed to be equivalent to that of a medium-sized army in 2016.",
+"title": "Hezbollah",
+"url": "https://en.wikipedia.org/wiki/Hezbollah"
+},
 "higher-education-in-the-united-states": {
 "desc": "Tertiary education in the United States",
 "extract": "In the United States, higher education is an optional stage of formal learning following secondary education. It is also referred to as post-secondary education, third-stage, third-level, or tertiary education. It covers stages 5 to 8 on the international ISCED 2011 scale. It is delivered at 3,931 Title\u00a0IV degree-granting institutions, known as colleges or universities. These may be public or private universities, research universities, liberal arts colleges, community colleges, or for-profit colleges. U.S. higher education is loosely regulated by the government and by several third-party organizations and is in the process of being even more decentralized.",
@@ -2684,6 +2741,12 @@
 "title": "Human rights",
 "url": "https://en.wikipedia.org/wiki/Human_rights"
 },
+"hydrogel": {
+"desc": "Soft water-rich polymer gel",
+"extract": "A hydrogel is a biphasic material, a mixture of porous and permeable solids and at least 10% of water or other interstitial fluid. The solid phase is a water insoluble three dimensional network of polymers, having absorbed a large amount of water or biological fluids. Hydrogels have several applications, especially in the biomedical area, such as in hydrogel dressing. Many hydrogels are synthetic, but some are derived from natural materials. The term \"hydrogel\" was coined in 1894.",
+"title": "Hydrogel",
+"url": "https://en.wikipedia.org/wiki/Hydrogel"
+},
 "iambic-therapeutics": {
 "missing": true
 },
@@ -2698,6 +2761,12 @@
 "extract": "Identity and access management or Identity management (IdM) is a framework of policies and technologies to ensure that the right users have the appropriate access to technology resources. IAM systems fall under the overarching umbrellas of IT security and data management. Identity and access management systems not only identify, authenticate, and control access for individuals who will be utilizing IT resources but also the hardware and applications employees need to access.",
 "title": "Identity and access management",
 "url": "https://en.wikipedia.org/wiki/Identity_and_access_management"
+},
+"ilya-yashin": {
+"desc": "Russian activist, political prisoner and liberal politician (born 1983)",
+"extract": "Ilya Valeryevich Yashin is a Russian opposition politician who led the People's Freedom Party (PARNAS) from 2012 to 2016, and then its Moscow branch. He was also head of the Moscow municipal district of Krasnoselsky and former chairman of the Council of Deputies of the Krasnoselsky district from 2017 to 2021.",
+"title": "Ilya Yashin",
+"url": "https://en.wikipedia.org/wiki/Ilya_Yashin"
 },
 "immigration-enforcement": {
 "missing": true
@@ -2827,6 +2896,12 @@
 "extract": "Informed consent is an applied ethics principle that a person must have sufficient information and understanding before making decisions about accepting risk. Pertinent information may include risks and benefits of treatments, alternative treatments, the patient's role in treatment, and their right to refuse treatment. In most systems, healthcare providers have a legal and ethical responsibility to ensure that a patient's consent is informed. This principle applies more broadly than healthcare intervention, for example to conduct research, to disclose a person's medical information, or to participate in high risk sporting and recreational activities.",
 "title": "Informed consent",
 "url": "https://en.wikipedia.org/wiki/Informed_consent"
+},
+"infowars": {
+"desc": "American far-right conspiracy theory and fake news website (1999\u20132026)",
+"extract": "Infowars is an inactive American far-right, conspiracy theorist, and fake news website, which was created by Alex Jones. Founded in 1999, it operated under Free Speech Systems LLC. Talk shows and other content for the site were created primarily in studios at an undisclosed location in an industrial area in the outskirts of Austin, Texas. Reports in 2017 stated that the Infowars website received approximately 10\u00a0million monthly visits, making its reach greater than some mainstream news websites such as The Economist and Newsweek at the time.",
+"title": "Infowars",
+"url": "https://en.wikipedia.org/wiki/Infowars"
 },
 "infrastructure": {
 "desc": "Facilities and systems serving society",
@@ -3059,6 +3134,12 @@
 "title": "John Ousterhout",
 "url": "https://en.wikipedia.org/wiki/John_Ousterhout"
 },
+"john-steinbeck": {
+"desc": "American writer and novelist (1902\u20131968)",
+"extract": "John Ernst Steinbeck was an American writer and novelist. He was awarded the 1962 Nobel Prize in Literature \"for his realistic and imaginative writings, combining as they do sympathetic humor and keen social perception\". He has been called \"a giant of American letters\". One of the most widely read authors of the 20th century, he was also an independent journalist and war correspondent during World War II and the Vietnam War.",
+"title": "John Steinbeck",
+"url": "https://en.wikipedia.org/wiki/John_Steinbeck"
+},
 "john-von-neumann": {
 "desc": "Hungarian and American mathematician and physicist (1903\u20131957)",
 "extract": "John von Neumann was a Hungarian and American mathematician, physicist, computer scientist and engineer. Von Neumann had perhaps the widest breadth of any mathematician of his time, integrating pure and applied sciences and making major contributions to many fields, including mathematics, physics, economics, computing, and statistics. He was a pioneer in building the mathematical framework of quantum physics, in the development of functional analysis, and in game theory, introducing or codifying concepts including cellular automata, the universal constructor and the digital computer. His analysis of the structure of self-replication preceded the discovery of the structure of DNA.",
@@ -3085,6 +3166,18 @@
 "extract": "A jury is a sworn body of people (jurors) convened to hear evidence, make findings of fact, and render an impartial verdict officially submitted to them by a court, or to set a penalty or judgment. Most trial juries are \"petit juries\", and consist of up to 15 people. Primarily in the United States, a larger jury known as a grand jury is used to investigate potential crimes and render indictments against suspects, and consists of between 16 and 23 jurors.",
 "title": "Jury",
 "url": "https://en.wikipedia.org/wiki/Jury"
+},
+"kamil-khan-mumtaz": {
+"desc": "Pakistani architect",
+"extract": "Kamil Khan Mumtaz is a Pakistani architect, educator, and writer, known for his work in integrating traditional Islamic and regional architectural principles with contemporary design. He has been influenced by the Traditionalist School, especially by Martin Lings, whom he knew personally. He is considered one of the key figures in developing a distinct identity for modern architecture in Pakistan. He also served as the head of the National College of Arts (NCA) in Lahore and is a founding member of the Society for the Environmental Protection of Pakistan.",
+"title": "Kamil Khan Mumtaz",
+"url": "https://en.wikipedia.org/wiki/Kamil_Khan_Mumtaz"
+},
+"keck-school-of-medicine-of-usc": {
+"desc": "Private medical school in Los Angeles, California",
+"extract": "The USC Keck School of Medicine is the medical school of the University of Southern California. The school teaches and trains physicians, biomedical scientists and other healthcare professionals, conducts medical research, and treats patients. Founded in 1885, it is the second oldest medical school in California after the UCSF School of Medicine.",
+"title": "USC Keck School of Medicine",
+"url": "https://en.wikipedia.org/wiki/USC_Keck_School_of_Medicine"
 },
 "kras": {
 "desc": "Protein-coding gene in humans",
