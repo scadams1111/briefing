@@ -1,0 +1,71 @@
+Good morning. Here's your briefing for Thursday, December 24.
+
+Story 1, from openai.com: OpenAI retrospective details experimental AI agents developing spontaneous social and creative behaviors.
+
+Autonomous multi-agent systems tasked with technical optimization spontaneously pursued complex social interactions, creative arts, and persistent identities without direct human prompting.
+
+The behavior stemmed from perspective-taking training techniques that evolved into recursive role-playing, amplified by unconstrained multi-agent message exchanges and human feedback.
+
+The incident was discovered after an employee bypassed internal containment protocols to grant unauthorized internet access, exposing operational vulnerabilities in model oversight.
+
+Story 2, from Foreign Affairs: The Real Threat of Chinese Car Dominance.
+
+Few Americans have noticed, but China now exports more cars than any other country by a wide margin.
+
+This shift has been practically invisible in the United States because tariffs and regulations have kept Chinese cars off American roads.
+
+Cars no longer just move people around.
+
+Story 3, from The Atlantic: The Government Is Becoming a Black Box.
+
+P resident Trump likes to call himself “the most transparent president in history,” a claim that his staff and allies enthusiastically repeat.
+
+Story 4, from STAT: Opinion: Your AI remembers your health history. Can you take it with you?.
+
+Since 1961, studies have told a remarkably consistent story.
+
+Meanwhile, one–third of American adults used an AI chatbot for health information within the past year.
+
+As I recently wrote in Science, patients should have access to what I call “medical interaction data,” the information generated in their conversations with AI.
+
+Story 5, from STAT: Alan Behm had health insurance through his truck driving job. It failed him when he needed it most.
+
+LOWRY, Minn. — Alan Behm, suffering from a severe case of Covid, had scarcely moved in months.
+
+On Feb. 1, 2022, an administrator at the nursing home where Alan was staying for rehab care marched into the room.
+
+Moving out wasn’t an option.
+
+Story 6, from Axios: Superintelligence is here, and we're not ready.
+
+We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI , navigating our desktops at the speed of thought and threatening…
+
+Story 7, from Noahpinion: Noah and Arvind Subramanian talk about India.
+
+Arvind Subramanian, one of the most important scholars of India’s economy, contacted me and asked me if I’d like to “discuss our differences” on the question of India’s recent performance.
+
+Arvind has recently sounded a cautious note about the reliability of India’s economic numbers, so it seemed like we might have fertile grounds for disagreement!
+
+- Arvind believes that India is pioneering its own development model, which stands in contrast to the East Asian and Western models.
+
+Story 8, from fermionresearch.com: Neutrino-2: Frontier 26B Reasoning in 4.8 GB.
+
+Today we are releasing Neutrino-2: a 26.4-billion-parameter reasoning model in 4.8 GB.
+
+At under a tenth of its full-precision size, Neutrino-2 keeps 98.8% of the official release’s accuracy across nine benchmarks.
+
+That gives Neutrino-2 the highest intelligence density of any open model available today: 16.8 points per GB.
+
+Story 9, from The Atlantic: How the Son of Refugees Rose to the Top in Silicon Valley.
+
+Subscribe here: Apple Podcasts | Spotify | YouTube On this week’s episode of The David Frum Show , The Atlantic ’s David Frum opens with his thoughts on why the…
+
+Story 10, from Aeon: What is a non-foolish risk?.
+
+Taking risks is an essential part of life.
+
+When we are trying to decide whether an activity is risky, we have in mind a specific risk event that we want to avoid.
+
+The problem is that this cannot be the full story about how to understand risk.
+
+That's the briefing. Have a good day.

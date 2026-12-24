@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-24",
+ "deep": null,
+ "picks": [
+  {
+   "id": "5b22dddccd9b",
+   "url": "https://waitbutwhy.com/2025/11/bhutan.html",
+   "title": "The sights and sounds of Bhutan",
+   "headline": "The sights and sounds of Bhutan",
+   "source": "Wait But Why",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 817,
+   "minutes": 4,
+   "bullets": [
+    {
+     "point": "Early on, my wife and I pledged to visit two new countries every year, and we mostly pulled it off.",
+     "detail": "Early on, my wife and I pledged to visit two new countries every year, and we mostly pulled it off. Then came Covid, followed by two babies, and we fell off the wagon. This year we remembered that we were gonna die at some point and decided it was time to get things going again. We dusted off The List, picked a country that\u2019s been at the very top for years, tossed the kids to the grandparents for a week, and headed off to Bhutan.1"
+    },
+    {
+     "point": "This year we remembered that we were gonna die at some point and decided it was time to get things going again.",
+     "detail": "This year we remembered that we were gonna die at some point and decided it was time to get things going again. We dusted off The List, picked a country that\u2019s been at the very top for years, tossed the kids to the grandparents for a week, and headed off to Bhutan.1 Bhutan was unified in the 17th century after millennia of existing as a collection of warring tribes. In the time since then, it has somehow avoided being annexed by China or India. Today, it is the world\u2019s last Buddhist kingdom, and I can confirm that it is both very Buddhist and very kingdom-y. Temples are everywhere, and the people are highly superstitious\u2014our tour guide seemed to constantly be remarking about good luck and bad luck, promising omens and inauspicious riverbends. (The temples are beautiful, but so are all the other buildings. All architecture in the country, from the airport to the shopping centers, has a uniform Bhutanese style.)"
+    },
+    {
+     "point": "Bhutan was unified in the 17th century after millennia of existing as a collection of warring tribes.",
+     "detail": "Bhutan was unified in the 17th century after millennia of existing as a collection of warring tribes. In the time since then, it has somehow avoided being annexed by China or India. Today, it is the world\u2019s last Buddhist kingdom, and I can confirm that it is both very Buddhist and very kingdom-y. Temples are everywhere, and the people are highly superstitious\u2014our tour guide seemed to constantly be remarking about good luck and bad luck, promising omens and inauspicious riverbends. (The temples are beautiful, but so are all the other buildings. All architecture in the country, from the airport to the shopping centers, has a uniform Bhutanese style.) The king is universally beloved and, at least the way they tell it, an exemplary ruler. A typical story we heard: 50,000 people work in the country\u2019s tourist industry, all of whom were suddenly out of work during Covid. So the king gave these families $120/month, enough to get by on until the industry came back. He paid this out of his own pocket, nearly to the point of personal bankruptcy."
+    }
+   ],
+   "room_line": "",
+   "ai": false,
+   "image": "https://waitbutwhy.com/wp-content/uploads/2025/11/FEATURE_bhutan-FB-750x395.png",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ea9653659e46",
+   "url": "https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471",
+   "title": "Data center burdens disproportionately fall on communities of color",
+   "headline": "Data center burdens disproportionately fall on communities of color",
+   "source": "The Conversation",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 893,
+   "minutes": 4,
+   "bullets": [
+    {
+     "point": "Data centers have received lots of attention for their impact on the environment.",
+     "detail": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, how much pollution or greenhouse gases they generate, and the kinds of land they are using. As scholars of governance and technology, we have also found that these environmental costs are not distributed equally among Americans. Some communities are more likely to pay a higher price for having a data center in their backyard."
+    },
+    {
+     "point": "As scholars of governance and technology, we have also found that these environmental costs are not distributed equally among Americans.",
+     "detail": "As scholars of governance and technology, we have also found that these environmental costs are not distributed equally among Americans. Some communities are more likely to pay a higher price for having a data center in their backyard. We found that data centers were more likely to be located in neighborhoods with a higher percentage of people of color. Majority-Black neighborhoods were more than twice as likely to host a data center as majority-white neighborhoods. Majority-Hispanic neighborhoods were 2.6 times as likely, and majority-Asian neighborhoods more than four times as likely."
+    },
+    {
+     "point": "We found that data centers were more likely to be located in neighborhoods with a higher percentage of people of color.",
+     "detail": "We found that data centers were more likely to be located in neighborhoods with a higher percentage of people of color. Majority-Black neighborhoods were more than twice as likely to host a data center as majority-white neighborhoods. Majority-Hispanic neighborhoods were 2.6 times as likely, and majority-Asian neighborhoods more than four times as likely. These differences remained even after we accounted for other factors, such as population density, income, property values and proximity of neighborhoods to grid infrastructure. In other words, the environmental costs of data center infrastructure underlying artificial intelligence fall more heavily on people of color."
+    }
+   ],
+   "room_line": "",
+   "ai": false,
+   "image": "https://images.theconversation.com/files/776315/original/file-20261204-62-slsihm.jpg?ixlib=rb-4.1.1&rect=0%2C582%2C5426%2C2713&q=45&auto=format&w=1356&h=668&fit=crop",
+   "date": "2026-12-24"
+  }
+ ]
+}
