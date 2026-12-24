@@ -1,12 +1,55 @@
 {
  "date": "2026-12-24",
- "deep": null,
+ "deep": {
+  "field": "Physics",
+  "topic": "The Renormalization Group",
+  "hook": "This powerful framework explains how physical systems change across scales, revealing why different phenomena often share the same underlying mathematical structure.",
+  "headline": "Understanding the Renormalization Group: Scaling Physics from Atoms to Universality",
+  "why": "The renormalization group is a vital mathematical tool for understanding how physical systems change across different scales. It is essential in fields ranging from particle physics and cosmology to nanotechnology and solid-state physics.",
+  "points": [
+   {
+    "point": "The renormalization group tracks how physical system properties change when viewed at different energy or distance scales.",
+    "detail": "In theoretical physics, this tool systematically investigates how a system appears as the observer changes their perspective. Parameters like the strength of forces, mass, or the size of the system are often variable, or 'running,' depending on the scale. For example, in quantum electrodynamics, an electron's electric charge appears different at short distances compared to large distances because the electron is surrounded by a cloud of virtual particles. The renormalization group provides the mathematical equations to calculate these changes, allowing scientists to connect the physics of the very small to the physics of the macroscopic world."
+   },
+   {
+    "point": "The 'beta function' is a mathematical tool that describes how coupling parameters change as the energy scale varies.",
+    "detail": "Developed by researchers like Gell-Mann and Low, the beta function is a differential equation that dictates the 'running' of coupling parameters. By integrating this function, physicists can predict how forces change strength at different energy levels. This was famously confirmed at the Large Electron\u2013Positron Collider, where the fine structure constant of quantum electrodynamics was measured to be different at high energies than at low energies. This mechanism explains how fundamental laws appear to shift as we probe deeper into the structure of matter, providing a consistent way to handle the complex interactions of particles."
+   },
+   {
+    "point": "Renormalization addresses the problem of infinite values in quantum field theory by using a cutoff scale.",
+    "detail": "Quantum field theories often produce infinite terms when calculating physical quantities. To solve this, physicists like Feynman, Schwinger, and Tomonaga introduced an ultra-large regulator, known as a cutoff scale, to make these values finite. The renormalization group allows scientists to hide the dependence on this arbitrary cutoff by swapping it for observable quantities measured at longer distances. This systematic process ensures that all observable predictions remain finite and physically meaningful, even when the underlying mathematical model would otherwise break down due to infinities. It is a foundational technique for making quantum field theories practical and predictive."
+   },
+   {
+    "point": "The 'block-spin' method simplifies complex systems by grouping small-scale components into larger, representative units.",
+    "detail": "Introduced by Leo Kadanoff, the block-spin renormalization group is a powerful technique for condensed matter physics. It works by dividing a system, such as a lattice of atoms, into blocks and defining new variables that represent the average behavior of each block. This process is iterative: as one moves to larger scales, the number of variables decreases, making computationally intractable problems solvable. Kenneth Wilson later expanded this into a full computational framework, demonstrating how to solve long-standing problems in phase transitions. By focusing on the collective behavior of groups rather than individual atoms, researchers can identify the essential physics governing large-scale systems."
+   },
+   {
+    "point": "Universality explains why vastly different physical systems share identical behavior near critical points.",
+    "detail": "Universality is the observation that thermodynamic features near a phase transition depend only on a few key variables, like dimensionality and symmetry, rather than microscopic details. The renormalization group explains this by showing that most microscopic observables are 'irrelevant' to macroscopic behavior. Only a few 'relevant' observables dominate the physics at large scales. Because different systems share the same relevant observables, they fall into the same 'universality class.' This allows physicists to use simple models to predict the behavior of complex, disparate phenomena, explaining why the same critical exponents appear in systems ranging from magnets to fluids."
+   }
+  ],
+  "image": "",
+  "wiki_title": "Renormalization group",
+  "wiki_url": "https://en.wikipedia.org/wiki/Renormalization_group",
+  "reading": [
+   {
+    "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+    "title": "Why Does Nature Rhyme?",
+    "source": "Quanta"
+   },
+   {
+    "url": "https://bigthink.com/series/the-big-think-interview/instruments-hidden-dimensions/",
+    "title": "Our most powerful instruments still can\u2019t find hidden dimensions",
+    "source": "Big Think"
+   }
+  ]
+ },
  "picks": [
   {
    "id": "5b22dddccd9b",
    "url": "https://waitbutwhy.com/2025/11/bhutan.html",
    "title": "The sights and sounds of Bhutan",
-   "headline": "The sights and sounds of Bhutan",
+   "headline": "Inside Bhutan's unique balance of traditional preservation, strict conservation, and modern economic pressures",
    "source": "Wait But Why",
    "topic": "smarter",
    "topic_name": "Get smarter",
@@ -14,28 +57,33 @@
    "minutes": 4,
    "bullets": [
     {
-     "point": "Early on, my wife and I pledged to visit two new countries every year, and we mostly pulled it off.",
-     "detail": "Early on, my wife and I pledged to visit two new countries every year, and we mostly pulled it off. Then came Covid, followed by two babies, and we fell off the wagon. This year we remembered that we were gonna die at some point and decided it was time to get things going again. We dusted off The List, picked a country that\u2019s been at the very top for years, tossed the kids to the grandparents for a week, and headed off to Bhutan.1"
+     "point": "Bhutan prioritizes Gross National Happiness and cultural preservation through strict environmental, tourism, and animal welfare policies.",
+     "detail": "In 1972, Bhutan\u2019s king established Gross National Happiness as a primary national metric over Gross Domestic Product, leading to a 2011 UN resolution encouraging other countries to adopt similar frameworks. The kingdom maintains strict policies to preserve its heritage, having banned television and internet access until 1999 and restricting travel solely to guided tours. Bhutan is also the world's only carbon-negative country, as its extensive forests absorb more carbon dioxide than its 800,000 citizens emit. Cultural principles extend to animal welfare: the nation enforces strict laws against killing animals and bans the euthanasia of stray dogs. During COVID-19 pandemic lockdowns, when hotel and restaurant waste disappeared, the king ordered citizens to feed cooked food and provide warm blankets to street dogs. Additionally, when 50,000 tourism workers lost income during the pandemic, the king personally funded $120 monthly stipends for affected families out of his own pocket."
     },
     {
-     "point": "This year we remembered that we were gonna die at some point and decided it was time to get things going again.",
-     "detail": "This year we remembered that we were gonna die at some point and decided it was time to get things going again. We dusted off The List, picked a country that\u2019s been at the very top for years, tossed the kids to the grandparents for a week, and headed off to Bhutan.1 Bhutan was unified in the 17th century after millennia of existing as a collection of warring tribes. In the time since then, it has somehow avoided being annexed by China or India. Today, it is the world\u2019s last Buddhist kingdom, and I can confirm that it is both very Buddhist and very kingdom-y. Temples are everywhere, and the people are highly superstitious\u2014our tour guide seemed to constantly be remarking about good luck and bad luck, promising omens and inauspicious riverbends. (The temples are beautiful, but so are all the other buildings. All architecture in the country, from the airport to the shopping centers, has a uniform Bhutanese style.)"
+     "point": "Youth emigration threatens Bhutan\u2019s traditional model, prompting long-term plans for an innovation-focused urban development.",
+     "detail": "Despite its emphasis on societal well-being and environmental stewardship, Bhutan faces economic challenges as significant numbers of young people leave the country to seek better opportunities abroad. To counter this exodus while preserving its heritage, the king announced plans to build Gelephu Mindfulness City. This planned economic hub is designed to center around innovation while respecting traditional Bhutanese culture, though locals estimate construction will take roughly 20 years to complete. The initiative highlights Bhutan's attempt to modernize without losing the unique characteristics that have defined it since its 17th-century unification. Having avoided annexation by neighboring giants China and India, the country maintains tight controls on immigration, requires all buildings to follow a uniform traditional architecture, and continues to prioritize cultural cohesion over rapid industrial growth."
     },
     {
-     "point": "Bhutan was unified in the 17th century after millennia of existing as a collection of warring tribes.",
-     "detail": "Bhutan was unified in the 17th century after millennia of existing as a collection of warring tribes. In the time since then, it has somehow avoided being annexed by China or India. Today, it is the world\u2019s last Buddhist kingdom, and I can confirm that it is both very Buddhist and very kingdom-y. Temples are everywhere, and the people are highly superstitious\u2014our tour guide seemed to constantly be remarking about good luck and bad luck, promising omens and inauspicious riverbends. (The temples are beautiful, but so are all the other buildings. All architecture in the country, from the airport to the shopping centers, has a uniform Bhutanese style.) The king is universally beloved and, at least the way they tell it, an exemplary ruler. A typical story we heard: 50,000 people work in the country\u2019s tourist industry, all of whom were suddenly out of work during Covid. So the king gave these families $120/month, enough to get by on until the industry came back. He paid this out of his own pocket, nearly to the point of personal bankruptcy."
+     "point": "Author Tim Urban documents Bhutan\u2019s distinct social climate, pervasive religious architecture, and historical isolation.",
+     "detail": "Writing for Wait But Why, author Tim Urban details his travel experiences in Bhutan, describing it as a remote and intensely Buddhist kingdom where superstition and tradition remain central to daily life. Urban notes that all structures across the country, from international airports to commercial shopping centers, strictly adhere to traditional Bhutanese architectural design. Temples are ubiquitous, and tour guides regularly highlight omens and riverbends believed to bring good or bad luck. Urban acknowledges that while state-sponsored accounts of benevolent rulers warrant skepticism\u2014comparing his initial impressions to past travel experiences in North Korea\u2014he found the populace genuinely warm and the king widely revered. The post emphasizes how difficult the country is to reach, requiring extensive multi-leg international travel, and notes that its extreme isolationist history kept it largely shielded from modern global influences until recent decades."
     }
    ],
-   "room_line": "",
-   "ai": false,
+   "room_line": "Bhutan offers a fascinating case study in prioritizing Gross National Happiness and carbon negativity, though youth emigration highlights the trade-offs of economic isolation.",
+   "ai": true,
    "image": "https://waitbutwhy.com/wp-content/uploads/2025/11/FEATURE_bhutan-FB-750x395.png",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "tags": [
+    "Bhutan",
+    "Gross National Happiness",
+    "Wait But Why"
+   ]
   },
   {
    "id": "ea9653659e46",
    "url": "https://theconversation.com/data-center-burdens-disproportionately-fall-on-communities-of-color-297471",
    "title": "Data center burdens disproportionately fall on communities of color",
-   "headline": "Data center burdens disproportionately fall on communities of color",
+   "headline": "Data center environmental and health burdens fall disproportionately on U.S. communities of color",
    "source": "The Conversation",
    "topic": "smarter",
    "topic_name": "Get smarter",
@@ -43,22 +91,29 @@
    "minutes": 4,
    "bullets": [
     {
-     "point": "Data centers have received lots of attention for their impact on the environment.",
-     "detail": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, how much pollution or greenhouse gases they generate, and the kinds of land they are using. As scholars of governance and technology, we have also found that these environmental costs are not distributed equally among Americans. Some communities are more likely to pay a higher price for having a data center in their backyard."
+     "point": "Neighborhoods with higher populations of color are significantly more likely to host data centers, even when controlling for income and grid infrastructure.",
+     "detail": "A report by technology governance scholars reveals that majority-Black neighborhoods are more than twice as likely to host a data center compared to majority-white neighborhoods. Disparities are even higher in majority-Hispanic (2.6 times) and majority-Asian communities (over four times). These patterns persist after controlling for population density, income, property values, and grid proximity, pointing to structural inequities rooted in historical practices like redlining. Economic outcomes are similarly split: large facilities operated by tech giants like Amazon, Google, and OpenAI\u2014which bring substantial local tax revenue\u2014are predominantly located in rural, majority-white areas. In contrast, communities of color disproportionately host smaller data centers that yield minimal local tax benefits while still imposing environmental, noise, and resource burdens on residents."
     },
     {
-     "point": "As scholars of governance and technology, we have also found that these environmental costs are not distributed equally among Americans.",
-     "detail": "As scholars of governance and technology, we have also found that these environmental costs are not distributed equally among Americans. Some communities are more likely to pay a higher price for having a data center in their backyard. We found that data centers were more likely to be located in neighborhoods with a higher percentage of people of color. Majority-Black neighborhoods were more than twice as likely to host a data center as majority-white neighborhoods. Majority-Hispanic neighborhoods were 2.6 times as likely, and majority-Asian neighborhoods more than four times as likely."
+     "point": "Data center operations create direct local health risks, as demonstrated by severe nitrogen dioxide spikes from fossil-fueled facilities in Black neighborhoods.",
+     "detail": "Beyond land-use disparities, data center infrastructure poses direct environmental and public health hazards to nearby residents. In South Memphis, Tennessee, Elon Musk\u2019s xAI built a data center in a predominantly Black community, powering the facility with dozens of off-grid gas turbines. Researchers at the University of Tennessee found that peak levels of nitrogen dioxide\u2014a gas known to aggravate asthma\u2014increased by 79% in the surrounding area after the facility opened. This reflects a broader pattern of siting polluting infrastructure like power plants and landfills in minority communities, resulting in elevated rates of respiratory illness and cancer. Because AI workloads require immense energy and water, supplemental on-site generation threatens to deepen long-standing environmental racism across the country."
     },
     {
-     "point": "We found that data centers were more likely to be located in neighborhoods with a higher percentage of people of color.",
-     "detail": "We found that data centers were more likely to be located in neighborhoods with a higher percentage of people of color. Majority-Black neighborhoods were more than twice as likely to host a data center as majority-white neighborhoods. Majority-Hispanic neighborhoods were 2.6 times as likely, and majority-Asian neighborhoods more than four times as likely. These differences remained even after we accounted for other factors, such as population density, income, property values and proximity of neighborhoods to grid infrastructure. In other words, the environmental costs of data center infrastructure underlying artificial intelligence fall more heavily on people of color."
+     "point": "Addressing these disparities requires regulatory updates, mandatory racial impact assessments, and closing zoning loopholes exploited by developers.",
+     "detail": "The report\u2019s authors stress that while developers may not intentionally target minority neighborhoods, site selection relies on factors like cheap land and existing infrastructure that reflect historical segregation. To mitigate these harms, lawmakers could mandate racial impact assessments during the permitting process, similar to standards used in transportation and housing development. Additionally, municipal zoning rules require overhaul. Few local governments maintain zoning specific to data centers, enabling developers to classify massive facilities under generic categories like 'warehouse' or 'general industrial' to bypass rigorous environmental and public reviews. Authorities must also enforce transparency standards to counter misleading claims by tech companies and ensure communities receive accurate information regarding local health risks and economic trade-offs."
     }
    ],
-   "room_line": "",
-   "ai": false,
+   "room_line": "The physical footprint of AI isn't just a power grid issue; research shows data center placement is duplicating historical redlining patterns by concentrating environmental hazards in communities of color.",
+   "ai": true,
    "image": "https://images.theconversation.com/files/776315/original/file-20261204-62-slsihm.jpg?ixlib=rb-4.1.1&rect=0%2C582%2C5426%2C2713&q=45&auto=format&w=1356&h=668&fit=crop",
-   "date": "2026-12-24"
+   "date": "2026-12-24",
+   "tags": [
+    "Data center",
+    "Environmental racism",
+    "Redlining",
+    "XAI (company)",
+    "Memphis, Tennessee"
+   ]
   }
  ]
 }

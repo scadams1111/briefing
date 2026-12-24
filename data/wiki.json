@@ -5,6 +5,12 @@
 "title": "1973 Chilean coup d'\u00e9tat",
 "url": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d'%C3%A9tat"
 },
+"21st-century-cures-act": {
+"desc": "Bill enacted by the 114th United States Congress",
+"extract": "The 21st Century Cures Act is a United States law enacted by the 114th United States Congress in December 2016 and then signed into law on December 13, 2016. It authorized $6.3 billion in funding, mostly for the National Institutes of Health. The act was supported especially by large pharmaceutical manufacturers and was opposed especially by some consumer organizations.",
+"title": "21st Century Cures Act",
+"url": "https://en.wikipedia.org/wiki/21st_Century_Cures_Act"
+},
 "3rs-animals": {
 "missing": true
 },
@@ -121,6 +127,12 @@
 "extract": "Alberto N\u00fa\u00f1ez Feij\u00f3o is a Spanish politician who is the leader of the Spanish opposition and president of the People's Party since 2022. He led PP to win the 2026 Spanish General Election.",
 "title": "Alberto N\u00fa\u00f1ez Feij\u00f3o",
 "url": "https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"
+},
+"alex-honnold": {
+"desc": "American rock climber (born 1985)",
+"extract": "Alexander J Honnold is an American rock climber best known for his free solo ascents of big wall climbing routes. Honnold rose to worldwide fame in June 2017 when he became the first person to free solo a full climbing route on El Capitan in Yosemite National Park via the 880-metre (2,900\u00a0ft) big-wall route known as Freerider at the technical grade of 5.13a, which was the first-ever big-wall free-solo ascent at that grade, a climb described in The New York Times as \"one of the great athletic feats of any kind, ever\".",
+"title": "Alex Honnold",
+"url": "https://en.wikipedia.org/wiki/Alex_Honnold"
 },
 "alex-jones": {
 "desc": "American far-right conspiracy theorist (born 1974)",
@@ -299,6 +311,12 @@
 "title": "Antivenom",
 "url": "https://en.wikipedia.org/wiki/Antivenom"
 },
+"apple-silicon": {
+"desc": "System-on-chip processors designed by Apple Inc.",
+"extract": "Apple silicon is a series of system on a chip (SoC) and system in a package (SiP) designs by Apple Inc., primarily using the ARM architecture, along with a range of more specialized chips for other devices and wireless connectivity functions. They are used across nearly all Apple devices, including Mac, iPhone, iPad, Apple TV, Apple Watch, AirPods, AirTag, HomePod, and Apple Vision Pro.",
+"title": "Apple silicon",
+"url": "https://en.wikipedia.org/wiki/Apple_silicon"
+},
 "aral-sea": {
 "desc": "Lake in Kazakhstan and Uzbekistan",
 "extract": "The Aral Sea was an endorheic salt lake lying between Kazakhstan to its north and Uzbekistan to its south, which began shrinking in the 1950s and had largely dried up into desert by 2007. It was in the Aktobe and Kyzylorda regions of Kazakhstan and the Karakalpakstan autonomous region of Uzbekistan. The name roughly translates from Mongolic and Turkic languages to \"Sea of Islands\", a reference to the large number of islands that once dotted its waters. The Aral Sea drainage basin encompasses Uzbekistan and parts of Afghanistan, Iran, Kazakhstan, Kyrgyzstan, Tajikistan, and Turkmenistan.",
@@ -379,6 +397,12 @@
 "extract": "Arvind Narayanan is an American computer scientist and a professor at Princeton University. Narayanan is recognized for his research in machine learning, the societal impacts of technologies such as artificial intelligence and algorithms on social media, the de-anonymization of data, as well as his criticism of hype regarding generative AI. He is currently the director of Princeton's Center for Information Technology Policy.",
 "title": "Arvind Narayanan",
 "url": "https://en.wikipedia.org/wiki/Arvind_Narayanan"
+},
+"arvind-subramanian": {
+"desc": "Indian economist and political adviser",
+"extract": "Arvind Subramanian is an Indian economist and the former Chief Economic Advisor to the Government of India, having served from 16 October 2014 to 20 June 2018. Subramanian is currently a Senior Fellow at the Watson Institute for International and Public Affairs at Brown University. He previously served as Professor of Economics at Ashoka University and a Senior Fellow at the Peterson Institute for International Economics and Center for Global Development.",
+"title": "Arvind Subramanian",
+"url": "https://en.wikipedia.org/wiki/Arvind_Subramanian"
 },
 "asp-net": {
 "desc": "Open-source web application framework",
@@ -790,6 +814,12 @@
 "extract": "The Business Roundtable (BRT) is a nonprofit lobbyist association based in Washington, D.C. whose members are chief executive officers of major U.S. companies. Unlike the United States Chamber of Commerce, whose members are entire businesses, BRT members are exclusively CEOs. The BRT lobbies for public policy that is favorable to business interests, such as lowering corporate taxes in the U.S. and internationally, as well as international trade policy like the North American Free Trade Agreement.",
 "title": "Business Roundtable",
 "url": "https://en.wikipedia.org/wiki/Business_Roundtable"
+},
+"byd-auto": {
+"desc": "Chinese automobile manufacturer",
+"extract": "BYD Auto Co., Ltd. is the automotive subsidiary of BYD Company, a publicly listed Chinese multinational manufacturing company. It manufactures passenger battery electric vehicles (BEVs) and plug-in hybrid electric vehicles (PHEVs)\u2014collectively known as new energy vehicles (NEVs) in China\u2014along with electric buses and electric trucks. The company sells its vehicles under its main BYD brand as well as its high-end brands, which are Denza, Fangchengbao and Yangwang, and its commercial-focused brand, Linghui.",
+"title": "BYD Auto",
+"url": "https://en.wikipedia.org/wiki/BYD_Auto"
 },
 "byd-company": {
 "desc": "Chinese manufacturing company",
@@ -1256,6 +1286,12 @@
 "title": "Cost Plus Drugs",
 "url": "https://en.wikipedia.org/wiki/Cost_Plus_Drugs"
 },
+"covid-19": {
+"desc": "Contagious disease caused by SARS-CoV-2",
+"extract": "Coronavirus disease 2019 (COVID-19) is a contagious disease caused by the coronavirus SARS-CoV-2. Starting in January 2020, the disease spread worldwide, resulting in the COVID-19 pandemic. Since then, it has continued to circulate globally, causing repeated waves of infection.",
+"title": "COVID-19",
+"url": "https://en.wikipedia.org/wiki/COVID-19"
+},
 "covid-19-pandemic": {
 "desc": "Pandemic caused by SARS-CoV-2",
 "extract": "The global COVID-19 pandemic, caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), began with an outbreak in Wuhan, China, in December 2019. It spread to other parts of Asia and then worldwide in early 2020. The World Health Organization (WHO) declared the outbreak a public health emergency of international concern (PHEIC) on 30 January 2020 and assessed it as having become a pandemic on 11 March. The WHO declared that the public health emergency caused by COVID-19 had ended in May 2023, while noting that COVID-19 continued to be a global health threat.",
@@ -1411,6 +1447,12 @@
 "extract": "A data center is a facility dedicated to housing computer equipment for the storage, manipulation, and transmission of digital information. It typically includes computer servers, data storage devices, networking and telecommunication equipment, electricity distribution, cooling systems, and security measures.",
 "title": "Data center",
 "url": "https://en.wikipedia.org/wiki/Data_center"
+},
+"data-compression": {
+"desc": "Compact encoding of digital data",
+"extract": "In information theory, data compression, source coding, or bit-rate reduction is the process of encoding information using fewer bits than the original representation. Any particular compression is either lossy or lossless. Lossless compression reduces bits by identifying and eliminating statistical redundancy. No information is lost in lossless compression. Lossy compression reduces bits by removing unnecessary or less important information. Typically, a device that performs data compression is referred to as an encoder, and one that performs the reversal of the process (decompression) as a decoder.",
+"title": "Data compression",
+"url": "https://en.wikipedia.org/wiki/Data_compression"
 },
 "data-fabrication": {
 "desc": "Intentional misrepresentation of research results",
@@ -1724,6 +1766,12 @@
 "title": "Economic bubble",
 "url": "https://en.wikipedia.org/wiki/Economic_bubble"
 },
+"economic-development": {
+"desc": "Process and policies to improve economic well-being",
+"extract": "In economics, economic development is the process by which the economic well-being and quality of life of a nation, region, local community, or an individual are improved according to targeted goals and objectives.",
+"title": "Economic development",
+"url": "https://en.wikipedia.org/wiki/Economic_development"
+},
 "economic-globalization": {
 "desc": "International economic globalization",
 "extract": "Economic globalization is one of the three main dimensions of globalization commonly found in academic literature, with the two others being political globalization and cultural globalization, as well as the general term of globalization.",
@@ -1808,6 +1856,12 @@
 "title": "Effective altruism",
 "url": "https://en.wikipedia.org/wiki/Effective_altruism"
 },
+"el-capitan": {
+"desc": "Vertical rock formation in Yosemite National Park, California, US",
+"extract": "El Capitan is a vertical rock formation in Yosemite National Park, on the north side of Yosemite Valley, near its western end. The granite monolith is about 3,000 feet (914\u00a0m) from base to summit along its tallest face and is a world-famous location for big wall climbing, including the disciplines of aid climbing, free climbing, and more recently for free solo climbing.",
+"title": "El Capitan",
+"url": "https://en.wikipedia.org/wiki/El_Capitan"
+},
 "el-ni-o-southern-oscillation": {
 "desc": "Global climate phenomenon",
 "extract": "El Ni\u00f1o\u2013Southern Oscillation (ENSO) is a global climate phenomenon that manifests as fluctuations in sea surface temperatures over the tropical Pacific Ocean. The warming phase of the sea surface temperature is known as \"El Ni\u00f1o\" and the cooling phase as \"La Ni\u00f1a\". It affects the climate of much of the tropics and subtropics, and has links (teleconnections) to higher-latitude regions of the world. The Southern Oscillation is the accompanying atmospheric oscillation, which is coupled with the sea temperature change. Numerous atmospheric characteristics respond to the oscillation including wind, surface air pressure and cloudiness.",
@@ -1843,6 +1897,12 @@
 "extract": "Electronic Arts Inc. (EA) is an American video game company headquartered in Redwood City, California, United States. Founded in May 1982 by former Apple employee Trip Hawkins, the company was a pioneer of the early home computer game industry and promoted the designers and programmers responsible for its games as \"software artists\". EA published numerous games and some productivity software for personal computers, all of which were developed by external individuals or groups until 1987's Skate or Die! The company shifted toward internal game studios, often through acquisitions, such as Distinctive Software becoming EA Canada in 1991.",
 "title": "Electronic Arts",
 "url": "https://en.wikipedia.org/wiki/Electronic_Arts"
+},
+"electronic-health-record": {
+"desc": "Digital collection of patient and population electronically stored health information",
+"extract": "An  electronic health record (EHR) is the systematized collection of electronically stored patient and population health information in a digital format. These records can be shared across different health care settings. Records are shared through network-connected, enterprise-wide information systems or other information networks and exchanges. EHRs may include a range of data, including demographics, medical history, medication and allergies, immunization status, laboratory test results, radiology images, vital signs, personal statistics like age and weight, and billing information.",
+"title": "Electronic health record",
+"url": "https://en.wikipedia.org/wiki/Electronic_health_record"
 },
 "elevance-health": {
 "desc": "American healthcare company",
@@ -2267,6 +2327,12 @@
 "title": "Frank Herbert",
 "url": "https://en.wikipedia.org/wiki/Frank_Herbert"
 },
+"free-solo-climbing": {
+"desc": "Form of climbing without protection",
+"extract": "Free solo climbing is a form of rock climbing in which the climber climbs on technical terrain without ropes or any form of protective equipment \u2014 all they are allowed to use are climbing shoes and climbing chalk. Free soloing is the most dangerous form of climbing, and, unlike bouldering, free soloists climb at heights where any fall can be fatal. Though many climbers have free soloed routes with technical grades that they are very comfortable on, only a small group free solo regularly and at technical grades closer to the limit of their abilities.",
+"title": "Free solo climbing",
+"url": "https://en.wikipedia.org/wiki/Free_solo_climbing"
+},
 "freedom-of-information-act-united-states": {
 "desc": "1967 U.S. statute on access to government information",
 "extract": "The Freedom of Information Act, 5\u00a0U.S.C.\u00a0\u00a7\u00a0552, is the United States federal freedom of information law that requires the full or partial disclosure of previously unreleased or uncirculated information and documents controlled by the United States federal government upon request. The act defines agency records subject to disclosure, outlines mandatory disclosure procedures, and includes nine exemptions that define categories of information not subject to disclosure. The act was intended to make U.S. government agencies' functions more transparent so that the American public could more easily identify problems in government functioning and put pressure on Congress, agency officials, and the p",
@@ -2627,6 +2693,12 @@
 "title": "Health insurance",
 "url": "https://en.wikipedia.org/wiki/Health_insurance"
 },
+"health-insurance-portability-and-accountability-act": {
+"desc": "United States federal law concerning health information",
+"extract": "The Health Insurance Portability and Accountability Act of 1996 is a United States Act of Congress enacted by the 104th United States Congress and signed into law by President Bill Clinton on August 21, 1996. It aimed to alter the transfer of healthcare information and stipulated guidelines by which personally identifiable information maintained by the healthcare and healthcare insurance industries should be protected from fraud and theft, and addressed some limitations on healthcare insurance coverage. It generally prohibits healthcare providers and businesses called covered entities from disclosing protected information to anyone other than a patient and the patient's authorized representa",
+"title": "Health Insurance Portability and Accountability Act",
+"url": "https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act"
+},
 "heaven-s-gate-religious-group": {
 "desc": "American UFO religion (1974\u20131997)",
 "extract": "Heaven's Gate was an American new religious movement primarily known for the mass suicide of its members in 1997. Often described as a cult, it was founded in 1974 and led by Marshall Applewhite (1931\u20131997) and Bonnie Nettles (1927\u20131985), known within the movement as Do and Ti, respectively. Nettles and Applewhite first met in 1972 and went on a journey of spiritual discovery, identifying themselves as the two witnesses of the Book of Revelation, attracting a following of several hundred people in the mid-1970s. In 1976, a core group of a few dozen members stopped recruiting and instituted a monastic lifestyle.",
@@ -2819,6 +2891,12 @@
 "title": "Income distribution",
 "url": "https://en.wikipedia.org/wiki/Income_distribution"
 },
+"india": {
+"desc": "Country in South Asia",
+"extract": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west, China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.",
+"title": "India",
+"url": "https://en.wikipedia.org/wiki/India"
+},
 "indian-council-of-medical-research": {
 "desc": "Government organization",
 "extract": "The Indian Council of Medical Research (ICMR), the apex body in India for the formulation, coordination and promotion of biomedical research, is one of the oldest and largest medical research bodies in the world.",
@@ -2860,6 +2938,9 @@
 "extract": "The Infectious Diseases Society of America (IDSA) is a medical association representing physicians, scientists, and other health care professionals who specialize in infectious diseases. It was founded in 1963 and is based in Arlington, Virginia. As of 2023, IDSA had more than 13,000 members from across the United States and nearly 100 other countries on six different continents. IDSA's purpose is to improve the health of individuals, communities, and society by promoting excellence in patient care, education, research, public health, and prevention relating to infectious diseases. It is a 501(c)(6) organization.",
 "title": "Infectious Diseases Society of America",
 "url": "https://en.wikipedia.org/wiki/Infectious_Diseases_Society_of_America"
+},
+"inference-artificial-intelligence": {
+"missing": true
 },
 "inflation": {
 "desc": "Devaluation of money's purchasing power",
