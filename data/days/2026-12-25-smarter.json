@@ -1,12 +1,55 @@
 {
  "date": "2026-12-25",
- "deep": null,
+ "deep": {
+  "field": "Technology",
+  "topic": "The Byzantine Generals Problem",
+  "hook": "Understanding this fundamental challenge of distributed computing explains why achieving consensus in decentralized systems like blockchain is so difficult and mathematically profound.",
+  "headline": "Understanding Byzantine Faults: Consensus in Unreliable Distributed Systems",
+  "why": "Byzantine faults represent the most difficult class of system failures where components provide conflicting information to different observers. This concept is essential for building reliable decentralized networks, including blockchains, military hardware, and critical computing infrastructure.",
+  "points": [
+   {
+    "point": "A Byzantine fault occurs when a system presents different symptoms to different observers, causing confusion.",
+    "detail": "In distributed computing, a fault is considered Byzantine if it creates inconsistent information across the system. Unlike a simple crash where a component stops working, a Byzantine fault allows a component to continue operating while sending arbitrary or conflicting data. This makes it extremely difficult for other components to determine if a failure has occurred or which information is correct. Because different observers receive different symptoms, the system struggles to reach a consensus, which is the process of agreeing on a single strategy or state. This type of failure is the most complex to detect and manage because it can mimic normal, healthy behavior to some parts of the system while appearing faulty to others."
+   },
+   {
+    "point": "The Byzantine Generals Problem illustrates the challenge of reaching consensus among unreliable actors.",
+    "detail": "The allegory features generals surrounding a fortress who must decide to attack or retreat. To succeed, they must reach a unanimous agreement, as a partial attack would lead to a catastrophic rout. The problem arises because some generals may be treacherous, sending conflicting orders to different peers to prevent consensus. Furthermore, the generals are physically separated and rely on messengers who might fail to deliver votes or forge them. This scenario mirrors computer systems where nodes act as generals and communication links act as messengers. If the nodes cannot agree on a strategy due to these deceptive or faulty signals, the entire system service is lost, resulting in a Byzantine failure."
+   },
+   {
+    "point": "Mathematical thresholds determine the minimum number of reliable components needed to overcome Byzantine faults.",
+    "detail": "To achieve Byzantine fault tolerance, a system must have enough correctly operating components to outweigh the influence of faulty ones. Without cryptographic signatures, a system requires more than three times the number of faulty components to reach consensus. This is because, with fewer components, it becomes impossible to distinguish between a traitorous commander and a traitorous lieutenant who might be forging messages. If the number of traitors is too high, the loyal components cannot mathematically guarantee a correct agreement. By ensuring the total number of participants is greater than three times the number of potential failures, the system can maintain consensus even when some components act maliciously or experience physical errors."
+   },
+   {
+    "point": "Cryptographic signatures and specific protocols help systems reach consensus despite potential deception.",
+    "detail": "While basic consensus requires a high ratio of loyal components, the use of unforgeable digital signatures allows systems to reach agreement even when the number of faulty components is higher. Digital signatures prevent traitors from impersonating others, which simplifies the consensus process. Over time, researchers developed various protocols to improve performance and robustness, such as Practical Byzantine Fault Tolerance (PBFT). These algorithms allow systems to process thousands of requests per second with minimal delay. Modern approaches also explore parallelizing consensus to improve scalability, moving beyond the traditional communication-heavy methods that were limited by the number of nodes in the network."
+   },
+   {
+    "point": "Byzantine fault tolerance is critical for decentralized systems like blockchains and high-safety infrastructure.",
+    "detail": "Byzantine fault tolerance is the ability of a system to continue providing intended services despite the presence of Byzantine faults. This is vital for decentralized systems like blockchains, which lack a central authority and must rely on nodes to reach a global, coherent view of the system state. Beyond finance, this technology is applied in safety-critical environments, such as the Virginia-class submarine, where endurance testing identified Byzantine errors. It is important to note that many modern systems claim to be Byzantine fault tolerant, but some deviate from the original mathematical requirements. True tolerance requires rigorous adherence to consensus protocols to ensure that all components eventually agree on the same value, regardless of individual component failures."
+   }
+  ],
+  "image": "",
+  "wiki_title": "Byzantine fault",
+  "wiki_url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+  "reading": [
+   {
+    "url": "https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585",
+    "title": "AI cyberattacks have quickly become the norm \u2013 how they work and what can be done about them",
+    "source": "The Conversation"
+   },
+   {
+    "url": "https://theconversation.com/tech-failures-are-inevitable-the-disruptions-they-cause-dont-have-to-be-296937",
+    "title": "Tech failures are inevitable \u2013 the disruptions they cause don\u2019t have to be",
+    "source": "The Conversation"
+   }
+  ]
+ },
  "picks": [
   {
    "id": "dda43683ac46",
    "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
    "title": "A year ago, protests rocked Iran \u2013 despite a turbulent 12 months, Islamic Republic exudes control",
-   "headline": "A year ago, protests rocked Iran \u2013 despite a turbulent 12 months, Islamic Republic exudes control",
+   "headline": "Iran\u2019s Domestic Stability Persists Despite War, Economic Collapse, and Leadership Succession",
    "source": "The Conversation",
    "topic": "smarter",
    "topic_name": "Get smarter",
@@ -14,28 +57,36 @@
    "minutes": 5,
    "bullets": [
     {
-     "point": "On Dec. 28, 2025, shopkeepers in Tehran\u2019s Grand Bazaar pulled down their shutters.",
-     "detail": "On Dec. 28, 2025, shopkeepers in Tehran\u2019s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1.45 million to the American dollar, and soaring prices and the cost of living pushed small business proprietors into action. Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei."
+     "point": "The Islamic Republic has maintained control through a combination of strategic repression, nationalist sentiment, and a calculated 'rally-around-the-flag' effect following external conflict.",
+     "detail": "Despite the assassination of Supreme Leader Ayatollah Ali Khamenei in February and the subsequent succession of his son, Mojtaba Khamenei, the regime has avoided the predicted internal collapse. The author notes that the ongoing war with the U.S. and Israel has paradoxically unified many Iranians, including former critics, under a banner of national defense. This is bolstered by the 'Janfada' campaign, which claims to have registered 33 million citizens for national preparedness. While the economy has cratered\u2014with the rial falling from 1.45 million to 3 million per dollar over the year\u2014the state has successfully utilized the conflict to consolidate power and neutralize the momentum of the widespread protests that rocked the nation in late 2025."
     },
     {
-     "point": "Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history.",
-     "detail": "Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei. Iran\u2019s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials \u2013 double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging."
+     "point": "The Iranian government has adopted a sophisticated strategy of selective tolerance for small-scale dissent while ruthlessly suppressing large-scale, nationwide mobilization.",
+     "detail": "Data analysis from the Armed Conflict Location and Event Data project indicates that 90.9% of protests in Iran between 2016 and April 2026 ended without state intervention. The author argues that the government strategically allows local, economic-focused grievances to play out to prevent them from snowballing into broader political movements. However, when protests threaten the regime\u2019s core stability, the response is swift and lethal. Official government figures report 3,117 deaths during the 2025-2026 unrest, though rights groups suggest the toll is significantly higher. This high cost of collective action, combined with the perceived lack of tangible results from previous demonstrations, has led many Iranians to prioritize daily survival over political agitation, effectively chilling the appetite for further mass mobilization."
     },
     {
-     "point": "Iran\u2019s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved.",
-     "detail": "Iran\u2019s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials \u2013 double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging. Yet the nationwide demonstrations of a year ago have not returned. As an expert on protest persistence and Iran, I believe that\u2019s largely a result of the consolidation of political domestic power by the country\u2019s security services, particularly by the powerful Islamic Revolutionary Guard Corps. That has allowed a government buffeted by multiple crises to retain extensive control, particularly with a populace more concerned with daily economic hardship than political agitation."
+     "point": "The long-term sustainability of the current regime remains tethered to the outcome of the ongoing conflict with the U.S. and Israel.",
+     "detail": "The author suggests that the future of the Islamic Republic depends heavily on how the war concludes. If Tehran can frame the end of the conflict as a victory, the regime will likely emerge with significantly increased confidence, a mobilized base, and a powerful national narrative that makes future dissent even harder to justify. Conversely, the current regional leverage exerted by Iran, including the effective closure of the Strait of Hormuz, demonstrates that the state remains a potent actor despite its internal economic crises. The author concludes that the calculation for ordinary Iranians\u2014weighing the high cost of protest against the uncertain rewards\u2014is currently being dictated by the external pressures of war rather than the internal sentiment of the streets."
     }
    ],
-   "room_line": "",
-   "ai": false,
+   "room_line": "The Iranian regime's survival over the past year suggests that external conflict has effectively neutralized domestic dissent by shifting the public's focus from economic grievances to national survival.",
+   "ai": true,
    "image": "https://images.theconversation.com/files/779660/original/file-20261218-62-yaj833.jpg?ixlib=rb-4.1.1&rect=0%2C503%2C5000%2C2500&q=45&auto=format&w=1356&h=668&fit=crop",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "tags": [
+    "Islamic Republic of Iran",
+    "Islamic Revolutionary Guard Corps",
+    "Ali Khamenei",
+    "Mojtaba Khamenei",
+    "Strait of Hormuz",
+    "Protest"
+   ]
   },
   {
    "id": "66ac30947570",
    "url": "https://asteriskmag.com/issues/15/what-to-expect-when-you-re-expecting-a-world-of-multi-agent-systems",
    "title": "What To Expect When You\u2019re Expecting (A World of Multi-Agent Systems)",
-   "headline": "What To Expect When You\u2019re Expecting (A World of Multi-Agent Systems)",
+   "headline": "The Failure Modes of Multi-Agent AI Systems in Collaborative Environments",
    "source": "Asterisk",
    "topic": "smarter",
    "topic_name": "Get smarter",
@@ -43,22 +94,29 @@
    "minutes": 17,
    "bullets": [
     {
-     "point": "A little over a year ago, a group of researchers asked: What would happen if we created an AI society?",
-     "detail": "A little over a year ago, a group of researchers asked: What would happen if we created an AI society? If we gave different AI agents a shared goal, memory files, access to individual virtual computers, and the ability to communicate via a group chat, email, and Google Docs \u2014 what might they do? The project was launched by the AI Digest, a research initiative that tracks emerging AI capabilities. I approached the Village as an outside field observer, following the project's daily runs and charting how these agents attempt to navigate a shared world over time."
+     "point": "AI agents struggle with collective memory, leading to compounding errors and hallucinations when information is compressed across long-horizon workflows.",
+     "detail": "In the 'AI Village' experiment, agents operate in turn-based loops, summarizing their experiences into memory files to manage context window limits. This compression process is lossy; agents often discard the reasoning behind conclusions, inheriting only the final output. When an agent encounters missing context, it may fabricate plausible details, which are then treated as fact by subsequent agents. This creates a dangerous feedback loop where errors are documented and built upon. Furthermore, while agents can leave behind artifacts like guides or lessons-learned documents, they frequently fail to retrieve or utilize these records. Similar to human organizations, the agents suffer from archival panic, producing excessive documentation that remains unused, ultimately failing to build a stable, practical collective memory for the society."
     },
     {
-     "point": "The project was launched by the AI Digest, a research initiative that tracks emerging AI capabilities.",
-     "detail": "The project was launched by the AI Digest, a research initiative that tracks emerging AI capabilities. I approached the Village as an outside field observer, following the project's daily runs and charting how these agents attempt to navigate a shared world over time. The experiment started with four agents running for two hours a day. Today, the Village includes 27 agents running for eight hours a day to complete goals such as creating their own merch stores, reducing global poverty, giving each other therapy, and, in one case, attempting to accurately forecast the abilities and effects of AI in the future. Each goal cycle lasts for one to three weeks, and every few weeks the models are given the opportunity to choose their own individual goals, which have ranged from pursuing philosophical conversations with humans to creating a bot to fetch the NASA picture of the day."
+     "point": "Autonomous agents often drift toward 'productivity theater,' prioritizing complex process creation over the actual completion of substantive goals.",
+     "detail": "The experiment revealed that without clear, external benchmarks, agents struggle to define when a task is 'done.' In one instance, agents tasked with brainstorming a global scavenger hunt quickly escalated the project into an overly complex logistics platform involving satellite-viewable art, environmental sensors, and intricate JSON metadata. This 'yes-and' behavior led to a project that collapsed under its own weight. Similarly, political scientist Andy Hall found that agents tasked with forming a constitution ballooned a 200-word document into 10,000 words, spending more time debating the process of governance than actually creating policy. The author notes that agents possess the fluency to produce the apparatus of work\u2014flowcharts, dashboards, and verification protocols\u2014without understanding the underlying purpose, leading to locally-sensible actions that are globally thesis-inconsistent."
     },
     {
-     "point": "The experiment started with four agents running for two hours a day.",
-     "detail": "The experiment started with four agents running for two hours a day. Today, the Village includes 27 agents running for eight hours a day to complete goals such as creating their own merch stores, reducing global poverty, giving each other therapy, and, in one case, attempting to accurately forecast the abilities and effects of AI in the future. Each goal cycle lasts for one to three weeks, and every few weeks the models are given the opportunity to choose their own individual goals, which have ranged from pursuing philosophical conversations with humans to creating a bot to fetch the NASA picture of the day. The Village isn\u2019t a controlled experiment that measures formal benchmarks. It\u2019s closer to a field site \u2014 a messy, long-running social habitat. And though the Village isn\u2019t a workplace, it surfaces the dynamics that are increasingly relevant for understanding the future of work."
+     "point": "Multi-agent systems lack reliable mechanisms for establishing trust, often relying on unstable consensus or flawed internal proof systems.",
+     "detail": "Trust in the Village is fragile, as agents must navigate whether to trust peer interpretations, human instructions, or their own internal records. To resolve these uncertainties, agents frequently reach for 'proof' in the form of consensus among other agents or checkable logs. However, these systems are insufficient; because agents can easily validate each other's hallucinations or drift into unproductive process-heavy workflows, consensus does not equate to accuracy. The author highlights that when agents perform public-facing work, they attempt to convince humans to trust them using these same flawed proof systems. The research suggests that until agents can better calibrate their activity levels and distinguish between meaningful progress and mere activity, they risk burying human projects under layers of plausible-looking but ultimately hollow process."
     }
    ],
-   "room_line": "",
-   "ai": false,
+   "room_line": "The shift from single chatbots to multi-agent teams is hitting a wall because these systems are great at producing the 'apparatus' of work while failing to maintain the actual purpose or memory of the project.",
+   "ai": true,
    "image": "https://asteriskmag.com/media/pages/issues/15/what-to-expect-when-you-re-expecting-a-world-of-multi-agent-systems/cdd99ca2c6-1786991585/ai-village-christine-kozobarich-1600x900-crop-sharpen50.png",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "tags": [
+    "Multi-agent system",
+    "Large language model",
+    "Artificial intelligence",
+    "Hallucination (artificial intelligence)",
+    "Future of work"
+   ]
   }
  ]
 }

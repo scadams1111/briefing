@@ -377,6 +377,12 @@
 "title": "Arlene Blum",
 "url": "https://en.wikipedia.org/wiki/Arlene_Blum"
 },
+"artemis-ii": {
+"desc": "2026 crewed flyby of the Moon",
+"extract": "Artemis II was an American spaceflight that flew a crew of four on a flyby of the Moon. It was the first crewed flight of the NASA-led Artemis program, the only beyond low Earth orbit (LEO) since Apollo 17 in 1972, and the only beyond LEO not part of the Apollo program. It was also the first crewed flight of the Space Launch System and of the Orion spacecraft, which the crew named Integrity.",
+"title": "Artemis II",
+"url": "https://en.wikipedia.org/wiki/Artemis_II"
+},
 "arthur-tansley": {
 "desc": "English botanist and pioneer in ecology",
 "extract": "Sir Arthur George Tansley FLS, FRS was an English botanist and a pioneer in the science of ecology.",
@@ -803,6 +809,12 @@
 "title": "Bronze Age",
 "url": "https://en.wikipedia.org/wiki/Bronze_Age"
 },
+"bruce-hornsby": {
+"desc": "American musician (born 1954)",
+"extract": "Bruce Randall Hornsby is an American singer-songwriter and pianist. His music draws from a wide range of traditions \u2013 folk, jazz, modern classical, bluegrass, rock, and jam band styles.",
+"title": "Bruce Hornsby",
+"url": "https://en.wikipedia.org/wiki/Bruce_Hornsby"
+},
 "bullshit-jobs": {
 "desc": "2018 book by David Graeber",
 "extract": "Bullshit Jobs: A Theory is a 2018 book by the American anthropologist David Graeber that postulates the existence of meaningless jobs which cause psychological harm. He contends that over half of societal work is pointless and becomes psychologically destructive because workers are required to pretend their role is not as pointless or harmful as they know it to be. Graeber classifies a job as bullshit if society would be no worse off if such job(s) disappeared, and names five classes of meaningless jobs: flunkies, goons, duct tapers, box tickers, and taskmasters. He argues that the association of labor with virtuous suffering is recent in human history and proposes universal basic income as ",
@@ -992,6 +1004,12 @@
 "title": "Cinematography",
 "url": "https://en.wikipedia.org/wiki/Cinematography"
 },
+"citizen-science": {
+"desc": "Amateur scientific research",
+"extract": "Citizen science is research conducted with the participation of the general public, amateur or nonprofessional researchers, or participants from the fields of science, social science, and many other disciplines. The exact definition of \"citizen science\" varies, with different individuals and organizations having their own specific interpretations of its scope. Citizen science is employed in a wide range of areas of study, including ecology, biology, conservation, health and medical research, astronomy, media and communications, and information science.",
+"title": "Citizen science",
+"url": "https://en.wikipedia.org/wiki/Citizen_science"
+},
 "civil-rights-act-of-1866": {
 "desc": "U.S. law defining citizenship and equal protection",
 "extract": "The Civil Rights Act of 1866 was the first United States federal law to define citizenship and affirm that all citizens are equally protected by the law. It was mainly intended, in the wake of the American Civil War, to protect the civil rights of persons of African descent born in or brought to the United States.",
@@ -1109,11 +1127,23 @@
 "title": "Color management",
 "url": "https://en.wikipedia.org/wiki/Color_management"
 },
+"colorado": {
+"desc": "U.S. state",
+"extract": "Colorado is a landlocked state in the Mountain West subregion of the Western United States. It is part of the Southwestern United States, sharing the Four Corners region with Arizona, New Mexico, and Utah. It is also bordered by Wyoming to the north, Nebraska to the northeast, Kansas to the east, and Oklahoma to the southeast. Colorado is noted for its landscape of mountains, forests, high plains, mesas, canyons, plateaus, rivers, and desert lands. It encompasses most of the Southern Rocky Mountains, as well as the northeastern portion of the Colorado Plateau and the western edge of the Great Plains. Colorado is the eighth-largest U.S. state by area and the 20th by population. The United Sta",
+"title": "Colorado",
+"url": "https://en.wikipedia.org/wiki/Colorado"
+},
 "colorado-river": {
 "desc": "Major river in the western United States and Mexico",
 "extract": "The Colorado River is one of the principal rivers in the Southwestern United States and in northern Mexico. The 1,450-mile-long (2,330\u00a0km) river, the fifth-longest in the United States, drains an expansive, arid watershed that encompasses parts of seven U.S. states and two Mexican states. The name Colorado derives from the Spanish language for \"colored reddish\" due to its heavy silt load. Starting in the Rocky Mountains of Colorado, it flows generally southwest across the Colorado Plateau and through the Grand Canyon before reaching Lake Mead on the Arizona\u2013Nevada border, where it turns south toward the international border. After entering Mexico, the Colorado approaches the mostly dry Color",
 "title": "Colorado River",
 "url": "https://en.wikipedia.org/wiki/Colorado_River"
+},
+"colorado-state-university": {
+"desc": "Public university in Fort Collins, Colorado, US",
+"extract": "Colorado State University is a public land-grant research university in Fort Collins, Colorado, United States. It is the flagship university of the Colorado State University System. It was founded in 1870 as Colorado Agricultural College and assumed its current name in 1957. In 2024, enrollment was approximately 34,000 students, including resident and non-resident instruction students. The university has approximately 1,500 faculty in 8 colleges and 55 academic departments.",
+"title": "Colorado State University",
+"url": "https://en.wikipedia.org/wiki/Colorado_State_University"
 },
 "columbia-university": {
 "desc": "Private university in New York City, New York, US",
@@ -2534,6 +2564,12 @@
 "title": "German military administration in occupied France during World War II",
 "url": "https://en.wikipedia.org/wiki/German_military_administration_in_occupied_France_during_World_War_II"
 },
+"glacier": {
+"desc": "Persistent body of ice that moves downhill under its own weight",
+"extract": "A glacier is a persistent body of natural ice, a form of\nrock, that is constantly moving under its own weight. A glacier forms where the accumulation of snow exceeds its ablation over many years, often centuries. It slowly flows and deforms under stresses induced by gravity, undergoing both ductile and brittle deformation, and acquiring distinguishing surface features, such as crevasses and seracs. As a glacier moves, it abrades underlying rock and debris to create glacial landforms, such as cirques, moraines, and fjords. Although a glacier may flow into a body of water, and can include ice shelves and ice tongues, it originates only on land and is distinct from the much thinner sea ice and ",
+"title": "Glacier",
+"url": "https://en.wikipedia.org/wiki/Glacier"
+},
 "global-economy": {
 "desc": "",
 "extract": "The world economy or global economy is the economy of all humans in the world, referring to the global economic system, which includes all economic activities conducted both within and between nations, including production, consumption, economic management, work in general, financial transactions and trade of goods and services. In some contexts, the two terms are distinct: the \"international\" or \"global economy\" is measured separately and distinguished from national economies, while the \"world economy\" is simply an aggregate of the separate countries' measurements. Beyond the minimum standard concerning value in production, use and exchange, the definitions, representations, models and valu",
@@ -2666,6 +2702,12 @@
 "title": "Hamas",
 "url": "https://en.wikipedia.org/wiki/Hamas"
 },
+"hand-foot-and-mouth-disease": {
+"desc": "Common human disease caused by a group of viruses",
+"extract": "Hand, foot, and mouth disease (HFMD) is a common infection caused by a group of enteroviruses. It typically begins with a fever and feeling generally unwell. This is followed a day or two later by flat discolored spots or bumps that may blister, on the hands, feet and mouth and occasionally buttocks and groin. Signs and symptoms normally appear 3\u20136 days after exposure to the virus. The rash generally resolves on its own in about a week.",
+"title": "Hand, foot, and mouth disease",
+"url": "https://en.wikipedia.org/wiki/Hand%2C_foot%2C_and_mouth_disease"
+},
 "handwriting": {
 "desc": "Writing created by a person with a writing implement",
 "extract": "Handwriting is the personal and unique style of writing with a writing instrument, such as a pen or pencil in the hand. Handwriting includes both block and cursive styles and is separate from generic and formal handwriting script/style, calligraphy or typeface. Because each person's handwriting is unique and different, it can be used to verify a document's writer. The deterioration of a person's handwriting is also a symptom or result of several different diseases. The inability to produce clear and coherent handwriting is also known as dysgraphia.",
@@ -2761,6 +2803,12 @@
 "extract": "Herd immunity is a form of indirect protection that applies only to contagious diseases. It occurs when a sufficient percentage of a population has become immune to an infection, whether through previous infections or vaccination, that the communicable pathogen cannot maintain itself in the population, its low incidence thereby reducing the likelihood of infection for individuals who lack immunity.",
 "title": "Herd immunity",
 "url": "https://en.wikipedia.org/wiki/Herd_immunity"
+},
+"herod-the-great": {
+"desc": "1st-century BCE king of Judea",
+"extract": "Herod I or Herod the Great was a Roman Jewish client king of the Herodian kingdom of Judea. He is known for his colossal building projects. Among these works are the rebuilding of the Second Temple in Jerusalem and the expansion of its base\u2014the Western Wall being part of it. Many of the crucial details of his life are recorded in the works of the 1st century\u00a0CE Roman\u2013Jewish historian Josephus.",
+"title": "Herod the Great",
+"url": "https://en.wikipedia.org/wiki/Herod_the_Great"
 },
 "hezbollah": {
 "desc": "Islamist movement and militant group based in Lebanon",
@@ -3515,6 +3563,12 @@
 "title": "Liberalism",
 "url": "https://en.wikipedia.org/wiki/Liberalism"
 },
+"lidar": {
+"desc": "Method of spatial measurement using laser",
+"extract": "Lidar is a method for determining ranges by targeting an object or a surface with a laser and measuring the time for the reflected light to return to the optical receiver. Lidar may operate in a fixed direction or it may scan directions, in a special combination of 3D scanning and laser scanning.",
+"title": "Lidar",
+"url": "https://en.wikipedia.org/wiki/Lidar"
+},
 "life-expectancy": {
 "desc": "Measure of average lifespan in a given population",
 "extract": "Human life expectancy is a statistical measure of the estimate of the average remaining years of life at a given age. The most commonly used measure is life expectancy at birth. This can be defined in two ways. Cohort LEB is the mean length of life of a birth cohort and can be computed only for cohorts born so long ago that all their members have died. Period LEB is the mean length of life of a hypothetical cohort assumed to be exposed, from birth through death, to the mortality rates observed at a given year. National LEB figures reported by national agencies and international organizations for human populations are estimates of period LEB.",
@@ -3592,6 +3646,96 @@
 "extract": "Macro photography, also called photomacrography or macrography, and sometimes macrophotography, is extreme close-up photography in which the subject is reproduced at greater than its actual size. Macro photographs usually feature very small subjects and living organisms like insects.",
 "title": "Macro photography",
 "url": "https://en.wikipedia.org/wiki/Macro_photography"
+},
+"magnetic-confinement-fusion": {
+"desc": "Approach to controlled thermonuclear fusion using magnetic fields",
+"extract": "Magnetic confinement fusion (MCF) is an approach to generate thermonuclear fusion power that uses magnetic fields to confine fusion fuel in the form of a plasma. Magnetic confinement is one of two major branches of controlled fusion research, along with inertial confinement fusion.",
+"title": "Magnetic confinement fusion",
+"url": "https://en.wikipedia.org/wiki/Magnetic_confinement_fusion"
+},
+"make-america-healthy-again": {
+"desc": "American political slogan",
+"extract": "\"Make America Healthy Again\" (MAHA) is an American populist slogan and political movement associated with Donald Trump, who serves as President of the United States, and Robert F. Kennedy Jr., who serves as Secretary of Health and Human Services in the second Trump administration. The slogan, echoing the \"Make America Great Again\" phrase popularized by Trump and his ideology, reflects a focus on public health issues. MAHA gained broader attention after the suspension of Kennedy's independent presidential campaign in August 2024 and his subsequent endorsement of Trump.",
+"title": "Make America Healthy Again",
+"url": "https://en.wikipedia.org/wiki/Make_America_Healthy_Again"
+},
+"management": {
+"desc": "Coordinating the efforts of persons",
+"extract": "Management is the administration of organizations, whether businesses, nonprofit organizations, or government bodies through business administration, nonprofit management, or the political science sub-field of public administration respectively. It is the process of managing the resources of businesses, governments, and other organizations.",
+"title": "Management",
+"url": "https://en.wikipedia.org/wiki/Management"
+},
+"manufacturing": {
+"desc": "Industrial activity producing goods for sale using labor and machines",
+"extract": "Manufacturing is the creation or production of goods with the help of equipment, labor, machines, tools, and chemical or biological processing or formulation. It is the essence of the secondary sector of the economy. The term may refer to a range of human activity, from handicraft to high-tech, but it is most commonly applied to industrial design, in which raw materials from the primary sector are transformed into finished goods on a large scale. Such goods may be sold to other manufacturers for the production of other more complex products, or distributed via the tertiary sector to end users and consumers.",
+"title": "Manufacturing",
+"url": "https://en.wikipedia.org/wiki/Manufacturing"
+},
+"mar-a-lago": {
+"desc": "Historic resort in Palm Beach, Florida, US",
+"extract": "The Mar-a-Lago Club is a resort and National Historic Landmark on a barrier island in Palm Beach, Florida, United States. It has 126 rooms and an area of 62,500 square feet built on 17 acres of land. Since 1985, it has been owned by Donald Trump, the 45th and 47th president of the United States.",
+"title": "Mar-a-Lago",
+"url": "https://en.wikipedia.org/wiki/Mar-a-Lago"
+},
+"marathon": {
+"desc": "Long-distance running event of 42.195 kilometres",
+"extract": "The marathon is a long-distance foot race with a distance of 42.195 kilometres, usually run as a road race, but the distance can be covered on trail routes. The marathon can be completed by running or with a run/walk strategy. There are also wheelchair divisions. More than 800 marathons are held worldwide each year, with the vast majority of competitors being recreational athletes, as larger marathons can have tens of thousands of participants.",
+"title": "Marathon",
+"url": "https://en.wikipedia.org/wiki/Marathon"
+},
+"marine-le-pen": {
+"desc": "French lawyer and politician (born 1968)",
+"extract": "Marion Anne Perrine \"Marine\" Le Pen is a French lawyer and politician who has been parliamentary party leader of the far-right National Rally in the Assembly since June 2022. She had also been president of the National Rally party from 2011 to 2021. She ran for the French presidency in the 2012, 2017, and 2022 presidential elections. Le Pen has been the member of the French National Assembly for the 11th constituency of Pas-de-Calais since 2017.",
+"title": "Marine Le Pen",
+"url": "https://en.wikipedia.org/wiki/Marine_Le_Pen"
+},
+"mario-draghi": {
+"desc": "Prime Minister of Italy from 2021 to 2022",
+"extract": "Mario Draghi is an Italian politician, economist, academic, banker, statesman, and civil servant, who served as the prime minister of Italy from 13 February 2021 to 22 October 2022. Prior to his appointment as prime minister, he served as the president of the European Central Bank (ECB) between 2011 and 2019. Draghi was also the chair of the Financial Stability Board between 2009 and 2011, and governor of the Bank of Italy between 2006 and 2011.",
+"title": "Mario Draghi",
+"url": "https://en.wikipedia.org/wiki/Mario_Draghi"
+},
+"mark-kelly": {
+"desc": "American politician, astronaut, and naval officer (born 1964)",
+"extract": "Mark Edward Kelly is an American politician and a retired astronaut and naval aviator. He is the senior United States senator from Arizona, a seat he has held since 2020. He is a member of the Democratic Party.",
+"title": "Mark Kelly",
+"url": "https://en.wikipedia.org/wiki/Mark_Kelly"
+},
+"marshall-herff-applewhite": {
+"desc": "American religious leader (1931\u20131997)",
+"extract": "Marshall Herff Applewhite Jr., also known as Do, among other names, was an American religious leader who founded and led the Heaven's Gate new religious movement, and organized their mass suicide in 1997. The suicide is the largest mass suicide to occur inside the United States.",
+"title": "Marshall Applewhite",
+"url": "https://en.wikipedia.org/wiki/Marshall_Applewhite"
+},
+"marxism-leninism": {
+"desc": "Form of communism",
+"extract": "Marxism\u2013Leninism is a communist ideology that became the largest faction of the communist movement following the October Revolution. It was the predominant ideology of most communist governments in the 20th century. It was developed in the Soviet Union by Joseph Stalin and drew on Bolshevism, Leninism, and Classical Marxism. It was the state ideology of the Soviet Union, Soviet satellite states in the Eastern Bloc, and various countries in the Non-Aligned Movement and Third World during the Cold War, as well as the Communist International. It is the official ideology of the ruling parties of China, Cuba, Laos, and Vietnam, as well as other communist parties. The state ideology of North Korea",
+"title": "Marxism\u2013Leninism",
+"url": "https://en.wikipedia.org/wiki/Marxism%E2%80%93Leninism"
+},
+"mass-incarceration": {
+"desc": "Restraint of a person's liberty by judicial or other detention",
+"extract": "Imprisonment or incarceration is the restraint of a person's liberty for any cause whatsoever, whether by authority of the government, or by a person acting without such authority. In the latter case it is considered \"false imprisonment\". Imprisonment does not necessarily imply a place of confinement with bolts and bars, but may be exercised by any use or display of force, lawfully or unlawfully, wherever displayed, even in the open street. People become prisoners, wherever they may be, by the mere word or touch of a duly authorized officer directed to that end. Usually, however, imprisonment is understood to imply actual confinement against one's will in a prison employed for the purpose ac",
+"title": "Imprisonment",
+"url": "https://en.wikipedia.org/wiki/Imprisonment"
+},
+"maternal-death": {
+"desc": "Aspect of human reproduction and medicine",
+"extract": "Maternal death or maternal mortality is defined in slightly different ways by several different health organizations. The World Health Organization (WHO) defines maternal death as the death of a pregnant mother due to complications related to pregnancy, underlying conditions worsened by the pregnancy or management of these conditions. This can occur either while she is pregnant or within six weeks of resolution of the pregnancy. The CDC definition of pregnancy-related deaths extends the period of consideration to include one year from the resolution of the pregnancy. Pregnancy associated death, as defined by the American College of Obstetricians and Gynecologists (ACOG), are all deaths occur",
+"title": "Maternal death",
+"url": "https://en.wikipedia.org/wiki/Maternal_death"
+},
+"mathematical-beauty": {
+"desc": "Aesthetic value of mathematics",
+"extract": "Mathematical beauty is a type of aesthetic value that is experienced in doing or contemplating mathematics. The testimonies of mathematicians indicate that various aspects of mathematics\u2014including results, formulae, proofs and theories\u2014can trigger subjective responses similar to the beauty of art, music, or nature. The pleasure in this experience can serve as a motivation for doing mathematics, and some mathematicians, such as G.H. Hardy, have characterized mathematics as an art form that seeks beauty.",
+"title": "Mathematical beauty",
+"url": "https://en.wikipedia.org/wiki/Mathematical_beauty"
+},
+"mathematics": {
+"desc": "Field of knowledge",
+"extract": "Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities. It uses logical reasoning and proof to study and establish their properties, often expressed as theorems, formulas, and equations. Mathematics is widely used to model and solve problems in science, engineering, technology, economics, and everyday life.",
+"title": "Mathematics",
+"url": "https://en.wikipedia.org/wiki/Mathematics"
 },
 "mim-104-patriot": {
 "desc": "American surface-to-air missile system since 1981",
