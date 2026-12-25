@@ -1,0 +1,79 @@
+Good morning. Here's your briefing for Friday, December 25.
+
+Story 1, from STAT: NIH needs to pivot from sex-difference studies to fundamental female physiology research.
+
+The NIH must move beyond simple inclusion and sex-difference comparisons to fund dedicated research into female-specific biological processes.
+
+Current NIH funding levels for maternal health and gynecologic conditions remain disproportionately low compared to broader biomedical research spending.
+
+The pharmaceutical pipeline for female-specific health remains underdeveloped, with very few FDA-approved drugs targeting non-oncologic female conditions.
+
+Story 2, from vectorwire.ai: Nvidia pivots to frontier AI model development across biology, robotics, and physical systems.
+
+Nvidia is positioning itself as a frontier AI model provider, focusing on specialized domains like biology and robotics while maintaining near-frontier status in language models.
+
+Nvidia is shifting toward a 'rent-not-sell' business model for its technology to ensure end-to-end supply chain control and long-term asset monitoring.
+
+Huang is restructuring Nvidia’s governance and security operations following a period of personal scandal and intense external pressure.
+
+Story 3, from Foreign Affairs: Proposing a Montreux-style treaty to govern the Strait of Hormuz.
+
+The author proposes a multilateral governance framework for the Strait of Hormuz modeled on the 1936 Montreux Convention to replace current ad-hoc military enforcement.
+
+The United States could maintain its commitment to freedom of navigation while tacitly supporting a new treaty without becoming a formal signatory.
+
+A successful treaty requires embedding the maritime agreement within broader diplomatic negotiations, including cease-fire terms and nuclear program concessions.
+
+Story 4, from Foreign Affairs: Russia and the West are locked in a protracted, multi-year geopolitical conflict.
+
+The Russian elite is now deeply complicit in the war, making a swift exit from the conflict politically and legally impossible for them.
+
+Russia’s strategic demands for a new European security architecture remain fundamentally incompatible with Western interests and NATO's current posture.
+
+A new class of war-profiteering elites has emerged, further incentivizing the continuation of the conflict over economic normalization.
+
+Story 5, from calif.io: Researchers demonstrate a zero-click AirDrop exploit chain leveraging a TLS certificate parsing bug.
+
+A vulnerability in Apple's libboringssl library allows attackers to bypass TLS certificate validation.
+
+The exploit enables a full zero-click chain on iOS 27.3 by bypassing 'Contacts Only' AirDrop restrictions.
+
+AirDrop's trust model relies on account identifiers rather than device-specific keys.
+
+Story 6, from Axios: Incoming Senators El-Sayed and Talarico leverage massive social media followings to reshape political communication.
+
+New senators Abdul El-Sayed and James Talarico enter Congress with unprecedented digital influence, rivaling established political figures like Bernie Sanders and Alexandria Ocasio-Cortez.
+
+The rise of 'influencer-politicians' creates significant management challenges for Senate leadership, as online bases can rapidly mobilize against party decisions.
+
+Strategic use of 'Millennial cringe' and viral trends has become a core component of modern political campaigning and policy communication.
+
+Story 7, from PetaPixel: Dutch Court Bans Meta Smart Glasses Sales Over Privacy and AI Training Concerns.
+
+An Amsterdam court has ordered an immediate halt to Meta smart glasses sales in the Netherlands due to insufficient privacy safeguards for bystanders.
+
+The ruling prohibits Meta from using recordings of Dutch residents to train its artificial intelligence models.
+
+Regulatory scrutiny of camera-equipped eyewear is intensifying, with Norway also proposing usage restrictions in sensitive environments.
+
+Story 8, from The New Yorker: LeBron James’s Late-Career Strategic Pivot to the Philadelphia 76ers.
+
+LeBron James transitioned to the Philadelphia 76ers on a veteran minimum contract, prioritizing competitive championship potential over financial compensation at age forty-one.
+
+The move highlights the psychological and cultural challenges of managing a legendary athlete’s late-career expectations within a team environment.
+
+James’s career longevity is sustained by a continuous need for external validation and a specific, high-intensity fan culture.
+
+Story 9, from The New Yorker: A Christmas Reflection on Private Miracles and Public Tyranny.
+
+One of the many galling paradoxes of the Christmas story is its stubborn grounding in the politics of a certain place and time.
+
+Little wonder, then, that the tale of the Nativity has the ring of a political thriller.
+
+It would have been easier, I think, for the authors of the Gospels to tell their story against a blander background, less caught up with the complications of the state.
+
+Story 10, from Outside Online: A Colorado Kid’s Obsession With Glaciers Is Helping Chart the State’s Melting Ice.
+
+When he was in middle school, Harlan Ulmer became deeply obsessed with glaciers .
+
+That's the briefing. Have a good day.

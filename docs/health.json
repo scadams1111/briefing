@@ -1,7 +1,7 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "llm": false,
- "candidates": 282,
+ "candidates": 178,
  "picked": 10,
  "feeds": {
   "https://www.technologyreview.com/feed/": "ok (10)",
@@ -17,7 +17,7 @@
   "https://knowablemagazine.org/rss": "ok (20)",
   "https://theconversation.com/us/articles.atom": "ok (40)",
   "https://undark.org/feed/": "ok (10)",
-  "https://www.nature.com/nature.rss": "ok (40)",
+  "https://www.nature.com/nature.rss": "error: HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nature.rss",
   "https://www.theatlantic.com/feed/channel/health/": "ok (25)",
   "https://www.theatlantic.com/feed/channel/science/": "ok (25)",
   "https://www.noahpinion.blog/feed": "ok (20)",
@@ -25,7 +25,7 @@
   "https://www.economist.com/finance-and-economics/rss.xml": "ok (40)",
   "https://www.theatlantic.com/feed/channel/business/": "ok (25)",
   "https://feeds.npr.org/1001/rss.xml": "ok (10)",
-  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (29)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (26)",
   "https://www.economist.com/international/rss.xml": "ok (40)",
   "https://www.foreignaffairs.com/rss.xml": "ok (20)",
   "https://www.propublica.org/feeds/propublica/main": "ok (20)",
@@ -34,15 +34,15 @@
   "https://www.fiercebiotech.com/rss/xml": "error: HTTPError: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
   "https://endpts.com/feed/": "ok (24)",
   "https://www.biopharmadive.com/feeds/news/": "ok (10)",
-  "https://www.bing.com/news/search?q=San+Diego+biotech&format=rss": "ok (8)",
+  "https://www.bing.com/news/search?q=San+Diego+biotech&format=rss": "ok (10)",
   "https://speakingofresearch.com/feed/": "ok (10)",
-  "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (9)",
+  "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (8)",
   "https://www.bing.com/news/search?q=new+approach+methodologies+animal+testing&format=rss": "ok (8)",
-  "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (7)",
+  "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (10)",
   "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (8)",
   "http://www.aaronsw.com/2002/feeds/pgessays.rss": "ok (40)",
   "https://www.lennysnewsletter.com/feed": "ok (20)",
-  "https://www.bing.com/news/search?q=solo+consulting+business&format=rss": "ok (4)",
+  "https://www.bing.com/news/search?q=solo+consulting+business&format=rss": "ok (2)",
   "https://lethain.com/feeds.xml": "ok (11)",
   "https://charity.wtf/feed/": "ok (20)",
   "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (8)",
@@ -61,18 +61,18 @@
   "https://nautil.us/feed/": "ok (10)",
   "https://www.themarginalian.org/feed/": "ok (20)",
   "https://www.newyorker.com/feed/everything": "ok (40)",
-  "https://www.smithsonianmag.com/rss/history/": "ok (22)",
+  "https://www.smithsonianmag.com/rss/history/": "ok (21)",
   "https://daily.jstor.org/feed/": "ok (10)",
   "https://publicdomainreview.org/rss.xml": "ok (40)",
   "https://www.bing.com/news/search?q=historians+discover&format=rss": "ok (3)",
-  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (6)",
-  "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (0)",
+  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (12)",
+  "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (3)",
   "https://magazine.atavist.com/feed": "ok (10)",
   "https://crimereads.com/feed/": "ok (10)",
-  "https://www.bing.com/news/search?q=cold+case+solved&format=rss": "ok (9)",
-  "https://www.bing.com/news/search?q=true+crime+longread&format=rss": "ok (3)",
+  "https://www.bing.com/news/search?q=cold+case+solved&format=rss": "ok (10)",
+  "https://www.bing.com/news/search?q=true+crime+longread&format=rss": "ok (4)",
   "https://www.bing.com/news/search?q=infamous+heist&format=rss": "ok (5)",
-  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (12)",
+  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (11)",
   "https://parentdata.org/feed/": "ok (16)",
   "https://www.afterbabel.com/feed": "ok (20)",
   "https://www.theatlantic.com/feed/channel/family/": "ok (25)",
@@ -87,35 +87,31 @@
  },
  "sources": {
   "Adafruit Industries \u2013 Makers, hackers, artists, designers and engineers!": {
-   "fetched": 3,
+   "fetched": 2,
    "full_text": 0
   },
-  "Aeon": {
-   "fetched": 2,
-   "full_text": 1
+  "Ars Technica": {
+   "fetched": 1,
+   "full_text": 0
   },
   "Axios": {
-   "fetched": 11,
-   "full_text": 5
+   "fetched": 3,
+   "full_text": 1
   },
   "BBC News": {
-   "fetched": 3,
-   "full_text": 2
+   "fetched": 8,
+   "full_text": 4
   },
   "Backpacker": {
    "fetched": 2,
    "full_text": 2
   },
-  "BioPharma Dive - Latest News": {
-   "fetched": 3,
-   "full_text": 0
-  },
   "Blog \u2013 Hackaday": {
    "fetched": 7,
-   "full_text": 1
+   "full_text": 0
   },
   "Endpoints News": {
-   "fetched": 2,
+   "fetched": 1,
    "full_text": 0
   },
   "Foreign Affairs": {
@@ -124,121 +120,105 @@
   },
   "JSTOR Daily": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   },
   "MIT Technology Review": {
    "fetched": 1,
-   "full_text": 1
-  },
-  "NPR Topics: News": {
-   "fetched": 8,
-   "full_text": 5
-  },
-  "Nature": {
-   "fetched": 5,
    "full_text": 0
   },
-  "Noahpinion": {
-   "fetched": 2,
-   "full_text": 1
+  "NPR Topics: News": {
+   "fetched": 6,
+   "full_text": 3
   },
   "Outside Online": {
-   "fetched": 7,
-   "full_text": 7
+   "fetched": 5,
+   "full_text": 4
   },
   "Paul Graham: Essays": {
    "fetched": 18,
    "full_text": 0
   },
   "PetaPixel": {
-   "fetched": 8,
-   "full_text": 5
+   "fetched": 9,
+   "full_text": 4
   },
   "ProPublica": {
-   "fetched": 3,
-   "full_text": 3
+   "fetched": 2,
+   "full_text": 1
   },
   "STAT": {
-   "fetched": 12,
-   "full_text": 5
+   "fetched": 3,
+   "full_text": 1
   },
   "Science": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "Smithsonian": {
    "fetched": 2,
-   "full_text": 2
+   "full_text": 0
   },
   "Techmeme": {
-   "fetched": 5,
-   "full_text": 0
-  },
-  "The Atavist": {
-   "fetched": 1,
+   "fetched": 2,
    "full_text": 0
   },
   "The Atlantic": {
-   "fetched": 10,
+   "fetched": 12,
    "full_text": 10
   },
   "The New Yorker": {
-   "fetched": 9,
-   "full_text": 6
+   "fetched": 8,
+   "full_text": 5
   },
-  "adriankrebs.ch": {
+  "arstechnica.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "cronista.com": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "devin.ai": {
+  "astralcodexten.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "e2b.dev": {
+  "calif.io": {
    "fetched": 1,
    "full_text": 1
   },
-  "eieio.games": {
+  "inc.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "fermionresearch.com": {
+  "jeffgeerling.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "jamanetwork.com": {
+  "mackgrenfell.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "markets.businessinsider.com": {
+  "nithinbekal.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "micjm.com": {
+  "nsarchive.gwu.edu": {
    "fetched": 1,
    "full_text": 0
   },
-  "msn.com": {
-   "fetched": 2,
-   "full_text": 0
-  },
-  "openai.com": {
+  "openwall.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "pagedout.institute": {
+  "reuters.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "righto.com": {
+  "simedw.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "vectorware.com": {
+  "timesofindia.indiatimes.com": {
+   "fetched": 1,
+   "full_text": 1
+  },
+  "twitter.com": {
+   "fetched": 1,
+   "full_text": 0
+  },
+  "vectorwire.ai": {
    "fetched": 1,
    "full_text": 1
   }

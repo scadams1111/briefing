@@ -20,6 +20,12 @@
 "title": "Boolean satisfiability problem",
 "url": "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem"
 },
+"abdul-el-sayed": {
+"desc": "American epidemiologist and politician (born 1984)",
+"extract": "Abdulrahman Mohamed El-Sayed is an American politician, epidemiologist, and academic who is a United States senator-elect from Michigan. A member of the Democratic Party, El-Sayed was the director of the Wayne County Department of Health, Human, and Veterans Services from 2023 to 2025 and the executive director of the Detroit Health Department from 2015 to 2017.",
+"title": "Abdul El-Sayed",
+"url": "https://en.wikipedia.org/wiki/Abdul_El-Sayed"
+},
 "abortion-in-the-united-states": {
 "desc": "",
 "extract": "In the United States, abortion is a divisive issue in politics and culture wars. Prior to the mid-19th century, English common law formed the basis of abortion law in the colonies and the early Republic.",
@@ -115,6 +121,12 @@
 "extract": "AI safety is an interdisciplinary field focused on preventing accidents, misuse, or other harmful consequences arising from artificial intelligence (AI) systems. It encompasses AI alignment, which aims to ensure AI systems behave as intended, as well as monitoring AI systems for risks and enhancing their robustness. The field is particularly concerned with existential risks posed by advanced AI models.",
 "title": "AI safety",
 "url": "https://en.wikipedia.org/wiki/AI_safety"
+},
+"airdrop": {
+"desc": "Proprietary file sharing between Apple devices",
+"extract": "AirDrop is a file-sharing service in Apple's iOS, macOS, iPadOS and visionOS operating systems that operates over a wireless ad hoc network. Lightning to USB-C cable, can use wired AirDrop. AirDrop was introduced in Mac OS X Lion (10.7) and iOS 7, and can transfer files among supported Apple devices by means of close-range wireless communication. There is no limit on the size of files that can be transferred. This communication takes place over Apple Wireless Direct Link (AWDL) \"Action Frames\" and \"Data Frames\" using generated link-local IPv6 addresses instead of the Wi-Fi chip's fixed MAC address. In November 2025, Quick Share added limited AirDrop support in Android, starting with Pixel 10",
+"title": "AirDrop",
+"url": "https://en.wikipedia.org/wiki/AirDrop"
 },
 "alan-guth": {
 "desc": "American theoretical physicist and cosmologist",
@@ -310,6 +322,12 @@
 "extract": "Antivenom, also known as antivenin, venom antiserum, and antivenom immunoglobulin, is a specific treatment for envenomation. It is composed of antibodies and used to treat certain venomous bites and stings. Antivenoms are recommended only if there is significant toxicity or a high risk of toxicity. The specific antivenom needed depends on the species involved. It is given by injection.",
 "title": "Antivenom",
 "url": "https://en.wikipedia.org/wiki/Antivenom"
+},
+"apple-inc": {
+"desc": "American multinational technology company",
+"extract": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, known for consumer electronics, software, and online services. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak, and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. Its current name was adopted in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies.",
+"title": "Apple Inc.",
+"url": "https://en.wikipedia.org/wiki/Apple_Inc."
 },
 "apple-silicon": {
 "desc": "System-on-chip processors designed by Apple Inc.",
@@ -2096,6 +2114,9 @@
 "title": "Expert",
 "url": "https://en.wikipedia.org/wiki/Expert"
 },
+"exploit": {
+"missing": true
+},
 "exponential-time-hypothesis": {
 "desc": "Unproven computational hardness assumption",
 "extract": "In computational complexity theory, the exponential time hypothesis (ETH) states that satisfiability of 3-CNF Boolean formulas (3-SAT) cannot be solved in subexponential time,. More precisely, the usual form of the hypothesis asserts the existence of a number such that all algorithms that correctly solve 3-SAT require time at least ETH is a computational hardness assumption proposed by Russell Impagliazzo and Ramamohan Paturi in 1999 and elaborated on, with Francis Zane, in 2001.",
@@ -2339,6 +2360,12 @@
 "title": "Freedom of Information Act (United States)",
 "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
 },
+"freedom-of-navigation": {
+"desc": "International maritime legal concept",
+"extract": "Freedom of navigation (FON) is a principle of law of the sea that ships flying the flag of any sovereign state should not suffer interference from other states when in international waters, apart from the exceptions provided for in international law. In the realm of international law, it has been defined as \u201cfreedom of movement for vessels, freedom to enter ports and to make use of plant and docks, to load and unload goods and to transport goods and passengers\". This right is now also codified as Article 87(1)a of the 1982 United Nations Convention on the Law of the Sea.",
+"title": "Freedom of navigation",
+"url": "https://en.wikipedia.org/wiki/Freedom_of_navigation"
+},
 "french-polynesia": {
 "desc": "French overseas collectivity in the Pacific",
 "extract": "French Polynesia is an overseas collectivity of France and its sole overseas country; it is classified as a non-self-governing territory by the United Nations. It comprises 121 geographically dispersed islands and atolls stretching over more than 2,000 kilometres (1,200\u00a0mi) in the South Pacific Ocean. French Polynesia is associated with the European Union as an overseas country and territory (OCT). The total land area of French Polynesia is 3,521 square kilometres (1,359\u00a0sq\u00a0mi), with a population of 282,596 as of September 2025 of which at least 205,000 live in the Society Islands and the remaining population lives in the rest of the archipelago.",
@@ -2440,6 +2467,12 @@
 "extract": "Gene therapy is medical technology that aims to produce a therapeutic effect through the manipulation of gene expression or through altering the biological properties of living cells.",
 "title": "Gene therapy",
 "url": "https://en.wikipedia.org/wiki/Gene_therapy"
+},
+"general-data-protection-regulation": {
+"desc": "EU regulation on information privacy",
+"extract": "The General Data Protection Regulation, abbreviated GDPR, is a European Union regulation on information privacy in the European Union (EU) and the European Economic Area (EEA). The GDPR is an important component of EU privacy law and human rights law, in particular Article 8(1) of the Charter of Fundamental Rights of the European Union. It also governs the transfer of personal data outside the EU and EEA. The GDPR's goals are to enhance individuals' control and rights over their personal information and to simplify the regulations for international business. It supersedes the Data Protection Directive 95/46/EC and, among other things, simplifies the terminology.",
+"title": "General Data Protection Regulation",
+"url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
 },
 "generative-artificial-intelligence": {
 "desc": "AI that generates content",
@@ -2602,6 +2635,12 @@
 "extract": "In the context of gun violence in the United States, there are two primary opposing ideologies regarding private firearm ownership: gun control and gun rights.",
 "title": "Gun politics in the United States",
 "url": "https://en.wikipedia.org/wiki/Gun_politics_in_the_United_States"
+},
+"gynecology": {
+"desc": "Medical area for human female reproductive health",
+"extract": "Gynaecology is the area of medicine concerned with conditions affecting the female reproductive system. It is sometimes combined with the field of obstetrics, which focuses on pregnancy and childbirth, thereby forming the combined area of obstetrics and gynaecology (OB-GYN). Gynaecology encompasses preventative care, sexual health and diagnosing and treating health issues arising from the female reproduction system, such as the uterus, vagina, cervix, fallopian tubes, ovaries, and breasts; subspecialties include family planning; minimally invasive surgery; paediatric and adolescent gynaecology; and pelvic medicine.",
+"title": "Gynaecology",
+"url": "https://en.wikipedia.org/wiki/Gynaecology"
 },
 "h5n1": {
 "desc": "Subtype of influenza A virus",
@@ -2948,6 +2987,12 @@
 "title": "Inflation",
 "url": "https://en.wikipedia.org/wiki/Inflation"
 },
+"influencer-marketing": {
+"desc": "Type of social media marketing",
+"extract": "\n\nInfluencer marketing is a form of social media marketing involving endorsements and product placement from influencers, individuals and organizations who have a purported expert level of knowledge or social influence in their field. Influencers are people with the power to affect the buying habits or quantifiable actions of others by uploading some form of original\u2014often sponsored\u2014content to social media platforms like Instagram, YouTube, Snapchat, TikTok or other online channels. Influencer marketing occurs when a brand engages influencers who have an established credibility and audience on social media platforms to discuss or mention the brand in a social media post.",
+"title": "Influencer marketing",
+"url": "https://en.wikipedia.org/wiki/Influencer_marketing"
+},
 "influenza-a-virus-subtype-h5n1": {
 "desc": "Subtype of influenza A virus",
 "extract": "Influenza A virus subtype H5N1 (A/H5N1) is a subtype of the influenza A virus that causes the disease avian influenza. It is enzootic in many bird populations, and also panzootic. A/H5N1 virus can also infect mammals that have been exposed to infected birds; in these cases, symptoms can be severe or fatal.",
@@ -3028,6 +3073,12 @@
 "extract": "The International Criminal Court (ICC) is an intergovernmental organisation and international tribunal seated in The Hague, Netherlands. Established in 2002 under the multilateral Rome Statute, the ICC is the first and only permanent international court with jurisdiction to prosecute individuals for the international crimes of genocide, crimes against humanity, war crimes, and the crime of aggression. The ICC is intended to complement, not replace, national judicial systems; it can exercise its jurisdiction only when national courts are unwilling or unable to prosecute criminals. It is distinct from the International Court of Justice, an organ of the United Nations that hears disputes betwee",
 "title": "International Criminal Court",
 "url": "https://en.wikipedia.org/wiki/International_Criminal_Court"
+},
+"international-maritime-law": {
+"desc": "Law of the oceans and their use",
+"extract": "Maritime law or admiralty law is a body of law that governs legal matters arising from activities conducted on navigable waters, including commercial shipping contracts, personal injury and property disputes (torts), and the rights and responsibilities owed among vessel owners, cargo interests, insurers, and crew members. Admiralty law consists of both domestic law on maritime activities, and private international law governing the relationships between private parties operating or using ocean-going ships. While each legal jurisdiction usually has its own legislation governing maritime matters, the international nature of the topic and the need for uniformity has, since 1900, led to consider",
+"title": "Maritime law",
+"url": "https://en.wikipedia.org/wiki/Maritime_law"
 },
 "international-monetary-fund": {
 "desc": "Financial institution and UN specialized agency",
@@ -3139,6 +3190,12 @@
 "extract": "JAMA Pediatrics is a monthly peer-reviewed medical journal published by the American Medical Association. It covers all aspects of pediatrics. The journal was established in 1911 as the American Journal of Diseases of Children and renamed in 1994 to Archives of Pediatrics & Adolescent Medicine, before obtaining its current title in 2013.",
 "title": "JAMA Pediatrics",
 "url": "https://en.wikipedia.org/wiki/JAMA_Pediatrics"
+},
+"james-talarico": {
+"desc": "American politician (born 1989)",
+"extract": "James Dell Talarico is an American politician and educator who is a United States senator-elect from Texas. A member of the Democratic Party, he has served since 2018 as a member of the Texas House of Representatives.",
+"title": "James Talarico",
+"url": "https://en.wikipedia.org/wiki/James_Talarico"
 },
 "japan": {
 "desc": "Country in East Asia",
@@ -3401,6 +3458,12 @@
 "title": "Lean (proof assistant)",
 "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
 },
+"lebron-james": {
+"desc": "American basketball player (born 1984)",
+"extract": "LeBron Raymone James is an American professional basketball player who plays as a forward for the Philadelphia 76ers of the National Basketball Association (NBA). Nicknamed \"King James\", he is the NBA's all-time leading scorer and has won four NBA championships from 10 NBA Finals appearances, including eight consecutive appearances between 2011 and 2018. He has won three Olympic gold medals as a member of the U.S. national team. James is widely regarded as one of the greatest basketball players of all time.",
+"title": "LeBron James",
+"url": "https://en.wikipedia.org/wiki/LeBron_James"
+},
 "legacy-media": {
 "desc": "Mass media institutions before the Digital Age",
 "extract": "Old media, also called traditional media or legacy media, are the mass media institutions that dominated prior to the internet, particularly print media, photography, film studios, music studios, advertising agencies, radio broadcasting, and television. Old media institutions were centralized and communicated with one-way technologies to a generally anonymous mass audience.",
@@ -3437,10 +3500,103 @@
 "title": "Lewis Morris Rutherfurd",
 "url": "https://en.wikipedia.org/wiki/Lewis_Morris_Rutherfurd"
 },
+"liability": {
+"missing": true
+},
+"liberal-democracy": {
+"desc": "Form of government",
+"extract": "Liberal democracy, also called Western-style democracy, is a form of government that combines the organization of a democracy with ideas of liberal political philosophy. Common elements within a liberal democracy are: a representative democracy with multiple viable political parties and universal suffrage; a separation of powers into different branches of government, including an independent judiciary; the rule of law in everyday life as part of an open society; a market-based capitalist economy with private property; and state-guaranteed protections for the human rights, civil rights, civil liberties, and political freedoms of legally equal citizens.",
+"title": "Liberal democracy",
+"url": "https://en.wikipedia.org/wiki/Liberal_democracy"
+},
+"liberalism": {
+"desc": "Philosophy of individual rights and liberty",
+"extract": "Liberalism is a political and moral philosophy based on the rights of the individual, liberty, consent of the governed, political equality, right to private property, and equality before the law. Different liberals espouse various and sometimes conflicting views depending on their understanding of these principles but generally support liberal democracy, private property, market economies, individual rights, secularism, rule of law, economic and political freedom, freedom of speech, freedom of the press, freedom of assembly, and freedom of religion. Liberalism is frequently cited as a major ideology of modern history.",
+"title": "Liberalism",
+"url": "https://en.wikipedia.org/wiki/Liberalism"
+},
+"life-expectancy": {
+"desc": "Measure of average lifespan in a given population",
+"extract": "Human life expectancy is a statistical measure of the estimate of the average remaining years of life at a given age. The most commonly used measure is life expectancy at birth. This can be defined in two ways. Cohort LEB is the mean length of life of a birth cohort and can be computed only for cohorts born so long ago that all their members have died. Period LEB is the mean length of life of a hypothetical cohort assumed to be exposed, from birth through death, to the mortality rates observed at a given year. National LEB figures reported by national agencies and international organizations for human populations are estimates of period LEB.",
+"title": "Life expectancy",
+"url": "https://en.wikipedia.org/wiki/Life_expectancy"
+},
+"light-pollution": {
+"desc": "Excess artificial light in an environment",
+"extract": "Light pollution is the alteration of the natural patterns of light and dark in ecosystems, resulting from the unnecessary and inefficient use of artificial lighting. Specific categories of light pollution include light trespass, over-illumination, glare, light clutter, and skyglow. A single offending light source often falls into more than one of these categories.",
+"title": "Light pollution",
+"url": "https://en.wikipedia.org/wiki/Light_pollution"
+},
+"linux-kernel": {
+"desc": "Free Unix-like operating system kernel",
+"extract": "The Linux kernel is a free and open-source Unix-like kernel that is used in many computer systems worldwide. The kernel was created by Linus Torvalds in 1991 and was soon adopted as the kernel for the GNU operating system (OS), which was created to be a free replacement for Unix. Since the late 1990s, it has been included in many operating system distributions, many of which are called Linux. One such Linux kernel operating system is Android, which is used in many mobile and embedded devices.",
+"title": "Linux kernel",
+"url": "https://en.wikipedia.org/wiki/Linux_kernel"
+},
+"literary-criticism": {
+"desc": "Study, evaluation, and interpretation of literature",
+"extract": "A genre of arts criticism, literary criticism or literary studies is the study, evaluation, and interpretation of literature. Modern literary criticism is often influenced by literary theory, which is the philosophical analysis of literature's goals and methods. Although the two activities are closely related, literary critics are not always, and have not always been, theorists.",
+"title": "Literary criticism",
+"url": "https://en.wikipedia.org/wiki/Literary_criticism"
+},
+"lithium-iron-phosphate-battery": {
+"desc": "Type of rechargeable battery without cobalt",
+"extract": "The lithium iron phosphate battery or LFP battery is a type of lithium-ion battery using lithium iron phosphate as the cathode material, and a graphitic carbon electrode with a metallic backing as the anode. Because of their low cost, high safety, low toxicity, long cycle life and other factors, LFP batteries are finding a number of roles in vehicle use, utility-scale stationary applications, and backup power. As of September 2022, LFP type battery market share for EVs reached 31%, and of that, 68% were from EV makers Tesla and BYD alone.",
+"title": "Lithium iron phosphate battery",
+"url": "https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery"
+},
+"lobbying": {
+"desc": "Efforts to affect public policy through direct government contact",
+"extract": "Lobbying is a form of advocacy that legally attempts to influence policy decisions made by legislators, members of regulatory agencies in the executive branch, or in some cases judges. Lobbying, the main and most well known component of government relations on the other hand, consists of \"directly advocating for or against particular legislation or regulations.\"",
+"title": "Lobbying",
+"url": "https://en.wikipedia.org/wiki/Lobbying"
+},
+"lockheed-martin-f-35-lightning-ii": {
+"desc": "American stealth multirole fighter aircraft",
+"extract": "The Lockheed Martin F-35 Lightning II is an American family of single-seat, single-engine, supersonic stealth strike fighters. A multirole combat aircraft designed for air superiority and strike missions, it also has electronic warfare and intelligence, surveillance, and reconnaissance capabilities. Lockheed Martin is the prime contractor, with partners Northrop Grumman and BAE Systems. The aircraft has three main variants: the conventional takeoff and landing F-35A, the short take-off and vertical-landing F-35B, and the catapult-assisted take-off but arrested recovery F-35C. With 883 aircraft in service as of 2025, it is the world's fourth-most-numerous military aircraft, and most-numerous ",
+"title": "Lockheed Martin F-35 Lightning II",
+"url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+},
+"long-covid": {
+"desc": "Long-term complication of COVID-19",
+"extract": "Long COVID is a group of health problems persisting or developing after a COVID\u201119 infection. Symptoms can last weeks, months, or years and are often debilitating. The World Health Organization defines long COVID as starting three months after the initial disease, but other agencies define it as starting at four weeks after the initial COVID-19.",
+"title": "Long COVID",
+"url": "https://en.wikipedia.org/wiki/Long_COVID"
+},
+"los-angeles-lakers": {
+"desc": "National Basketball Association team in Los Angeles, California",
+"extract": "The Los Angeles Lakers are an American professional basketball team based in Los Angeles. The Lakers compete in the National Basketball Association (NBA) as a member of the Pacific Division of the Western Conference. The Lakers play their home games at Crypto.com Arena, an arena they share with the Los Angeles Sparks of the Women's National Basketball Association (WNBA) and the Los Angeles Kings of the National Hockey League (NHL). The Lakers are one of the most successful teams in the history of the NBA with 17 championships, second to the Boston Celtics.",
+"title": "Los Angeles Lakers",
+"url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
+},
 "lte-telecommunication": {
 "desc": "Mobile broadband communication standard",
 "extract": "In telecommunications, Long Term Evolution (LTE) is a standard for wireless broadband communication for cellular mobile devices and data terminals. It is considered to be a \"transitional\" 4G technology, and is therefore also referred to as 3.95G as a step above 3G.",
 "title": "LTE (telecommunication)",
 "url": "https://en.wikipedia.org/wiki/LTE_(telecommunication)"
+},
+"ludwig-boltzmann": {
+"desc": "Austrian mathematician and theoretical physicist (1844\u20131906)",
+"extract": "Ludwig Eduard Boltzmann was an Austrian mathematician and theoretical physicist. His greatest achievements were the development of statistical mechanics and the statistical explanation of the second law of thermodynamics. In 1877, he provided the current definition of entropy,, where \u03a9 is the number of microstates whose energy equals the system's energy, interpreted as a measure of the statistical disorder of a system. Max Planck named the constant kB the Boltzmann constant.",
+"title": "Ludwig Boltzmann",
+"url": "https://en.wikipedia.org/wiki/Ludwig_Boltzmann"
+},
+"machine-learning": {
+"desc": "Subset of artificial intelligence",
+"extract": "Machine learning (ML) is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and becomes able to generalize to unseen data, thus able to perform tasks without explicit programming or instructions.",
+"title": "Machine learning",
+"url": "https://en.wikipedia.org/wiki/Machine_learning"
+},
+"macro-photography": {
+"desc": "Photography genre and techniques of extreme close-up pictures",
+"extract": "Macro photography, also called photomacrography or macrography, and sometimes macrophotography, is extreme close-up photography in which the subject is reproduced at greater than its actual size. Macro photographs usually feature very small subjects and living organisms like insects.",
+"title": "Macro photography",
+"url": "https://en.wikipedia.org/wiki/Macro_photography"
+},
+"mim-104-patriot": {
+"desc": "American surface-to-air missile system since 1981",
+"extract": "The MIM-104 Patriot is a mobile interceptor missile surface-to-air missile (SAM) system, the primary such system used by the United States Army and several allied states. It is manufactured by the U.S. defense contractor Raytheon and derives its name from the radar component of the weapon system. The AN/MPQ-53 at the heart of the system is known as the \"Phased Array Tracking Radar to Intercept on Target\", which is a backronym for \"Patriot\". In 1984, the Patriot system began to replace the Nike Hercules system as the U.S. Army's primary high to medium air defense (HIMAD) system and the MIM-23 Hawk system as the U.S. Army's medium tactical air defense system. In addition to defending against a",
+"title": "MIM-104 Patriot",
+"url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
 }
 }

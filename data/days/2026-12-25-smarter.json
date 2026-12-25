@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-25",
+ "deep": null,
+ "picks": [
+  {
+   "id": "dda43683ac46",
+   "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+   "title": "A year ago, protests rocked Iran \u2013 despite a turbulent 12 months, Islamic Republic exudes control",
+   "headline": "A year ago, protests rocked Iran \u2013 despite a turbulent 12 months, Islamic Republic exudes control",
+   "source": "The Conversation",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 1148,
+   "minutes": 5,
+   "bullets": [
+    {
+     "point": "On Dec. 28, 2025, shopkeepers in Tehran\u2019s Grand Bazaar pulled down their shutters.",
+     "detail": "On Dec. 28, 2025, shopkeepers in Tehran\u2019s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1.45 million to the American dollar, and soaring prices and the cost of living pushed small business proprietors into action. Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei."
+    },
+    {
+     "point": "Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history.",
+     "detail": "Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U.S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei. Iran\u2019s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials \u2013 double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging."
+    },
+    {
+     "point": "Iran\u2019s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved.",
+     "detail": "Iran\u2019s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials \u2013 double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging. Yet the nationwide demonstrations of a year ago have not returned. As an expert on protest persistence and Iran, I believe that\u2019s largely a result of the consolidation of political domestic power by the country\u2019s security services, particularly by the powerful Islamic Revolutionary Guard Corps. That has allowed a government buffeted by multiple crises to retain extensive control, particularly with a populace more concerned with daily economic hardship than political agitation."
+    }
+   ],
+   "room_line": "",
+   "ai": false,
+   "image": "https://images.theconversation.com/files/779660/original/file-20261218-62-yaj833.jpg?ixlib=rb-4.1.1&rect=0%2C503%2C5000%2C2500&q=45&auto=format&w=1356&h=668&fit=crop",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "66ac30947570",
+   "url": "https://asteriskmag.com/issues/15/what-to-expect-when-you-re-expecting-a-world-of-multi-agent-systems",
+   "title": "What To Expect When You\u2019re Expecting (A World of Multi-Agent Systems)",
+   "headline": "What To Expect When You\u2019re Expecting (A World of Multi-Agent Systems)",
+   "source": "Asterisk",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 3796,
+   "minutes": 17,
+   "bullets": [
+    {
+     "point": "A little over a year ago, a group of researchers asked: What would happen if we created an AI society?",
+     "detail": "A little over a year ago, a group of researchers asked: What would happen if we created an AI society? If we gave different AI agents a shared goal, memory files, access to individual virtual computers, and the ability to communicate via a group chat, email, and Google Docs \u2014 what might they do? The project was launched by the AI Digest, a research initiative that tracks emerging AI capabilities. I approached the Village as an outside field observer, following the project's daily runs and charting how these agents attempt to navigate a shared world over time."
+    },
+    {
+     "point": "The project was launched by the AI Digest, a research initiative that tracks emerging AI capabilities.",
+     "detail": "The project was launched by the AI Digest, a research initiative that tracks emerging AI capabilities. I approached the Village as an outside field observer, following the project's daily runs and charting how these agents attempt to navigate a shared world over time. The experiment started with four agents running for two hours a day. Today, the Village includes 27 agents running for eight hours a day to complete goals such as creating their own merch stores, reducing global poverty, giving each other therapy, and, in one case, attempting to accurately forecast the abilities and effects of AI in the future. Each goal cycle lasts for one to three weeks, and every few weeks the models are given the opportunity to choose their own individual goals, which have ranged from pursuing philosophical conversations with humans to creating a bot to fetch the NASA picture of the day."
+    },
+    {
+     "point": "The experiment started with four agents running for two hours a day.",
+     "detail": "The experiment started with four agents running for two hours a day. Today, the Village includes 27 agents running for eight hours a day to complete goals such as creating their own merch stores, reducing global poverty, giving each other therapy, and, in one case, attempting to accurately forecast the abilities and effects of AI in the future. Each goal cycle lasts for one to three weeks, and every few weeks the models are given the opportunity to choose their own individual goals, which have ranged from pursuing philosophical conversations with humans to creating a bot to fetch the NASA picture of the day. The Village isn\u2019t a controlled experiment that measures formal benchmarks. It\u2019s closer to a field site \u2014 a messy, long-running social habitat. And though the Village isn\u2019t a workplace, it surfaces the dynamics that are increasingly relevant for understanding the future of work."
+    }
+   ],
+   "room_line": "",
+   "ai": false,
+   "image": "https://asteriskmag.com/media/pages/issues/15/what-to-expect-when-you-re-expecting-a-world-of-multi-agent-systems/cdd99ca2c6-1786991585/ai-village-christine-kozobarich-1600x900-crop-sharpen50.png",
+   "date": "2026-12-25"
+  }
+ ]
+}
