@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-26",
+ "deep": {
+  "field": "Philosophy",
+  "topic": "The Veil of Ignorance",
+  "hook": "This thought experiment provides a powerful framework for designing fair social institutions by forcing us to ignore our own personal advantages and biases.",
+  "headline": "Understanding the Original Position: A Thought Experiment for a Just Society",
+  "why": "The original position serves as a foundational tool for evaluating how to structure a fair society. It influences modern political philosophy and debates regarding social safety nets, economic equality, and justice.",
+  "points": [
+   {
+    "point": "The original position is a hypothetical starting point for choosing the rules that govern a society's basic structure.",
+    "detail": "Proposed by American philosopher John Rawls in his 1971 book A Theory of Justice, this thought experiment asks what principles of justice people would select if they were designing a society from scratch. It functions similarly to the 'state of nature' used by earlier thinkers like Thomas Hobbes and John Locke. By placing representative parties in this neutral, hypothetical setting, Rawls aimed to create a fair procedure for determining how rights, liberties, and economic advantages should be distributed. The goal is to ensure that the resulting principles are chosen rationally and impartially, rather than being influenced by the specific interests or biases of any particular individual or group within an existing society."
+   },
+   {
+    "point": "The veil of ignorance strips away personal knowledge to ensure impartiality during the decision-making process.",
+    "detail": "Behind the 'veil of ignorance,' participants have no knowledge of their own ethnicity, social status, gender, or their personal definition of a meaningful life. Because they do not know their future position in society, they cannot tailor rules to favor themselves. This concept, which has roots in earlier ideas like Adam Smith's 'impartial spectator,' forces individuals to consider the welfare of all members. By removing specific personal details, the veil of ignorance creates a scenario where rational agents must agree on principles that are fair to everyone, regardless of where they might eventually end up in the social hierarchy."
+   },
+   {
+    "point": "Rawls argued that rational agents would adopt the maximin rule to protect the least well-off members of society.",
+    "detail": "The maximin rule, derived from decision and game theory, suggests that when evaluating different social structures, people should prioritize improving the situation of the least advantaged. Rawls believed that because individuals behind the veil of ignorance do not know if they will be rich or poor, they would choose a system that ensures the worst-off position is as good as possible. This approach leads to the 'difference principle,' which justifies social and economic inequalities only if they result in the greatest benefit to the least-advantaged members of society. This ensures that even those at the bottom of the social ladder have a guaranteed, adequate level of well-being."
+   },
+   {
+    "point": "Alternative theories suggest that rational agents might prioritize maximizing average well-being rather than focusing solely on the worst-off.",
+    "detail": "Some scholars, such as John Harsanyi, argue that if individuals in the original position are risk-neutral rather than risk-averse, they would choose to maximize the average or total well-being of society instead of focusing exclusively on the least advantaged. In this view, rational agents treat outcomes according to expected utility rather than fearing the worst-case scenario. Empirical research, such as a 1987 study by Frohlich, Oppenheimer, and Eavey, supports this, finding that participants in simulated original positions preferred a system that maximizes the average while maintaining a minimum floor for the worst-off, rather than Rawls's strict focus on the least advantaged alone."
+   },
+   {
+    "point": "Critics challenge the feasibility and the specific outcomes of the original position thought experiment.",
+    "detail": "Philosophers have raised several critiques regarding the original position. Michael Sandel argues that it is impossible for individuals to completely detach from their personal beliefs and convictions, which he calls the 'Me.' Robert Nozick contends that the maximin rule represents extreme risk aversion and that redistributive taxes infringe upon individual liberty. Others, like Iain King, suggest that people should adopt a 'Help Principle' rather than maximin. Additionally, Harold Anthony Lloyd suggests the veil is not merely hypothetical but a reality of human life, where our inability to know the future makes careful egoism and the creation of social safety nets a rational, altruistic necessity."
+   }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Veil_of_Ignorance.svg/1280px-Veil_of_Ignorance.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki_title": "Original position",
+  "wiki_url": "https://en.wikipedia.org/wiki/Original_position",
+  "reading": [
+   {
+    "url": "https://www.smithsonianmag.com/smart-news/chimps-seem-to-steal-less-often-from-their-friends-hinting-they-have-social-expectations-of-one-another-just-like-humans-180989947/",
+    "title": "Chimps Seem to Steal Snacks Less Often From Their Friends, Hinting They Have Social Expectations of One Another, Just Like Humans",
+    "source": "Smithsonian"
+   }
+  ]
+ },
+ "picks": [
+  {
+   "id": "c8d65e5f8a17",
+   "url": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/",
+   "title": "The cosmos are about to answer our most important question",
+   "headline": "Shifting the search for extraterrestrial life from UFO sightings to atmospheric biosignatures",
+   "source": "Big Think",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 2174,
+   "minutes": 9,
+   "bullets": [
+    {
+     "point": "Scientific efforts to answer the Fermi paradox are moving away from anecdotal UFO reports toward rigorous atmospheric analysis of distant exoplanets.",
+     "detail": "The search for extraterrestrial life has historically been hampered by the 'Fermi paradox'\u2014the contradiction between the high probability of life in a galaxy with 400 billion stars and the lack of evidence for it. While public fascination often centers on UAPs and personal testimony, the article notes that such evidence is scientifically weak; for instance, viral Navy videos of 'Tic Tac' objects were debunked as simple balloons using basic trigonometry. The scientific community is now pivoting toward 'biosignatures' and 'technosignatures.' By analyzing starlight filtering through exoplanet atmospheres during transits, researchers can detect chemical markers like dimethyl sulfide or industrial pollutants like CFCs. This shift moves the field from speculative fringe culture toward empirical data collection, with future instruments like the Habitable Worlds Observatory expected to provide definitive evidence on whether life is a common cosmic occurrence or a rare phenomenon."
+    },
+    {
+     "point": "The James Webb Space Telescope is enabling the first real-world attempts to detect life-sustaining chemistry on distant 'Hycean' worlds.",
+     "detail": "A primary focus of current research is K2-18b, a 'Hycean' world located 120 light-years away. Classified as a large planet with a hydrogen-rich atmosphere, it potentially harbors liquid water. Researchers are using the James Webb Space Telescope to scan for atmospheric 'wiggles'\u2014spectral signatures of molecules that might indicate biological activity, such as dimethyl sulfide, which is produced by algae on Earth. While these findings remain preliminary and require follow-up, they represent a significant technological leap. Unlike previous decades where SETI programs were often defunded due to political skepticism regarding 'little green men,' NASA has begun funding research into atmospheric technosignatures. This approach treats the search for intelligence as a search for industrial byproducts, such as greenhouse gases intentionally released to warm a planet, providing a concrete, measurable target for modern astronomical instrumentation."
+    },
+    {
+     "point": "The Drake equation and the 'rare orchid' analogy highlight the immense temporal and spatial challenges of detecting other civilizations.",
+     "detail": "The Drake equation remains a foundational tool for estimating the prevalence of life, yet it is limited by the vast unknowns of galactic history. Astronomer Frank Drake famously compared civilizations to rare orchids that bloom briefly before vanishing, suggesting that the primary barrier to contact may be time rather than distance. Because the Milky Way has existed for 10 billion years, civilizations may rise and fall without ever overlapping in time, leaving behind only 'wreckage, ashes, and fossils.' This perspective frames the search not as a quick discovery, but as a multi-generational project. Scientists are driven by the existential hope that finding evidence of even a simple microbe\u2014or a distant technosignature\u2014would prove that a long-term future for civilization is possible, fundamentally altering humanity's understanding of its place in the universe and providing a counter-narrative to fears of self-inflicted extinction."
+    }
+   ],
+   "room_line": "We are finally moving past the era of fuzzy UFO videos and into an age of atmospheric spectroscopy, where we might actually detect industrial pollutants on exoplanets within our lifetime.",
+   "ai": true,
+   "image": "https://bigthink.com/wp-content/uploads/2026/12/A1-Web-WIL01.jpg?resize=1200,630",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "1c24648c6eb6",
+   "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+   "title": "Striving blind and raw",
+   "headline": "Arthur Schopenhauer\u2019s metaphysical system: understanding the world as will and representation",
+   "source": "Aeon",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 3832,
+   "minutes": 17,
+   "bullets": [
+    {
+     "point": "Schopenhauer argues that the world consists of two aspects: 'representation,' how things appear to us, and 'will,' the underlying essence of all existence.",
+     "detail": "Drawing on Kant\u2019s transcendental idealism, Schopenhauer posits that we cannot know things in themselves through external observation, as we only perceive representations. He suggests a 'secret passageway' to reality exists within ourselves. By examining our own bodies, we experience both representation and an inner essence he terms 'will.' He then extends this concept to all objects, suggesting that the inner essence of everything\u2014from insensate matter to humans\u2014is a form of 'will.' In this framework, human life is characterized by a relentless, blind striving to exist. Because our advanced cognitive faculties make us acutely aware of this cycle, Schopenhauer concludes that human existence inevitably oscillates between the pain of unfulfilled desire and the emptiness of boredom, famously summarizing this condition as 'Das Leben ist Leiden' (life is suffering)."
+    },
+    {
+     "point": "The World as Will and Representation was a commercial failure for decades before eventually achieving significant intellectual influence and widespread readership.",
+     "detail": "Published in 1818 with a modest print run of 800 copies, the work languished for years. A decade later, the publisher Brockhaus noted that many copies had been pulped due to insignificant sales. It took 26 years for a second edition to appear, which also performed poorly. Schopenhauer\u2019s fortunes only shifted after the 1851 publication of 'Parerga and Paralipomena' sparked a critical reappraisal. By the time of the third edition in 1859, the print run increased to 2,250 copies. The book\u2019s cultural impact grew substantially thereafter; by 1938, the publisher Reclam estimated that between 750,000 and 800,000 copies of his works had been sold, with the first volume of his magnum opus accounting for 125,000 of those sales, cementing his legacy long after his death."
+    },
+    {
+     "point": "Schopenhauer proposes that aesthetic and moral experiences offer a temporary escape from the relentless, suffering-inducing cycle of the 'will.'",
+     "detail": "The latter half of Schopenhauer\u2019s work explores how humans might mitigate the suffering caused by the 'will.' He identifies aesthetic experience as a primary 'escape hatch.' Ordinarily, humans perceive objects through the lens of utility or desire, which keeps us tethered to the 'will.' However, when engaging with natural or artistic beauty, the perceiver enters a state of 'will-less' perception. In this mode, the subject views the object without purpose or intent, becoming an 'untarnished mirror' of the world. This shift allows for a temporary suspension of the ego and the constant, painful striving that defines the human condition. By moving from subjective, goal-oriented perception to objective contemplation, individuals can momentarily transcend the restless demands of their own inner essence, providing a rare reprieve from the inherent misery of existence."
+    }
+   ],
+   "room_line": "Schopenhauer\u2019s 'will' is a fascinating precursor to modern psychological frameworks, framing human existence as a constant, biological drive that we can only momentarily transcend through aesthetic detachment.",
+   "ai": true,
+   "image": "https://images.aeonmedia.co/images/f49d55d6-2c70-4c36-a3b4-ae4115c075a3/sz-essay-gettyimages-120384594.jpg?width=1200&quality=75&format=jpeg",
+   "date": "2026-12-26"
+  }
+ ]
+}

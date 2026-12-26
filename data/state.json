@@ -1,26 +1,5 @@
 {
  "seen": {
-  "https://statnews.com/2026/11/25/us-china-biotech-race-policy-data": "2026-11-25",
-  "https://statnews.com/2026/11/25/foreign-students-us-biomedical-science-enrollment-drop-trump": "2026-11-25",
-  "https://foreignaffairs.com/united-states/democracy-global-anti-authoritarian-wave-illusion": "2026-11-25",
-  "https://propublica.org/article/donald-trump-jr-hadrian-pentagon-loan": "2026-11-25",
-  "https://axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will": "2026-11-25",
-  "https://iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools": "2026-11-25",
-  "https://s.conao3.com/blog/2026/e4f733": "2026-11-25",
-  "https://axios.com/2026/11/25/kushner-presses-netanyahu-gaza-peace-plan": "2026-11-25",
-  "https://newyorker.com/culture/q-and-a/are-we-really-witnessing-a-cyber-apocalypse": "2026-11-25",
-  "https://theatlantic.com/books/2026/11/hannah-arendt-friendship-model-politics/689579": "2026-11-25",
-  "https://nytimes.com/2026/11/25/us/iowa-army-ammunition-blast.html": "2026-11-25",
-  "https://nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html": "2026-11-25",
-  "https://nytimes.com/2026/11/25/world/africa/acdc-kaseya-staff-ebola.html": "2026-11-25",
-  "https://nytimes.com/2026/11/25/business/corporate-america-democrats.html": "2026-11-25",
-  "https://nytimes.com/2026/11/25/opinion/measles-vaccine-outbreak-cases-us.html": "2026-11-25",
-  "https://nature.com/articles/d41586-026-03853-y": "2026-11-25",
-  "https://statnews.com/pharmalot/2026/11/25/biontech-founders-oncology-startup-gsk-egpa-drug-exdensur": "2026-11-25",
-  "https://science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get": "2026-11-25",
-  "https://newyorker.com/culture/screening-room/a-ukrainian-soldier-processes-the-trauma-of-war-in-rotation": "2026-11-25",
-  "https://ourworldindata.org/2026-lpi-update": "2026-11-25",
-  "https://scientificamerican.com/article/what-the-riemann-hypothesis-proof-really-means-about-ai-and-the-future": "2026-11-25",
   "https://statnews.com/2026/11/25/medicare-physician-fee-schedule-change-worry-some-specialists": "2026-11-26",
   "https://fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance": "2026-11-26",
   "https://propublica.org/article/ectopic-pregnancy-data-analysis": "2026-11-26",
@@ -632,7 +611,25 @@
   "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots": "2026-12-25",
   "https://science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back": "2026-12-25",
   "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067": "2026-12-25",
-  "https://asteriskmag.com/issues/15/what-to-expect-when-you-re-expecting-a-world-of-multi-agent-systems": "2026-12-25"
+  "https://asteriskmag.com/issues/15/what-to-expect-when-you-re-expecting-a-world-of-multi-agent-systems": "2026-12-25",
+  "https://noahpinion.blog/p/export-controls-can-help-prevent": "2026-12-26",
+  "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1": "2026-12-26",
+  "https://bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss": "2026-12-26",
+  "https://theatlantic.com/politics/2026/12/joe-biden-legacy/689944": "2026-12-26",
+  "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2": "2026-12-26",
+  "https://axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking": "2026-12-26",
+  "https://theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840": "2026-12-26",
+  "https://theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965": "2026-12-26",
+  "https://outsideonline.com/outdoor-adventure/hiking-and-backpacking/jane-maus-longs-peak": "2026-12-26",
+  "https://outsideonline.com/adventure-travel/advice/most-travel-inspiring-movies-of-2026": "2026-12-26",
+  "https://nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html": "2026-12-26",
+  "https://nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html": "2026-12-26",
+  "https://nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html": "2026-12-26",
+  "https://nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html": "2026-12-26",
+  "https://nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html": "2026-12-26",
+  "https://theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748": "2026-12-26",
+  "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations": "2026-12-26",
+  "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation": "2026-12-26"
  },
  "saved": [],
  "smarter_topics": [
@@ -669,6 +666,7 @@
   "The Lucas Critique",
   "Cognitive Dissonance",
   "The Renormalization Group",
-  "The Byzantine Generals Problem"
+  "The Byzantine Generals Problem",
+  "The Veil of Ignorance"
  ]
 }

@@ -1,7 +1,7 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "llm": false,
- "candidates": 178,
+ "candidates": 141,
  "picked": 10,
  "feeds": {
   "https://www.technologyreview.com/feed/": "ok (10)",
@@ -34,18 +34,18 @@
   "https://www.fiercebiotech.com/rss/xml": "error: HTTPError: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
   "https://endpts.com/feed/": "ok (24)",
   "https://www.biopharmadive.com/feeds/news/": "ok (10)",
-  "https://www.bing.com/news/search?q=San+Diego+biotech&format=rss": "ok (10)",
+  "https://www.bing.com/news/search?q=San+Diego+biotech&format=rss": "ok (11)",
   "https://speakingofresearch.com/feed/": "ok (10)",
-  "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (8)",
+  "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (12)",
   "https://www.bing.com/news/search?q=new+approach+methodologies+animal+testing&format=rss": "ok (8)",
-  "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (10)",
-  "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (8)",
+  "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (6)",
   "http://www.aaronsw.com/2002/feeds/pgessays.rss": "ok (40)",
   "https://www.lennysnewsletter.com/feed": "ok (20)",
-  "https://www.bing.com/news/search?q=solo+consulting+business&format=rss": "ok (2)",
+  "https://www.bing.com/news/search?q=solo+consulting+business&format=rss": "ok (4)",
   "https://lethain.com/feeds.xml": "ok (11)",
   "https://charity.wtf/feed/": "ok (20)",
-  "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (8)",
+  "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (7)",
   "https://www.outsideonline.com/feed/": "ok (10)",
   "https://www.adventure-journal.com/feed/": "ok (10)",
   "https://www.backpacker.com/feed/": "ok (10)",
@@ -61,18 +61,18 @@
   "https://nautil.us/feed/": "ok (10)",
   "https://www.themarginalian.org/feed/": "ok (20)",
   "https://www.newyorker.com/feed/everything": "ok (40)",
-  "https://www.smithsonianmag.com/rss/history/": "ok (21)",
+  "https://www.smithsonianmag.com/rss/history/": "ok (20)",
   "https://daily.jstor.org/feed/": "ok (10)",
   "https://publicdomainreview.org/rss.xml": "ok (40)",
-  "https://www.bing.com/news/search?q=historians+discover&format=rss": "ok (3)",
-  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (12)",
-  "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (3)",
+  "https://www.bing.com/news/search?q=historians+discover&format=rss": "ok (4)",
+  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (5)",
+  "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (0)",
   "https://magazine.atavist.com/feed": "ok (10)",
   "https://crimereads.com/feed/": "ok (10)",
   "https://www.bing.com/news/search?q=cold+case+solved&format=rss": "ok (10)",
-  "https://www.bing.com/news/search?q=true+crime+longread&format=rss": "ok (4)",
+  "https://www.bing.com/news/search?q=true+crime+longread&format=rss": "ok (3)",
   "https://www.bing.com/news/search?q=infamous+heist&format=rss": "ok (5)",
-  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (12)",
   "https://parentdata.org/feed/": "ok (16)",
   "https://www.afterbabel.com/feed": "ok (20)",
   "https://www.theatlantic.com/feed/channel/family/": "ok (25)",
@@ -90,45 +90,33 @@
    "fetched": 2,
    "full_text": 0
   },
-  "Ars Technica": {
-   "fetched": 1,
-   "full_text": 0
-  },
   "Axios": {
    "fetched": 3,
    "full_text": 1
   },
   "BBC News": {
-   "fetched": 8,
-   "full_text": 4
-  },
-  "Backpacker": {
-   "fetched": 2,
-   "full_text": 2
+   "fetched": 11,
+   "full_text": 3
   },
   "Blog \u2013 Hackaday": {
    "fetched": 7,
    "full_text": 0
   },
-  "Endpoints News": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "Foreign Affairs": {
+  "Longreads": {
    "fetched": 2,
-   "full_text": 2
-  },
-  "JSTOR Daily": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "MIT Technology Review": {
-   "fetched": 1,
    "full_text": 0
   },
   "NPR Topics: News": {
    "fetched": 6,
    "full_text": 3
+  },
+  "Nautilus": {
+   "fetched": 3,
+   "full_text": 0
+  },
+  "Noahpinion": {
+   "fetched": 1,
+   "full_text": 1
   },
   "Outside Online": {
    "fetched": 5,
@@ -139,88 +127,80 @@
    "full_text": 0
   },
   "PetaPixel": {
-   "fetched": 9,
-   "full_text": 4
-  },
-  "ProPublica": {
-   "fetched": 2,
-   "full_text": 1
-  },
-  "STAT": {
    "fetched": 3,
    "full_text": 1
   },
-  "Science": {
-   "fetched": 2,
-   "full_text": 0
-  },
   "Techmeme": {
-   "fetched": 2,
+   "fetched": 4,
    "full_text": 0
   },
   "The Atlantic": {
-   "fetched": 12,
-   "full_text": 10
-  },
-  "The New Yorker": {
-   "fetched": 8,
+   "fetched": 7,
    "full_text": 5
   },
-  "arstechnica.com": {
+  "The New Yorker": {
+   "fetched": 5,
+   "full_text": 4
+  },
+  "austinhenley.com": {
+   "fetched": 1,
+   "full_text": 1
+  },
+  "discourse.nixos.org": {
    "fetched": 1,
    "full_text": 0
   },
-  "astralcodexten.com": {
+  "docs.inference.coop": {
+   "fetched": 1,
+   "full_text": 0
+  },
+  "freenet.org": {
+   "fetched": 1,
+   "full_text": 0
+  },
+  "github.com": {
+   "fetched": 2,
+   "full_text": 1
+  },
+  "grugbrain.dev": {
    "fetched": 1,
    "full_text": 1
   },
-  "calif.io": {
+  "highcaffeinecontent.com": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   },
   "inc.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "jeffgeerling.com": {
+  "johncarlosbaez.wordpress.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "mackgrenfell.com": {
+  "lesswrong.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "nithinbekal.com": {
+  "mpov.timmorgan.org": {
    "fetched": 1,
    "full_text": 1
   },
-  "nsarchive.gwu.edu": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "openwall.com": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "reuters.com": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "simedw.com": {
+  "thelibre.news": {
    "fetched": 1,
    "full_text": 1
   },
   "timesofindia.indiatimes.com": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   },
   "twitter.com": {
    "fetched": 1,
    "full_text": 0
   },
-  "vectorwire.ai": {
+  "washingtonpost.com": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   }
  }
 }

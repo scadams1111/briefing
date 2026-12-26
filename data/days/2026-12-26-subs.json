@@ -1,0 +1,80 @@
+[
+ {
+  "id": "664134039a04",
+  "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+  "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+  "headline": "U.S. Chip Export Restrictions May Delay China\u2019s Artificial Intelligence Development",
+  "takeaway": "New U.S. chip crackdowns aim to slow China's AI progress, highlighting the critical role of semiconductor supply chains in the ongoing global technological and geopolitical competition.",
+  "source": "The New York Times",
+  "topic_name": "U.S.",
+  "date": "2026-12-26",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "c121129b1ee8",
+  "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+  "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+  "headline": "Republican Economic Strategy Shifts as JD Vance Promotes Populist Policies",
+  "takeaway": "JD Vance\u2019s push for populist economic policies signals a potential ideological divide within the GOP, challenging traditional free-market orthodoxy and shaping the future of American economic policy.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-26",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 6.0
+ },
+ {
+  "id": "cc517d53e7d4",
+  "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+  "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+  "headline": "Qatar Increases Liquefied Natural Gas Imports From the United States",
+  "takeaway": "Despite holding vast domestic gas reserves, Qatar is purchasing U.S. liquefied natural gas for resale, reflecting complex shifts in global energy trade and strategic market positioning.",
+  "source": "The New York Times",
+  "topic_name": "Business",
+  "date": "2026-12-26",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 6.0
+ },
+ {
+  "id": "507bd2c50d29",
+  "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+  "title": "In Today\u2019s Wars, Prohibition on Striking Civilians Targets is Eroding",
+  "headline": "International Norms Against Targeting Civilian Infrastructure Are Weakening in Modern Warfare",
+  "takeaway": "The increasing frequency of strikes on civilian infrastructure, such as bridges, indicates an erosion of international prohibitions, raising significant concerns regarding the future of global conflict ethics.",
+  "source": "The New York Times",
+  "topic_name": "World",
+  "date": "2026-12-26",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 6.0
+ },
+ {
+  "id": "c7865b21f1bf",
+  "url": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
+  "title": "For the Israeli Left, Netanyahu\u2019s Ouster Means a Reckoning Can Begin",
+  "headline": "Israeli Left Views Netanyahu\u2019s Potential Ouster as Start of National Reckoning",
+  "takeaway": "For the Israeli left, removing Benjamin Netanyahu from power is seen as the necessary first step toward addressing deep-seated political divisions and initiating a national reckoning.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-26",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 5.0
+ },
+ {
+  "id": "e1fca68f800e",
+  "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
+  "title": "A Starburst Galaxy",
+  "headline": "Webb Telescope Captures New Near-Infrared Imagery of the Cigar Galaxy",
+  "takeaway": "The James Webb Space Telescope reveals extreme star formation and material ejection in Messier 82, offering new insights into the long-term evolution of starburst galaxies.",
+  "source": "The Atlantic",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-12-26",
+  "subscriber": true,
+  "section": "premium",
+  "score": 6.0
+ }
+]

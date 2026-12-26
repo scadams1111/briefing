@@ -152,6 +152,18 @@
 "title": "Alex Jones",
 "url": "https://en.wikipedia.org/wiki/Alex_Jones"
 },
+"alexander-grothendieck": {
+"desc": "French mathematician (1928\u20132014)",
+"extract": "Alexander Grothendieck, later Alexandre Grothendieck in French, was a German-born French mathematician who became the leading figure in the creation of modern algebraic geometry. His research extended the scope of the field and added elements of commutative algebra, homological algebra, sheaf theory, and category theory to its foundations, while his so-called \"relative\" perspective led to revolutionary advances in many areas of pure mathematics. He is considered by many to be the greatest mathematician of the twentieth century.",
+"title": "Alexander Grothendieck",
+"url": "https://en.wikipedia.org/wiki/Alexander_Grothendieck"
+},
+"alexander-stubb": {
+"desc": "President of Finland since 2024",
+"extract": "Cai-G\u00f6ran Alexander Stubb is a Finnish politician serving as the president of Finland since 2024. A member of the National Coalition Party, he previously served as prime minister of Finland from 2014 to 2015 and has held several senior ministerial posts since 2008.",
+"title": "Alexander Stubb",
+"url": "https://en.wikipedia.org/wiki/Alexander_Stubb"
+},
 "alexandria-ocasio-cortez": {
 "desc": "American politician and activist (born 1989)",
 "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
@@ -208,6 +220,12 @@
 "extract": "Alzheimer's disease (AD) is a neurodegenerative disease and is the most common cause of dementia, accounting for around 60\u201370% of cases. The most common early symptom is difficulty in remembering recent events. As the disease advances, symptoms can include problems with language, disorientation, mood swings, loss of motivation, self-neglect, and behavioral issues. As a person's condition declines, they often withdraw from family and society. Gradually, bodily functions are lost, ultimately leading to death. The median life expectancy following diagnosis of dementia is three to twelve years. Co-occurring movement disorder, also known as extrapyramidal signs, multiplies risk of death by 1.6.",
 "title": "Alzheimer's disease",
 "url": "https://en.wikipedia.org/wiki/Alzheimer's_disease"
+},
+"america-first-committee": {
+"desc": "American isolationist group prior to World War II",
+"extract": "The America First Committee (AFC) was an American isolationist pressure group against the United States' entry into World War II. Launched in September 1940, it surpassed 800,000 members in 450 chapters at its peak. The AFC principally supported isolationism for its own sake, and its varied coalition included Republicans, Democrats, Progressives, farmers, industrialists, communists, anti-communists, students, and journalists \u2013 however, it was controversial for the antisemitic and pro-fascist views of some of its most prominent speakers, leaders, and members.",
+"title": "America First Committee",
+"url": "https://en.wikipedia.org/wiki/America_First_Committee"
 },
 "american-cancer-society": {
 "desc": "Nonprofit organization",
@@ -710,6 +728,12 @@
 "title": "Birch and Swinnerton-Dyer conjecture",
 "url": "https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
 },
+"birth-rate": {
+"desc": "Total number of live births per 1,000 divided by time period",
+"extract": "Birth rate, also known as natality and crude birth rate, is the total number of live human births per 1,000 population for a given period divided by the length of the period in years. The number of live births is normally taken from a universal registration system for births, or population counts from a census. The birth rate is used to calculate population growth. The estimated average population may be taken as the mid-year population.",
+"title": "Birth rate",
+"url": "https://en.wikipedia.org/wiki/Birth_rate"
+},
 "bitcoin": {
 "desc": "Decentralized digital cryptocurrency",
 "extract": "Bitcoin is the first decentralized cryptocurrency. Based on a free-market ideology, bitcoin was invented in 2008 when an unknown person published a white paper under the pseudonym of Satoshi Nakamoto. Use of bitcoin as a currency began in 2009, with the release of its open-source implementation. From 2021 to 2025, El Salvador adopted it as legal tender currency before revoking it. As bitcoin is pseudonymous, its use by criminals has attracted the attention of regulators, leading to its ban by several countries.",
@@ -739,6 +763,12 @@
 "extract": "Blue Cross Blue Shield Association, also known as BCBS, BCBSA, or The Blues, is a United States\u2013based federation with 33 independent and locally operated BCBSA companies that provide health insurance to more than 115 million people in the U.S. as of 2022.",
 "title": "Blue Cross Blue Shield Association",
 "url": "https://en.wikipedia.org/wiki/Blue_Cross_Blue_Shield_Association"
+},
+"blue-mountains-new-south-wales": {
+"desc": "Mountain range in Australia",
+"extract": "The Blue Mountains are a mountainous region and a mountain range located in New South Wales, Australia. The region is considered to be part of the western outskirts of the Greater Sydney area. The region borders on Sydney's main metropolitan area, its foothills starting about 50 kilometres (31\u00a0mi) west of centre of the state capital, close to Penrith. The public's understanding of the extent of the Blue Mountains is varied, as it forms only part of an extensive mountainous area associated with the Great Dividing Range. As defined in 1970, the Blue Mountains region is bounded by the Nepean and Hawkesbury rivers in the east, the Coxs River and Lake Burragorang to the west and south, and the Wo",
+"title": "Blue Mountains (New South Wales)",
+"url": "https://en.wikipedia.org/wiki/Blue_Mountains_(New_South_Wales)"
 },
 "board-of-governors-of-the-federal-reserve-system": {
 "desc": "Governing body of the U.S. Federal Reserve System",
@@ -932,6 +962,12 @@
 "title": "CDK inhibitor",
 "url": "https://en.wikipedia.org/wiki/CDK_inhibitor"
 },
+"ceasefire": {
+"desc": "Temporary agreement to stop a war",
+"extract": "A ceasefire, also spelled cease-fire, is a stoppage of a war in which each side agrees with the other to suspend aggressive actions, often due to mediation by a third party. Ceasefires may be between state actors or involve non-state actors. Unlike declarations of a cessation of hostilities or a truce, a cease-fire is generally meant to be binding. Like a cessation of hostilities or truce, it is only temporary in nature but is generally expected to last for a longer period of time. Unlike a truce, a humanitarian pause, or a cessation of hostilities, the declaration of a cease-fire often applies to the entire geographical area of a conflict, according to the United Nations.",
+"title": "Ceasefire",
+"url": "https://en.wikipedia.org/wiki/Ceasefire"
+},
 "cell-therapy": {
 "desc": "Therapy in which cellular material is injected into a patient",
 "extract": "Cell therapy is a therapy in which viable cells are injected, grafted or implanted into a patient in order to effectuate a medicinal effect, for example, by transplanting T-cells capable of fighting cancer cells via cell-mediated immunity in the course of immunotherapy, or grafting stem cells to regenerate diseased tissues.",
@@ -980,6 +1016,12 @@
 "charlie-warzel": {
 "missing": true
 },
+"charlize-theron": {
+"desc": "South African-American actress (born 1975)",
+"extract": "Charlize Theron is a South African and American actress and producer. One of the world's highest-paid actresses, her accolades include an Academy Award and a Golden Globe Award, in addition to nominations for three BAFTAs and two Emmy Awards. Time named her one of the 100 most influential people in the world in 2016.",
+"title": "Charlize Theron",
+"url": "https://en.wikipedia.org/wiki/Charlize_Theron"
+},
 "child-development": {
 "desc": "Stages in the development of children",
 "extract": "Child development involves the biological, psychological and emotional changes that occur in human beings between birth and the conclusion of adolescence. It is\u2014particularly from birth to five years\u2014 a foundation for a prosperous and sustainable society.",
@@ -997,6 +1039,24 @@
 "extract": "The relationship between the People's Republic of China (PRC) and the United States (US) has been complex and at times tense since the establishment of the PRC on 1 October 1949 and the subsequent retreat of the government of the Republic of China to Taiwan. After the normalization of relations in the 1970s, the US\u2013China relationship has been marked by persistent disputes including China's economic policies, the political status of Taiwan and territorial disputes in the South China Sea. Despite these tensions, the two nations have significant economic ties and are deeply interconnected, while also engaging in strategic competition on the global stage. As of 2026, the US and China are the wor",
 "title": "China\u2013United States relations",
 "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations"
+},
+"chips-and-science-act": {
+"desc": "United States legislation promoting the semiconductor industry and public basic research",
+"extract": "The CHIPS and Science Act is a U.S. federal statute enacted by the 117th United States Congress and signed into law by President Joe Biden on August 9, 2022. The act authorizes roughly $280 billion in new funding to boost domestic research and manufacturing of semiconductors in the United States, for which it appropriates $52.7 billion. \nThe act includes $39\u00a0billion in subsidies for chip manufacturing on U.S. soil along with 25% investment tax credits for costs of manufacturing equipment, and $13\u00a0billion for semiconductor research and workforce training, with the dual aim of strengthening American supply chain resilience and countering China. It also invests $174 billion in the overall ecosy",
+"title": "CHIPS and Science Act",
+"url": "https://en.wikipedia.org/wiki/CHIPS_and_Science_Act"
+},
+"christmas": {
+"desc": "Christian holiday usually on December 25",
+"extract": "Christmas is a religious and cultural celebration commemorating the birth of Jesus Christ, observed primarily on December 25 among billions of people around the world. A liturgical feast central to Christianity, Christmas preparation begins on the First Sunday of Advent. Advent is followed by Christmastide, which historically in the West lasts twelve days and culminates on Twelfth Night. Christmas Day is a public holiday in many countries and is observed by a majority of Christians; it is also celebrated culturally by many non-Christians and forms an integral part of the annual festive holiday season.",
+"title": "Christmas",
+"url": "https://en.wikipedia.org/wiki/Christmas"
+},
+"christopher-nolan": {
+"desc": "British and American filmmaker (born 1970)",
+"extract": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century. His films have earned over $8\u00a0billion worldwide, making him the third-highest-grossing film director of all time. Nolan's accolades include two Academy Awards, a Golden Globe Award, and two British Academy Film Awards. He was also appointed a Commander of the British Empire (CBE) in 2019 and was knighted in 2024 for his contributions to film.",
+"title": "Christopher Nolan",
+"url": "https://en.wikipedia.org/wiki/Christopher_Nolan"
 },
 "cinematography": {
 "desc": "Art of motion picture photography",
