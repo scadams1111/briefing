@@ -1,26 +1,5 @@
 {
  "seen": {
-  "https://statnews.com/2026/11/25/medicare-physician-fee-schedule-change-worry-some-specialists": "2026-11-26",
-  "https://fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance": "2026-11-26",
-  "https://propublica.org/article/ectopic-pregnancy-data-analysis": "2026-11-26",
-  "https://foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman": "2026-11-26",
-  "https://fiercebiotech.com/research/iambic-ceo-says-they-have-holy-grail-cdk-inhibitors-cancer-therapies": "2026-11-26",
-  "https://axios.com/2026/11/26/medicare-for-all-pros-and-cons": "2026-11-26",
-  "https://quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125": "2026-11-26",
-  "https://axios.com/2026/11/25/incomes-layoffs-rates-pce-ai": "2026-11-26",
-  "https://theatlantic.com/podcasts/2026/11/measles-maha-and-future-disease-america/689567": "2026-11-26",
-  "https://theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556": "2026-11-26",
-  "https://nytimes.com/2026/11/26/business/huawei-trump-china-ai.html": "2026-11-26",
-  "https://nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html": "2026-11-26",
-  "https://nytimes.com/video/opinion/100000011299692/the-digital-deficit-has-come-due.html": "2026-11-26",
-  "https://nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html": "2026-11-26",
-  "https://nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html": "2026-11-26",
-  "https://statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer": "2026-11-26",
-  "https://nature.com/articles/d41586-026-03828-z": "2026-11-26",
-  "https://newyorker.com/podcast/political-scene/aaron-sorkin-on-hollywoods-vision-of-american-politics": "2026-11-26",
-  "https://science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet": "2026-11-26",
-  "https://asteriskmag.com/issues/15/what-will-happen-to-indian-it": "2026-11-26",
-  "https://scientificamerican.com/article/weve-been-wrong-about-how-language-is-produced-in-the-brain-for-150-years": "2026-11-26",
   "https://foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer": "2026-11-27",
   "https://statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs": "2026-11-27",
   "https://statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance": "2026-11-27",
@@ -629,7 +608,26 @@
   "https://nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html": "2026-12-26",
   "https://theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748": "2026-12-26",
   "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations": "2026-12-26",
-  "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation": "2026-12-26"
+  "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation": "2026-12-26",
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27",
+  "https://axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt": "2026-12-27",
+  "https://bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss": "2026-12-27",
+  "https://newyorker.com/j-d-vance-is-in-a-political-bind-of-his-own-making": "2026-12-27",
+  "https://outsideonline.com/adventure-travel/essays/volcano-hekla-iceland-grief-essay": "2026-12-27",
+  "https://newyorker.com/magazine/2027/01/04/the-calcutta-affair-fiction-taymour-soomro": "2026-12-27",
+  "https://outsideonline.com/outdoor-adventure/exploration-survival/run-antarctica": "2026-12-27",
+  "https://npr.org/2026/12/26/nx-s1-6043046-e1/new-documentary-examines-meaning-of-friendship-and-justice-after-wrongful-conviction": "2026-12-27",
+  "https://petapixel.com/2026/12/26/asus-proart-px13-gopro-edition-review-you-dont-need-a-gopro-to-want-this-2-in-1-laptop": "2026-12-27",
+  "https://nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html": "2026-12-27",
+  "https://nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html": "2026-12-27",
+  "https://nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html": "2026-12-27",
+  "https://nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html": "2026-12-27",
+  "https://nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html": "2026-12-27",
+  "https://theatlantic.com/national/2026/12/year-in-review-washington-week/689979": "2026-12-27",
+  "https://newyorker.com/podcast/the-writers-voice/taymour-soomro-reads-the-calcutta-affair": "2026-12-27",
+  "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse": "2026-12-27",
+  "https://smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062": "2026-12-27"
  },
  "saved": [],
  "smarter_topics": [
@@ -667,6 +665,7 @@
   "Cognitive Dissonance",
   "The Renormalization Group",
   "The Byzantine Generals Problem",
-  "The Veil of Ignorance"
+  "The Veil of Ignorance",
+  "Milankovitch Cycles"
  ]
 }

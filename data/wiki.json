@@ -308,6 +308,12 @@
 "title": "Antalya",
 "url": "https://en.wikipedia.org/wiki/Antalya"
 },
+"antarctica": {
+"desc": "Earth's southernmost continent",
+"extract": "Antarctica is Earth's southernmost and least-populated continent. Situated almost entirely south of the Antarctic Circle and surrounded by the Southern Ocean, it contains the geographic South Pole. Antarctica is the fifth-largest continent, being about 40% larger than Europe, and has an area of 14,200,000\u00a0km2 (5,500,000\u00a0sq\u00a0mi). Most of Antarctica is covered by the Antarctic ice sheet, with an average thickness of 1.9\u00a0km (1.2\u00a0mi).",
+"title": "Antarctica",
+"url": "https://en.wikipedia.org/wiki/Antarctica"
+},
 "anthropic": {
 "desc": "American artificial intelligence company",
 "extract": "Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised, valuing it around $1.5 trillion, the world's most valuable AI pure play.",
@@ -346,6 +352,12 @@
 "extract": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, known for consumer electronics, software, and online services. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak, and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. Its current name was adopted in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies.",
 "title": "Apple Inc.",
 "url": "https://en.wikipedia.org/wiki/Apple_Inc."
+},
+"apple-podcasts": {
+"desc": "Podcast app developed by Apple",
+"extract": "Apple Podcasts is an audio streaming service and media player application developed by Apple for playing podcasts. Apple began supporting podcasts with iTunes 4.9 released in June 2005 and launched its first standalone mobile app in 2012. The app was later pre-installed with iOS beginning October 2014. The Apple Podcasts directory features more than two million shows. Apple Podcasts is available on iOS, iPadOS, macOS, watchOS, tvOS, CarPlay, visionOS, Microsoft Windows operating systems, web browsers, and on Amazon Alexa devices.",
+"title": "Apple Podcasts",
+"url": "https://en.wikipedia.org/wiki/Apple_Podcasts"
 },
 "apple-silicon": {
 "desc": "System-on-chip processors designed by Apple Inc.",
@@ -488,6 +500,12 @@
 "title": "Astrophotography",
 "url": "https://en.wikipedia.org/wiki/Astrophotography"
 },
+"asus": {
+"desc": "Taiwanese computer and electronics company",
+"extract": "Asustek Computer Inc., doing business as Asus, is a Taiwanese multinational computer, phone hardware and electronics manufacturer headquartered in Beitou District, Taipei, Taiwan. Its products include desktop computers, laptops, netbooks, mobile phones, networking equipment, monitors, Wi-Fi routers, projectors, motherboards, graphics cards, optical storage, multimedia products, peripherals, wearables, servers, workstations and tablet PCs. The company is also an original equipment manufacturer (OEM).",
+"title": "Asus",
+"url": "https://en.wikipedia.org/wiki/Asus"
+},
 "asylum-in-the-united-states": {
 "desc": "",
 "extract": "A specified number of legally defined refugees who are granted refugee status outside the United States are annually admitted under 8\u00a0U.S.C.\u00a0\u00a7\u00a01157 for firm resettlement. Other people enter the United States with or without inspection, and apply for asylum under section 1158.",
@@ -593,6 +611,12 @@
 "title": "Lethal autonomous weapon",
 "url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 },
+"axios-website": {
+"desc": "American news website",
+"extract": "Axios is an American news website based in Arlington, Virginia. It was founded in 2016 and launched the following year by former Politico journalists Jim VandeHei, Mike Allen, and Roy Schwartz. The site's name is based on the Ancient Greek \u1f04\u03be\u03b9\u03bf\u03c2.",
+"title": "Axios (website)",
+"url": "https://en.wikipedia.org/wiki/Axios_(website)"
+},
 "axis-of-resistance": {
 "desc": "Iran-led military coalition in West Asia",
 "extract": "The Axis of Resistance or Resistance Front is an informal Iran-led military coalition that operates across West Asia. It currently unites a variety of armed groups allied with Iran and committed primarily to countering the influence of Iran's rivals in the region: the United States, Israel, Saudi Arabia, and the United Arab Emirates. It was formerly supported by Syria, which hosted both Iranian troops and allied non-Iranian fighters until the fall of the Assad regime in 2024.",
@@ -604,6 +628,12 @@
 "extract": "A ballistic missile is a type of missile that follows a ballistic trajectory and is powered only during a relatively brief initial period\u2014most of the flight is unpowered. Short-range ballistic missiles (SRBM) typically stay within the Earth's atmosphere, while most larger missiles travel outside the atmosphere. The type of ballistic missile with the greatest range is an intercontinental ballistic missile (ICBM). The largest ICBMs are capable of full orbital flight.",
 "title": "Ballistic missile",
 "url": "https://en.wikipedia.org/wiki/Ballistic_missile"
+},
+"baltimore": {
+"desc": "Largest city in Maryland, United States",
+"extract": "Baltimore, also known as Baltimore City, is the most populous city in the U.S. state of Maryland. It is the 30th-most-populous U.S. city, with a population of 585,708 at the 2020 census and estimated at 569,997 in 2025; the Baltimore metropolitan area, at 2.86 million residents, is the 22nd-largest metropolitan area in the nation. The city is also part of the Washington\u2013Baltimore combined statistical area, which had a population of 9.97 million in 2020. Baltimore was designated as an independent city by the Constitution of Maryland in 1851. Though not located under the jurisdiction of any county in the state, it forms part of the Central Maryland region together with the surrounding county t",
+"title": "Baltimore",
+"url": "https://en.wikipedia.org/wiki/Baltimore"
 },
 "barack-obama": {
 "desc": "President of the United States from 2009 to 2017",
@@ -899,6 +929,12 @@
 "title": "Caine Prize",
 "url": "https://en.wikipedia.org/wiki/Caine_Prize"
 },
+"calcutta": {
+"desc": "Capital of West Bengal, India",
+"extract": "Kolkata, also known as Calcutta, is the capital and largest city of the Indian state of West Bengal. It lies on the eastern bank of the Hooghly River, 80\u00a0km (50\u00a0mi) west of the border with Bangladesh. It is the primary financial and commercial centre of eastern India and one of the gateways to northeastern India. Kolkata is the seventh most populous city in India with an estimated city proper population of 4.5\u00a0million while its metropolitan region Kolkata Metropolitan Area is the third most populous metropolitan region of India with a metro population of over 15\u00a0million. Kolkata is regarded by many commentators as the cultural capital of India and a historically and culturally significant ci",
+"title": "Kolkata",
+"url": "https://en.wikipedia.org/wiki/Kolkata"
+},
 "camera-lens": {
 "desc": "Optical device used with a camera to create images",
 "extract": "A camera lens, photographic lens or photographic objective is an optical lens or assembly of lenses used in conjunction with a camera body and mechanism to make images of objects either on photographic film or on other media capable of storing an image chemically or electronically.",
@@ -1181,6 +1217,12 @@
 "title": "Cold War",
 "url": "https://en.wikipedia.org/wiki/Cold_War"
 },
+"colonialism": {
+"desc": "Control by distant groups",
+"extract": "Colonialism is the practice of extending and maintaining political, social, economic, and cultural domination over a territory and its people by another people in pursuit of interests defined in an often distant metropole, who also claim superiority. While frequently an imperialist project, colonialism functions through differentiating between the targeted land and people, and that of the colonizers. Rather than annexation, this typically culminates in organizing the colonized into colonies separate to the colonizers' metropole. Colonialism sometimes deepens by developing settler colonialism, whereby settlers from one or multiple colonizing metropoles occupy a territory with the intention of",
+"title": "Colonialism",
+"url": "https://en.wikipedia.org/wiki/Colonialism"
+},
 "color-management": {
 "desc": "Controlled data conversion between the color representations of various devices",
 "extract": "Color management is the process of ensuring consistent and accurate colors across various devices, such as monitors, printers, and cameras. It involves the use of color profiles, which are standardized descriptions of how colors should be displayed or reproduced.",
@@ -1343,6 +1385,12 @@
 "title": "Constitutional law",
 "url": "https://en.wikipedia.org/wiki/Constitutional_law"
 },
+"consumer-behavior": {
+"desc": "Study of consumption of goods and services",
+"extract": "Consumer behaviour is the study of individuals, groups, or organisations and all activities associated with the purchase, use and disposal of goods and services. It encompasses how the consumer's emotions, attitudes, and preferences affect buying behaviour, and how external cues\u2014such as visual prompts, auditory signals, or tactile (haptic) feedback\u2014can shape those responses. Consumer behaviour emerged in the 1940\u20131950s as a distinct sub-discipline of marketing, but has become an interdisciplinary social science that blends elements from psychology, sociology, social anthropology, anthropology, ethnography, ethnology, marketing, and economics.",
+"title": "Consumer behaviour",
+"url": "https://en.wikipedia.org/wiki/Consumer_behaviour"
+},
 "consumer-product-safety-commission": {
 "desc": "United States government agency",
 "extract": "The United States Consumer Product Safety Commission is an independent agency of the United States federal government. The CPSC seeks to promote the safety of consumer products by addressing \"unreasonable risks\" of injury ; developing uniform safety standards ; and conducting research into product-related illness and injury.",
@@ -1423,6 +1471,12 @@
 "extract": "Creative Commons Corporation (CC) is an American nonprofit organization and international network devoted to educational access and expanding the range of creative works available for others to build upon legally and to share. The organization has released several copyright licenses, known as Creative Commons licenses, free of charge to the public, to allow authors of creative works to communicate which rights they reserve and which rights they waive for the benefit of recipients or other creators. Content owners still maintain their copyright, but Creative Commons licenses give standard releases that replace the individual negotiations for specific rights conducted between owners (licensors",
 "title": "Creative Commons",
 "url": "https://en.wikipedia.org/wiki/Creative_Commons"
+},
+"creative-professional": {
+"desc": "",
+"extract": "A creative professional who is also known as a creative specialist is a person who is employed for the extraction of skills in creative endeavors. Creative professions include writing, art, design, theater, television, radio, motion pictures, related crafts, as well as marketing, strategy, scientific research and development, product development, engineering, some types of teaching and curriculum design, and more. Since many creative professionals are also employed in secondary professions, estimates of creative professionals are often inaccurate. By some estimates, approximately 10 million US workers are creative professionals; depending upon the depth and breadth of the definition, this es",
+"title": "Creative professional",
+"url": "https://en.wikipedia.org/wiki/Creative_professional"
 },
 "crimes-against-humanity": {
 "desc": "Concept in international law",
@@ -1598,6 +1652,9 @@
 "title": "David Rudisha",
 "url": "https://en.wikipedia.org/wiki/David_Rudisha"
 },
+"dawn-porter": {
+"missing": true
+},
 "debugging": {
 "desc": "Fixing defects in an engineered system",
 "extract": "In engineering, debugging is the process of finding the root cause, workarounds, and possible fixes for bugs.",
@@ -1657,6 +1714,12 @@
 "extract": "The Democratic Republic of the Congo (DRC), also known as the DR Congo, Congo-Kinshasa, or simply the Congo, and formerly named Zaire, is a country in Central Africa. By land area, it is the second-largest country in Africa and the eleventh-largest in the world. With a population of about 116\u00a0million people, the Democratic Republic of the Congo is the fourth-most populous country in Africa and the most populous Francophone country in the world. French is the official and most widely spoken language. There are over 200 indigenous languages, of which Lingala is the most widely spoken. The capital, largest city, and economic center is Kinshasa. The DRC is bordered by the Republic of the Congo, ",
 "title": "Democratic Republic of the Congo",
 "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+},
+"demographic-transition": {
+"desc": "Shift from high to low birth rates",
+"extract": "Demographic transition is a phenomenon and theory in the social sciences referring to the historical shift from high to low rates of birth and death, as societies attain several attributes: more technology, education, and economic development. The demographic transition has occurred in most of the world over the past two centuries, bringing the unprecedented population growth of the post-Malthusian period, and then reducing birth rates and population growth significantly in all regions of the world. The demographic transition strengthens the economic growth process through three changes: reduced dilution of capital and land stock; increased investment in human capital; and increased size of ",
+"title": "Demographic transition",
+"url": "https://en.wikipedia.org/wiki/Demographic_transition"
 },
 "depth-of-field": {
 "desc": "Length of area in visual focus",
@@ -1750,6 +1813,12 @@
 "extract": "Divorce is the process of terminating a marriage. Divorce usually entails canceling or reorganising the legal duties and responsibilities of marriage according to the law of the particular country or state.",
 "title": "Divorce",
 "url": "https://en.wikipedia.org/wiki/Divorce"
+},
+"dmitry-peskov": {
+"desc": "Russian politician and diplomat (born 1967)",
+"extract": "Dmitry Sergeyevich Peskov is a Russian diplomat serving as the spokesman for Russian president Vladimir Putin since 2012.",
+"title": "Dmitry Peskov",
+"url": "https://en.wikipedia.org/wiki/Dmitry_Peskov"
 },
 "dna-repair": {
 "desc": "Cellular mechanism",
@@ -1855,6 +1924,12 @@
 "extract": "In economics, Dutch disease is the apparent causal relationship between the increase in the economic development of a specific sector and a decline in other sectors. The term was coined in 1977 by The Economist to describe the decline of the manufacturing sector in the Netherlands after the discovery of the large Groningen gas field in 1959.",
 "title": "Dutch disease",
 "url": "https://en.wikipedia.org/wiki/Dutch_disease"
+},
+"dystopian-fiction": {
+"desc": "Genres of literature that explore social and political structures",
+"extract": "Utopian and dystopian fiction are subgenres of speculative fiction that explore extreme forms of social and political structures.A utopia is a setting that agrees with the author's ethos, having various attributes of another reality intended to appeal to readers.\nA dystopia offers the opposite: the portrayal of a setting that completely disagrees with the author's ethos.",
+"title": "Utopian and dystopian fiction",
+"url": "https://en.wikipedia.org/wiki/Utopian_and_dystopian_fiction"
 },
 "eating-disorder": {
 "desc": "Mental illness",
@@ -2054,6 +2129,12 @@
 "title": "Emergency medical services",
 "url": "https://en.wikipedia.org/wiki/Emergency_medical_services"
 },
+"emily-st-john-mandel": {
+"desc": "Canadian writer (born 1979)",
+"extract": "Emily St. John Mandel is a Canadian novelist and essayist. She has written seven novels, including Station Eleven (2014), The Glass Hotel (2020), Sea of Tranquility (2022), and Exit Party (2026). Station Eleven, which has been translated into 33 languages, has been adapted into a limited series on HBO Max. The Glass Hotel was translated into twenty languages and was selected by Barack Obama as one of his favorite books of 2020. Sea of Tranquility was published in April 2022 and debuted at number three on The New York Times Best Seller list.",
+"title": "Emily St. John Mandel",
+"url": "https://en.wikipedia.org/wiki/Emily_St._John_Mandel"
+},
 "eminent-domain": {
 "desc": "Legal power of a government to take private property for public use",
 "extract": "Eminent domain, also known as land acquisition, compulsory purchase, resumption, compulsory acquisition, or expropriation, is the compulsory acquisition of private property for public use. It does not include the power to take and transfer ownership of private property from one property owner to another private property owner without a valid public purpose and the payment of just compensation. This power can be legislatively delegated by the state to municipalities, government subdivisions, or even to private persons or corporations, when they are authorized to exercise the functions of a public character.",
@@ -2192,6 +2273,12 @@
 "title": "Existential risk from artificial intelligence",
 "url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
 },
+"exoneration": {
+"desc": "Reversal of a criminal conviction",
+"extract": "Exoneration occurs when the conviction for a crime is reversed, either through demonstration of innocence, a flaw in the conviction, or otherwise. Attempts to exonerate individuals are particularly controversial in death penalty cases, especially where new evidence is put forth after the execution has taken place. The transitive verb, \"to exonerate\" can also mean to informally absolve one from blame. Definitions vary among legal systems and researchers, and terms including exoneration, wrongful conviction, miscarriage of justice, and innocence are sometimes used inconsistently or interchangeably. Some researchers distinguish exoneration from the reversal of a conviction on ordinary appeal, l",
+"title": "Exoneration",
+"url": "https://en.wikipedia.org/wiki/Exoneration"
+},
 "exoplanet": {
 "desc": "Planet outside of the Solar System",
 "extract": "An exoplanet or extrasolar planet is a planet outside the Solar System. The first confirmed detection of an exoplanet was in 1992 around a pulsar, and the first detection around a main-sequence star was in 1995. A different planet, first detected in 1988, was confirmed in 2003. In 2016, it was recognized that the first possible evidence of an exoplanet had been noted in 1917, a precovery. As of 5 November 2026, there are 6,464 confirmed exoplanets in 4,849 planetary systems, with 1,074 systems having more than one planet.",
@@ -2214,6 +2301,12 @@
 "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis"
 },
 "export-control": {
+"desc": "Legislation regulating the export of harmful items",
+"extract": "Export control is legislation that regulates the export of goods, software and technology. Some items could potentially be useful for purposes that are contrary to the interest of the exporting country. These items are considered to be controlled. The export of controlled item is regulated to restrict the harmful use of those items. Many governments implement export controls. Typically, legislation lists and classifies the controlled items, classifies the destinations, and requires exporters to apply for a licence to a local government department.",
+"title": "Export control",
+"url": "https://en.wikipedia.org/wiki/Export_control"
+},
+"export-controls": {
 "desc": "Legislation regulating the export of harmful items",
 "extract": "Export control is legislation that regulates the export of goods, software and technology. Some items could potentially be useful for purposes that are contrary to the interest of the exporting country. These items are considered to be controlled. The export of controlled item is regulated to restrict the harmful use of those items. Many governments implement export controls. Typically, legislation lists and classifies the controlled items, classifies the destinations, and requires exporters to apply for a licence to a local government department.",
 "title": "Export control",

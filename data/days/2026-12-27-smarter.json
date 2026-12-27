@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-27",
+ "deep": {
+  "field": "Earth & Climate",
+  "topic": "Milankovitch Cycles",
+  "hook": "Understanding these orbital variations reveals how subtle shifts in Earth's tilt and orbit act as the primary pacemaker for global ice ages.",
+  "headline": "Understanding Milankovitch Cycles: How Earth's Orbital Shifts Shape Global Climate",
+  "why": "These cycles explain long-term climate shifts, including the onset and termination of ice ages. They demonstrate how subtle variations in Earth's movement drive massive changes in global temperature and ice distribution.",
+  "points": [
+   {
+    "point": "Milankovitch cycles describe how Earth's changing orbital movements influence long-term climate patterns.",
+    "detail": "Named after Serbian geophysicist Milutin Milankovi\u0107, these cycles track how gravitational interactions with other planets alter Earth's rotation and orbit. These changes affect solar forcing, which is the amount and location of solar radiation reaching the Earth's surface. Milankovi\u0107 focused on the northern hemisphere at 65 degrees north latitude, where large land masses significantly influence surface temperatures. Because land heats and cools faster than oceans, and oceans possess high thermal inertia, these orbital variations create complex, cyclical shifts in climate over thousands of years. This framework provides a quantitative analysis of how astronomical factors dictate historical climatic trends."
+   },
+   {
+    "point": "Eccentricity measures how the shape of Earth's orbit fluctuates between nearly circular and mildly elliptical.",
+    "detail": "Earth's orbit is an ellipse, and eccentricity describes its departure from a perfect circle. Driven primarily by the gravitational pull of Jupiter and Saturn, this shape varies over cycles of approximately 100,000 years. When the orbit is more elliptical, the distance between Earth and the Sun changes significantly throughout the year, causing variations in solar intensity. While the semi-major axis of the orbit remains constant, increased eccentricity shortens the semi-minor axis, intensifying seasonal changes. Currently, the orbit is becoming less eccentric, meaning it is trending toward a more circular shape, which will eventually make the lengths of the seasons more uniform."
+   },
+   {
+    "point": "Axial tilt, or obliquity, dictates the intensity of the seasons by changing the Earth's angle.",
+    "detail": "Earth's axis tilts between 22.1 and 24.5 degrees over a 41,000-year cycle. A greater tilt makes seasons more extreme by increasing solar radiation during summer and decreasing it during winter. Currently, the tilt is decreasing, which promotes milder seasons and an overall cooling trend. This is critical for ice ages because less summer radiation at high latitudes means less melting of the previous winter's snow and ice. Consequently, a decreasing tilt can encourage the growth of ice sheets and the onset of a glacial period, as the planet fails to shed its accumulated frozen mass during the summer months."
+   },
+   {
+    "point": "Precession changes the timing of the seasons relative to Earth's position in its orbit.",
+    "detail": "Axial precession is the 25,700-year shift in the direction of Earth's axis relative to fixed stars, while apsidal precession involves the rotation of the orbital ellipse itself. Together, these movements determine where Earth is in its orbit during specific seasons. Currently, the southern hemisphere experiences its summer when Earth is closest to the Sun, making its seasonal variations more extreme. In about 13,000 years, the northern hemisphere will align with this proximity, intensifying its own seasonal cycles. These movements ensure that the timing of perihelion\u2014the point where Earth is closest to the Sun\u2014gradually shifts through the calendar year, altering the duration and intensity of the seasons."
+   },
+   {
+    "point": "The 100,000-year cycle discrepancy remains a central puzzle in understanding Earth's glacial history.",
+    "detail": "While Milankovitch originally identified the 41,000-year obliquity cycle as the primary driver of ice ages, geological records show a dominant 100,000-year cycle over the last million years, matching eccentricity. This shift, known as the Mid-Pleistocene Transition, suggests that climate response is not purely linear. Scientists propose that non-linear interactions, such as ocean circulation, carbon dioxide levels, and ice sheet dynamics, amplify these orbital signals. Some researchers argue that precession only significantly impacts climate when eccentricity is high, while others suggest the climate system uses stochastic resonance to respond to these small orbital inputs. This ongoing research highlights the complex feedback loops that translate astronomical changes into global climate events."
+   }
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/MilankovitchCyclesOrbitandCores.png/1280px-MilankovitchCyclesOrbitandCores.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wiki_title": "Milankovitch cycles",
+  "wiki_url": "https://en.wikipedia.org/wiki/Milankovitch_cycles",
+  "reading": [
+   {
+    "url": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
+    "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+    "source": "The Conversation"
+   },
+   {
+    "url": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
+    "title": "What drove 2026\u2019s extraordinary heat and storms? El Ni\u00f1o is only part of the answer",
+    "source": "The Conversation"
+   },
+   {
+    "url": "https://theconversation.com/ancient-cahokia-was-transformed-amid-droughts-and-flooding-climate-change-is-reshaping-modern-communities-in-similar-ways-294435",
+    "title": "Ancient Cahokia was transformed amid droughts and flooding \u2013 climate change is reshaping modern communities in similar ways",
+    "source": "The Conversation"
+   }
+  ]
+ },
+ "picks": [
+  {
+   "id": "bd79bb362f49",
+   "url": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/",
+   "title": "Ask Ethan: Does the Multiverse contain infinite copies of us?",
+   "headline": "Why the Multiverse Likely Does Not Contain Infinite Copies of You",
+   "source": "Big Think",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 2574,
+   "minutes": 11,
+   "bullets": [
+    {
+     "point": "The number of possible quantum outcomes grows at a combinatorial rate, outpacing the exponential expansion of the universe provided by cosmic inflation.",
+     "detail": "While cosmic inflation creates new regions of space at an exponential rate, the number of potential quantum outcomes within a system of 10^90 particles grows according to combinatorics\u2014specifically factorials. Because factorials grow significantly faster than exponential functions, the total number of possible quantum states quickly exceeds the number of available parallel universes. Ethan Siegel explains that even if inflation is eternal in its process, the sheer complexity of particle interactions since the Big Bang generates a 'combinatorial explosion' of possibilities. This suggests that the number of distinct quantum histories is vastly larger than the number of physical universes generated by inflationary cosmology, making it mathematically improbable that identical copies of individuals exist elsewhere in the multiverse."
+    },
+    {
+     "point": "Mathematical distinctions between 'countably infinite' and 'uncountable' sets are central to determining the existence of parallel versions of reality.",
+     "detail": "The author distinguishes between different classes of infinity to address the question of whether parallel universes can replicate human existence. Countably infinite sets, such as integers or squares, represent the smallest type of infinity, where a one-to-one mapping to natural numbers is possible. In contrast, the set of real numbers between 0 and 1 represents an uncountable infinity. When evaluating the multiverse, we must compare the set of actual universes against the set of possible quantum outcomes. If the number of universes is less than the number of quantum possibilities, no two universes can be identical. Because the growth rate of quantum possibilities\u2014driven by the interactions of approximately 10^90 subatomic particles\u2014outstrips the growth of inflationary space, the conditions required for an exact 'copy' of a person are likely never met."
+    },
+    {
+     "point": "Cosmic inflation is likely not eternal into the past, limiting the total duration available for the creation of parallel universes.",
+     "detail": "A common objection to the idea of a finite number of universes is the assumption that cosmic inflation has been occurring for an infinite amount of time. However, the author notes that while inflation is likely eternal in the future\u2014meaning it will continue to spawn new regions of space indefinitely\u2014it cannot be eternal into the past. This temporal limitation restricts the total volume of the multiverse. Even with an exponential expansion rate that doubles the volume of space every 10^-35 seconds, the finite duration of inflation combined with the rapid, factorial-based growth of quantum permutations means that the 'space' available for identical copies to manifest is insufficient. Consequently, the universe is likely unique, and as time progresses, the divergence between any potential parallel regions only increases, ensuring that no two universes remain identical."
+    }
+   ],
+   "room_line": "The combinatorial explosion of quantum possibilities happens so much faster than the exponential growth of inflationary space that the multiverse likely lacks the capacity to host even one exact copy of us.",
+   "ai": true,
+   "image": "https://bigthink.com/wp-content/uploads/2023/03/secondo-teoria-universo-trovarsi-buco-nero-v4-635292-1280x720-1.webp?resize=1200,630",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "91c9f7c5a444",
+   "url": "https://www.smithsonianmag.com/smart-news/for-centuries-a-lost-ghost-inscription-at-the-roman-colosseum-has-puzzled-historians-new-research-is-shedding-light-on-its-lost-message-180990062/",
+   "title": "For Centuries, a 'Ghost Inscription' at the Roman Colosseum Has Puzzled Historians. New Research Is Shedding Light on Its Lost Message",
+   "headline": "High-resolution laser scanning reinterprets the Colosseum's original dedicatory ghost inscription",
+   "source": "Smithsonian",
+   "topic": "smarter",
+   "topic_name": "Get smarter",
+   "words": 893,
+   "minutes": 4,
+   "bullets": [
+    {
+     "point": "Advanced 3D laser scanning reveals that the Colosseum's original metal-letter inscription likely credited Emperor Domitian rather than his father, Vespasian.",
+     "detail": "For decades, historians relied on a 1995 interpretation by G\u00e9za Alf\u00f6ldy, which suggested the inscription commemorated Vespasian using spoils from the Siege of Jerusalem. However, researchers from the University of Warwick recently utilized high-resolution 3D laser scanning to analyze the 'ghost inscription'\u2014a grid of pockmarks left by removed metal letters on a reused marble block. The team discovered that previous surveys misidentified fractures as holes and missed others. By mapping the precise arrangement of 66 surviving holes, the researchers propose the text actually honored Domitian for completing the arena. This aligns with historical evidence of Domitian\u2019s extensive architectural contributions, specifically the installation of complex underground passageways, lifts, and trapdoors that enabled the dramatic theatrical effects famously depicted in modern cinema."
+    },
+    {
+     "point": "The removal of the original metal letters likely resulted from a post-assassination 'damnatio memoriae' targeting the authoritarian Emperor Domitian.",
+     "detail": "The study suggests that the physical removal of the gilded bronze letters was not merely a byproduct of the block's reuse in the fifth century, but a deliberate act of political erasure. Domitian\u2019s reign, which lasted from 81 C.E. to 96 C.E., was characterized by an authoritarian 'reign of terror' involving treason accusations, executions, and intense conflict with the Roman Senate. Following his assassination, the Senate sought to purge his influence from public life. Researchers argue that this political climate provides a compelling explanation for why the metal letters were pried off the monument. This interpretation challenges earlier theories that suggested Titus might have hostilely removed his father\u2019s name, noting that Roman law strictly protected the original builders of public structures from such desecration."
+    },
+    {
+     "point": "Uneven stone preservation and historical reuse complicate the deciphering of ancient epigraphic evidence.",
+     "detail": "The research highlights the significant technical challenges inherent in interpreting fragmentary archaeological evidence. The marble block in question was repurposed in the fifth century under the prefect Rufius Caecina Felix Lampadius, a process that involved cutting back the stone's surface. This secondary use caused uneven damage, with some original holes being reduced to a depth of only one millimeter, while others were entirely erased. Mark Williams of the Warwick Manufacturing Group noted that the team had to account for these surface alterations to accurately reconstruct the original layout. Lead author Alison Cooley emphasizes that while this new scan data provides a more plausible narrative regarding Domitian\u2019s role, the fragmentary nature of the evidence means the original wording may never be established with absolute certainty, underscoring the necessity of cautious interpretation in historical scholarship."
+    }
+   ],
+   "room_line": "It is a perfect example of how modern 3D scanning technology can force us to rewrite historical narratives by revealing the physical evidence we previously misread.",
+   "ai": true,
+   "image": "https://th-thumbnailer.cdn-si-edu.com/4j1sVyl4HYH3wi13aO5XhDuDw9M=/fit-in/1600x0/filters:focal(1229x925:1230x926)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/b4/09/b4098aa0-e931-43e2-9d45-efadfc2731cb/urn_cambridgeorg_id_binary_20261127074221961-0588_s1047759426100981_s1047759426100981_fig2.png",
+   "date": "2026-12-27"
+  }
+ ]
+}

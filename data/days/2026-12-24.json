@@ -92,7 +92,12 @@
    }
   ],
   "room_line": "",
-  "tags": [],
+  "tags": [
+   "Donald Trump",
+   "Presidency of Donald Trump",
+   "The Atlantic",
+   "Open government"
+  ],
   "ai": false,
   "date": "2026-12-24",
   "score": 8.0,
@@ -193,7 +198,12 @@
    }
   ],
   "room_line": "",
-  "tags": [],
+  "tags": [
+   "Superintelligence",
+   "Artificial intelligence",
+   "Existential risk from artificial general intelligence",
+   "Axios (website)"
+  ],
   "ai": false,
   "date": "2026-12-24",
   "score": 7.0,
@@ -294,7 +304,13 @@
    }
   ],
   "room_line": "",
-  "tags": [],
+  "tags": [
+   "David Frum",
+   "Silicon Valley",
+   "The Atlantic",
+   "Spotify",
+   "Apple Podcasts"
+  ],
   "ai": false,
   "date": "2026-12-24",
   "score": 8.0,

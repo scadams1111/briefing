@@ -1,0 +1,93 @@
+[
+ {
+  "id": "defd7016e7fb",
+  "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+  "title": "10 Ways Science Is Under Siege",
+  "headline": "Ten Ways the Current Administration Is Challenging American Scientific Research",
+  "takeaway": "This piece outlines how recent political shifts are destabilizing the national research engine, which is critical for those navigating federal policy and institutional funding landscapes.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "9b446c20612f",
+  "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+  "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+  "headline": "An Obscure Federal Program Could Define the Future of U.S. Scientific Innovation",
+  "takeaway": "This article highlights a specific federal initiative supporting superconducting chip development, illustrating how niche government programs influence the trajectory of high-tech hardware and future scientific capabilities.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 9.0
+ },
+ {
+  "id": "4805e4e47c30",
+  "url": "https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html",
+  "title": "Trump Officials Advance Effort to Disempower Inspectors General",
+  "headline": "Trump Administration Officials Move to Reduce the Authority of Inspectors General",
+  "takeaway": "Efforts to disempower oversight officials signal potential shifts in institutional accountability and regulatory enforcement, which directly impacts the governance and compliance standards within research environments.",
+  "source": "The New York Times",
+  "topic_name": "U.S.",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 8.0
+ },
+ {
+  "id": "f6dd8ee0e19d",
+  "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+  "title": "In Shenzhen\u2019s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+  "headline": "Shenzhen\u2019s Electronics Market Represents Both Chinese Ambition and U.S. Trade Concerns",
+  "takeaway": "The Huaqiangbei market serves as a focal point for global technology supply chain tensions, highlighting the intersection of international trade policy and sensitive hardware proliferation.",
+  "source": "The New York Times",
+  "topic_name": "World",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "34b420abbaec",
+  "url": "https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html",
+  "title": "Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections",
+  "headline": "New Federal Protections Established for Wildfire Fighters Exposed to Toxic Smoke",
+  "takeaway": "New safety regulations for Forest Service personnel reflect evolving occupational health standards, providing a relevant case study for those managing workplace safety and regulatory compliance.",
+  "source": "The New York Times",
+  "topic_name": "U.S.",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 5.0
+ },
+ {
+  "id": "13b4700527cd",
+  "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/?utm_source=feed",
+  "title": "A Year in Review",
+  "headline": "Defining Themes of 2026 and Their Impact on the Upcoming Year",
+  "takeaway": "This panel discussion reviews the major political and national events of 2026 to provide context for the challenges and trends expected to shape the political landscape in 2027.",
+  "source": "The Atlantic",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "premium",
+  "score": 4.0
+ },
+ {
+  "id": "e89576b4ea2f",
+  "url": "https://www.newyorker.com/podcast/the-writers-voice/taymour-soomro-reads-the-calcutta-affair",
+  "title": "Taymour Soomro Reads \u201cThe Calcutta Affair\u201d",
+  "headline": "Author Taymour Soomro Reads His Short Story The Calcutta Affair",
+  "takeaway": "The author provides an audio reading of his fictional work published in the January 2027 issue of the magazine.",
+  "source": "The New Yorker",
+  "topic_name": "Longform & Ideas",
+  "date": "2026-12-27",
+  "subscriber": true,
+  "section": "premium",
+  "score": 3.0
+ }
+]
