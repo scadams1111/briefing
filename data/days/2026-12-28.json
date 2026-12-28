@@ -1,0 +1,388 @@
+[
+ {
+  "id": "41a5b20ac44c",
+  "url": "https://www.earth.com/science/as-the-fda-phases-out-mandatory-animal-testing-lab-grown-mini-organs-and-ai-are-stepping-in/",
+  "title": "As the FDA phases out mandatory animal testing, lab-grown mini-organs and AI are stepping in",
+  "headline": "Review evaluates the current capabilities and limitations of NAMs in drug development",
+  "source": "earth.com",
+  "topic": "animal-research",
+  "topic_name": "Animal Research Policy",
+  "words": 1033,
+  "minutes": 4,
+  "bullets": [
+   {
+    "point": "NAMs show promise but cannot yet fully replace animal models for systemic immune responses or initial human dosing.",
+    "detail": "A review published in The Innovation by Qiaojun He and Bo Yang assesses the efficacy of New Approach Methodologies (NAMs) like organoids, organ-on-a-chip technology, and AI. While these tools offer significant advancements\u2014such as liver chips correctly identifying 87% of hepatotoxic drugs\u2014they face critical limitations. Organoids and chips struggle to replicate complex, whole-body immune reactions like cytokine storms or pathogen migration into the brain. Furthermore, high-dose toxicity studies in animals remain essential for establishing safe initial human doses and identifying off-target organ harm. The authors emphasize that while these technologies are evolving, they currently lack the maturity to replace animal testing entirely, particularly for antibody medicines and gene therapies where primate immune systems provide necessary, high-fidelity models."
+   },
+   {
+    "point": "Regulatory fragmentation and technical standardization remain significant hurdles for the global adoption of non-animal testing methods.",
+    "detail": "The transition toward NAMs is complicated by a lack of international consensus on validation. While the FDA has signaled a shift away from mandatory animal testing for certain drugs, regulatory bodies in Europe, Japan, and China maintain divergent validation standards. This inconsistency risks slowing the drug approval process. Technical challenges also persist: organoids exhibit variability in metabolic enzyme activity based on stem cell source and culture conditions, complicating reproducibility. Additionally, organ-on-a-chip systems are currently expensive and lack integrated vascular and neural components. The authors advocate for the creation of shared international data platforms and standardized validation programs, such as the FDA\u2019s ISTAND, to harmonize the transition and ensure that human-cell models can reliably inform clinical trial progression."
+   },
+   {
+    "point": "AI and refined animal study designs are emerging as immediate tools to improve efficiency and reduce animal usage.",
+    "detail": "Beyond organoids, the review highlights AI and refined experimental protocols as key components of the 'three Rs' (replace, reduce, refine). AI is already being utilized to screen millions of compounds for antibiotics and predict results for standard animal tests, such as eye irritation, with over 80% accuracy\u2014a rate the authors note is often higher than the reproducibility of the animal tests themselves. For necessary animal studies, researchers are adopting more efficient methodologies, such as a University of Zurich technique that tests approximately 25 antibodies simultaneously in a single mouse. This approach can reduce the number of animals required for pharmacokinetic studies by up to 100-fold. These incremental improvements, combined with the strategic use of AI, represent a practical, near-term path for the industry as it navigates the complex shift away from traditional animal-heavy testing models."
+   }
+  ],
+  "room_line": "While NAMs like organ-on-a-chip are showing impressive predictive power for specific toxicities, the current regulatory and technical gap in modeling systemic immune responses means we are looking at a long-term, hybrid transition rather than an immediate phase-out.",
+  "tags": [
+   "Food and Drug Administration",
+   "Animal testing",
+   "Organoid",
+   "Organ-on-a-chip",
+   "Artificial intelligence",
+   "Three Rs"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 9.0,
+  "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26125043/5245-lab-mouse.jpg",
+  "author": "Luis Arrais; Eric Ralls"
+ },
+ {
+  "id": "2439b5d51133",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+  "headline": "Nvidia's AI chips now consume nearly 9% of global EUV lithography capacity",
+  "source": "epoch.ai",
+  "topic": "ai",
+  "topic_name": "AI & Tech",
+  "words": 2370,
+  "minutes": 10,
+  "bullets": [
+   {
+    "point": "Nvidia's share of global extreme ultraviolet (EUV) lithography capacity has surged from 1% in 2023 to an estimated 6\u20139% in 2026.",
+    "detail": "Epoch's analysis indicates that Nvidia's reliance on EUV scanners\u2014the most advanced machines in semiconductor manufacturing\u2014is growing rapidly. While total EUV exposures for Nvidia chips were approximately 0.73 million in 2023, they are projected to reach 12.6 million by 2026. This growth is driven by the increasing complexity of flagship AI chips like the B200 and the upcoming Rubin architecture. The study utilizes a Monte Carlo simulation to account for uncertainties in chip sales, manufacturing yields, and scanner throughput. Notably, the share of world capacity consumed by Nvidia is projected to climb to 6.3\u201311.0% by the first half of 2027. Because these figures compare Nvidia's needs against the entire global fleet of EUV scanners, the company's actual share of the capacity specifically available to its suppliers\u2014TSMC, SK hynix, and Samsung\u2014is likely significantly higher than these aggregate estimates."
+   },
+   {
+    "point": "High-bandwidth memory (HBM) has become a primary driver of EUV exposure demand, accounting for over half of total exposures in recent chip generations.",
+    "detail": "The manufacturing process for modern AI chips has shifted significantly toward memory-intensive EUV usage. While the H100 chip relied on memory processes with minimal EUV, newer chips like the H200, B300, and Rubin utilize HBM3E and HBM4, which require four to seven EUV layers. Consequently, memory's share of total EUV exposures for Nvidia's flagship products rose from roughly 2% in 2023 to 58% in 2026. The total exposure count is highly sensitive to supplier choice; for instance, a B300 chip requires 2.21 EUV exposures when manufactured with Samsung memory, but only 0.63 when using Micron's memory, which relies on deep-ultraviolet (DUV) lithography. These estimates are subject to uncertainty regarding HBM yields, which are not publicly disclosed, with the researchers modeling a range of 50\u201380% for HBM yield to account for potential manufacturing variances."
+   },
+   {
+    "point": "Logic yield improvements and defect management strategies significantly influence the total number of EUV exposures required per chip.",
+    "detail": "The research highlights that logic yield is the largest source of uncertainty in estimating EUV demand. The model assumes that between none and two-thirds of dies with defects are still sold in downgraded products, which helps mitigate the need for additional wafer exposures. Furthermore, the analysis adds a 7.5% buffer (ranging from 5\u201310%) to account for wafers that must be re-exposed due to failed inspections. As manufacturing processes mature, such as the transition to Nvidia's 4N and 4NP processes, the number of EUV layers per logic die remains a critical variable. The researchers estimate that the Rubin chip will require 2.64 EUV exposures, a substantial increase from the 1.20 exposures required for the B200. These estimates rely on indirect evidence, including analyst reports and company guidance, as direct manufacturing data remains proprietary and largely unavailable to the public."
+   }
+  ],
+  "room_line": "Nvidia\u2019s massive consumption of EUV capacity is a critical bottleneck for the entire semiconductor industry, especially as memory-intensive AI chips now dominate the lithography pipeline.",
+  "tags": [
+   "Nvidia",
+   "Extreme ultraviolet lithography",
+   "High Bandwidth Memory",
+   "Semiconductor device fabrication",
+   "ASML Holding"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 8.0,
+  "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+  "author": "Luukas Heydemann"
+ },
+ {
+  "id": "4db08d586fe7",
+  "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+  "title": "How to master AI's five parallel universes",
+  "headline": "Mastering AI requires tracking five distinct universes of development and influence",
+  "source": "Axios",
+  "topic": "business",
+  "topic_name": "Business & Economy",
+  "words": 933,
+  "minutes": 4,
+  "bullets": [
+   {
+    "point": "AI development has reached a state of 'post-processable velocity' and 'post-comprehensible' complexity, outpacing human ability to monitor or understand advancements.",
+    "detail": "The author argues that we have entered a critical window ending in mid-2027 where AI capabilities are evolving faster than human capacity to track them. This is compounded by a comprehension gap, as recent breakthroughs in fields like complex mathematics and physics are becoming esoteric and difficult for even experts to parse. The author suggests that the only way to navigate this is to move beyond academic observation and engage in daily, hands-on practice with the technology. By building specific projects and utilizing AI in one's own professional workflow, individuals can move from a distant, theoretical understanding to a vivid, practical grasp of how models are improving. This shift is essential for leaders, as the author notes that even high-level CEOs and senators currently admit to having a limited, obscured view of these rapid, recursive self-improvement developments."
+   },
+   {
+    "point": "The author identifies five parallel 'universes' that interpret AI developments differently, creating a fragmented landscape of policy, business, and public perception.",
+    "detail": "These five universes include frontier labs, businesses, politicians, China, and the general public. Frontier labs (such as Anthropic, OpenAI, Google, and Meta) view developments through the lens of a capabilities race and recursive self-improvement. Businesses are primarily focused on cost-cutting and competitive advantage, often feeling forced to spend unbudgeted capital on security. Politicians remain significantly behind, struggling to regulate a technology they rarely use themselves. The public largely remains disengaged, with only 6% of households identified in PNC data as having an AI subscription, often viewing the tech with confusion or menace. Finally, the China factor serves as the primary justification for the current 'no-limits' approach to development, as U.S. leaders fear losing a six-to-12-month lead. The author contends that true mastery of the subject requires synthesizing these disparate perspectives rather than viewing AI through a single, narrow lens."
+   },
+   {
+    "point": "Effective AI literacy for decision-makers requires a shift from passive consumption to active, real-time engagement with models.",
+    "detail": "To bridge the gap between these five universes, the author advises leaders to move away from high-level briefings and toward direct, daily interaction with AI. This involves working with a sophisticated 'super-user' to tutor them on weekly developments and applying those insights to specific professional tasks. The author emphasizes that the current disconnect between San Francisco labs, New York boardrooms, and Washington legislative offices stems from a lack of shared, practical experience. Without this hands-on approach, AI remains an academic curiosity rather than a tool for strategic decision-making. The author warns that as we approach 2027, the convergence of cyber threats and labor market disruptions will force AI into the center of legislative and business agendas, making it imperative for leaders to develop a more grounded, nuanced understanding of the technology's actual capabilities and limitations today."
+   }
+  ],
+  "room_line": "The real challenge isn't just the speed of AI, but the fact that labs, businesses, and policymakers are all operating in completely different realities regarding what this tech actually does.",
+  "tags": [
+   "Artificial intelligence",
+   "Technological singularity",
+   "Artificial intelligence policy",
+   "OpenAI",
+   "Anthropic",
+   "China\u2013United States relations"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 8.0,
+  "image": "",
+  "author": ""
+ },
+ {
+  "id": "86423bdb1c5b",
+  "url": "https://dynomight.net/feed-readers/",
+  "title": "Why people don't use RSS readers",
+  "headline": "Why feed readers fail to compete with algorithmic social media platforms",
+  "source": "dynomight.net",
+  "topic": "ai",
+  "topic_name": "AI & Tech",
+  "words": 5851,
+  "minutes": 25,
+  "bullets": [
+   {
+    "point": "The primary barrier to feed reader adoption is the psychological burden of unread counts and the friction of manual curation.",
+    "detail": "The author argues that traditional feed readers create a sense of 'dread' by treating content as a list of tasks to be completed rather than a menu of options. By maintaining unread counts, users feel pressured to clear their queues, leading to a cycle of procrastination and eventual abandonment. The author proposes a 'first law' of feed readers: eliminate unread counts entirely, replacing them with simple timestamps. This shift transforms the interface from a list of responsibilities into a list of choices. Furthermore, the author notes that forcing users to manually curate subscriptions creates an experience that feels like work rather than leisure. To succeed, feed readers must avoid making users feel like they are failing at a chore, instead positioning themselves as a tool that respects the user's time and autonomy without demanding constant maintenance."
+   },
+   {
+    "point": "Algorithmic social media platforms exploit human cognitive vulnerabilities, whereas feed readers struggle to balance engagement with user agency.",
+    "detail": "The author compares the 'optimized internet' to a haunted room filled with junk food, noting that platforms like YouTube are designed to maximize time spent by feeding users content that triggers base instincts\u2014such as political rage or culture war topics\u2014rather than their stated interests. While feed readers are healthier because they do not attempt to manipulate the user, this lack of engagement is precisely why they are losing the battle for attention. The author suggests that the solution is not to abandon the feed reader model but to find a middle ground: an interface that is as engaging as the user desires without becoming a tool for exploitation. The central tension lies in creating a system that provides a delightful menu of options while preventing the 'Memetic Kessler syndrome' of overwhelming, flat lists of content that discourage regular use."
+   },
+   {
+    "point": "The future of information consumption requires a design that aligns with user goals rather than maximizing time-on-platform.",
+    "detail": "The author posits that while pure algorithmic ranking works for short-form content like videos or tweets, it is less effective for long-form media like blog posts, where users prefer to choose their own content based on established trust in specific writers. The author suggests that a 'TikTok for blogs' could be viable if the algorithm were aligned with the user's explicit goals\u2014such as learning about epistemology or prioritizing upvoted content\u2014rather than simply maximizing engagement. The core challenge is that blog posts occupy a 'tricky intermediate point' in the attention economy: they require more investment than a tweet but less than a book. To remain relevant, feed readers must evolve to provide a predictable, non-dread-inducing environment that allows users to follow writers over time, preserving the context and personal connection that algorithmic feeds strip away in favor of raw, addictive content consumption."
+   }
+  ],
+  "room_line": "The failure of feed readers isn't a lack of technology, but a failure to design for the human tendency to view unread items as a list of chores rather than a menu of opportunities.",
+  "tags": [
+   "RSS",
+   "Social media",
+   "Attention economy",
+   "User interface design",
+   "Algorithmic curation"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 7.0,
+  "image": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
+  "author": "Dynomight"
+ },
+ {
+  "id": "eb686aa89bc7",
+  "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+  "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+  "headline": "California bans life and disability insurers from using genetic data for underwriting",
+  "source": "STAT",
+  "topic": "science",
+  "topic_name": "Science & Medicine",
+  "words": 1160,
+  "minutes": 5,
+  "bullets": [
+   {
+    "point": "California's new Safeguarding Genetic Information Act prohibits life, long-term care, and non-health disability insurers from using genetic data to determine eligibility or premiums.",
+    "detail": "Effective January 1, this legislation makes California the second state, following Florida, to close significant loopholes left by the 2008 federal Genetic Information Nondiscrimination Act (GINA). While GINA prevents employers and health insurers from using genetic information, it explicitly excludes life, long-term care, and disability insurance. Sharon Terry, an architect of GINA, noted that these exclusions were necessary compromises to secure federal passage in 2008. California\u2019s move signals a shift toward stronger state-level protections as genetic testing becomes routine in clinical care. The American Council of Life Insurers (ACLI) opposed the bill, arguing that access to complete medical records is essential for accurate risk assessment, as these policies are typically long-term and cannot be repriced once issued. Industry groups are instead pushing for a model act from the National Conference of Insurance Legislators (NCOIL), which allows insurers to access genetic data found in medical records if the applicant provides consent."
+   },
+   {
+    "point": "The integration of polygenic risk scores and routine sequencing into standard clinical care is intensifying the debate over genetic privacy and insurance underwriting.",
+    "detail": "Genetic testing is evolving beyond rare, inherited conditions like BRCA mutations. Modern clinical practice increasingly utilizes polygenic risk scores to identify predispositions for complex, common diseases such as diabetes, Alzheimer\u2019s, and cardiac conditions. Furthermore, the rise of liquid biopsies for cancer screening and the potential for universal newborn sequencing mean that vast amounts of sensitive genetic data are becoming permanent fixtures in patient medical records. Anya Prince, a researcher at the University of Iowa College of Law, warns that as this data becomes ubiquitous, the current patchwork of state laws creates significant disparities in consumer protection. While some states require informed consent for insurers to access medical records, this is often a hollow safeguard; if an applicant refuses to share their records, the insurer can simply deny the policy application, leaving the consumer with no practical ability to protect their genetic privacy while still obtaining coverage."
+   },
+   {
+    "point": "A legislative battle is emerging between states adopting robust privacy protections and those favoring industry-friendly models that permit genetic data access.",
+    "detail": "The landscape of genetic privacy is currently a fragmented patchwork, with most states still permitting life insurers to use genetic information for underwriting if it appears in a patient's medical record. The National Conference of Insurance Legislators (NCOIL) has proposed a model act that clarifies insurers cannot require new genetic tests but may still access existing data in medical records. This model is supported by the insurance industry, which maintains that restricting access to this information could drive up costs and decrease accessibility for middle-income families. Conversely, states like Florida and California are setting a different precedent by enacting stronger bans. Researchers like Anya Prince are monitoring whether other states will follow the NCOIL framework or move toward the more restrictive, consumer-focused approach taken by California. As more states consider legislation in the coming year, the tension between maintaining affordable insurance risk pools and protecting individual genetic privacy remains a central, unresolved policy conflict."
+   }
+  ],
+  "room_line": "California\u2019s new law highlights the growing friction between the clinical utility of polygenic risk scores and the insurance industry's reliance on comprehensive medical underwriting.",
+  "tags": [
+   "Genetic Information Nondiscrimination Act",
+   "Genetic testing",
+   "Underwriting",
+   "Life insurance",
+   "Privacy law"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 7.0,
+  "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_188538682-1024x576.jpeg",
+  "author": "Megan Molteni"
+ },
+ {
+  "id": "3e6495278fa5",
+  "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+  "title": "Opinion: HIV prevention is being held back by American health policy",
+  "headline": "Regulatory gaps in insurance coverage threaten access to innovative HIV prevention therapies",
+  "source": "STAT",
+  "topic": "science",
+  "topic_name": "Science & Medicine",
+  "words": 775,
+  "minutes": 3,
+  "bullets": [
+   {
+    "point": "Insurers are inconsistently covering new PrEP formulations, creating administrative barriers that undermine the intent of the Affordable Care Act's preventive services mandate.",
+    "detail": "While the Affordable Care Act requires private health plans to cover USPSTF-recommended preventive services without cost-sharing, the implementation for HIV preexposure prophylaxis (PrEP) is failing. A 2026 review of 310 marketplace plans by the AIDS Institute revealed that 84% of plans failed to offer all available PrEP options without cost-sharing. Author Richard Hughes IV argues that current federal guidance is insufficient because it does not explicitly mandate coverage for subsequent FDA-approved formulations. This regulatory ambiguity allows insurers to engage in gatekeeping, often requiring patients to 'fail' on one formulation before accessing another. This creates a significant hurdle for patients, as the pipeline for PrEP is rapidly evolving from daily pills to twice-yearly injectables, with annual injectables and monthly oral options currently in phase 3 trials or under FDA review."
+   },
+   {
+    "point": "Medicare\u2019s coverage model provides a superior, more efficient framework for integrating new pharmaceutical innovations into clinical practice compared to private commercial insurance.",
+    "detail": "The author highlights Medicare Part B as a model for how health policy should adapt to rapid biopharmaceutical innovation. Under Part B, coverage for FDA-approved PrEP products is automatic and immediate; for instance, when lenacapavir was approved on June 18, 2025, Medicare coverage began the same day. To facilitate this, regulators utilized interim billing codes, allowing providers to submit claims before permanent, product-specific codes were finalized. This proactive approach contrasts sharply with the commercial market, where patients frequently face complex appeals processes to access the latest medical advancements. By aligning commercial coverage requirements with this Medicare-style prospective model, federal regulators could eliminate the current uncertainty that discourages provider adoption and complicates launch planning for life-saving preventive medications, ultimately ensuring that administrative hurdles do not impede public health progress."
+   },
+   {
+    "point": "Uncertainty in insurance coverage and payment policies creates a negative feedback loop that discourages further biopharmaceutical investment in HIV prevention research.",
+    "detail": "Beyond the immediate impact on patient access, the author emphasizes that inconsistent coverage policies threaten the long-term viability of the innovation pipeline. Biopharmaceutical companies rely on predictable, ascertainable markets to justify the significant R&D investment required for new drug development. When coverage is unpredictable or subject to arbitrary insurer gatekeeping, it limits the return on investment and hinders the ability to establish a product's real-world value. Hughes, drawing on his background in public policy at Moderna and as a lawyer, notes that innovation and public health gains are mutually reinforcing. If the U.S. health system fails to keep pace with scientific advancements, it risks discouraging companies from pursuing further improvements in HIV prevention. Consequently, the author calls for the Departments of Health and Human Services, Labor, and Treasury to take affirmative steps to guarantee that commercial coverage requirements automatically extend to all future FDA-approved PrEP formulations."
+   }
+  ],
+  "room_line": "The disconnect between rapid FDA approval of new PrEP formulations and lagging commercial insurance coverage is actively stifling both patient access and long-term R&D incentives.",
+  "tags": [
+   "Pre-exposure prophylaxis",
+   "Affordable Care Act",
+   "U.S. Preventive Services Task Force",
+   "Medicare (United States)",
+   "Health insurance",
+   "Pharmaceutical industry"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 7.0,
+  "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP24149806388570-1024x576.jpg",
+  "author": "Richard Hughes IV"
+ },
+ {
+  "id": "be776d8f8c53",
+  "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+  "title": "Could GLP-1s be a longevity drug \u2014 or is the hype ahead of the science?",
+  "headline": "Evaluating the scientific evidence for GLP-1 receptor agonists as longevity interventions",
+  "source": "NPR Topics: News",
+  "topic": "world",
+  "topic_name": "World & Politics",
+  "words": 1172,
+  "minutes": 5,
+  "bullets": [
+   {
+    "point": "Preclinical data in mice shows significant lifespan extension, but human efficacy for longevity remains unproven.",
+    "detail": "Research led by Danica Chen at UC Berkeley, published in Nature, demonstrated that GLP-1 treatment extended the lifespan of 20-month-old female mice by nearly 100 days, or approximately 12%. Crucially, the study compared GLP-1 treated mice against a control group subjected to caloric restriction. While both groups showed similar muscle function, the GLP-1 cohort outperformed the caloric-restriction group in cognition and blood sugar regulation. Some markers even improved beyond baseline levels, suggesting the drug may reverse age-related decline. However, Chen emphasizes that these findings are strictly limited to murine models. There is currently no guarantee that these physiological benefits will translate to human subjects, and researchers caution that the leap from rodent lifespan extension to human anti-aging therapy requires rigorous, long-term clinical validation."
+   },
+   {
+    "point": "Clinical trials are underway to investigate whether GLP-1s impact biological aging markers in humans.",
+    "detail": "Dr. Thomas Blackwell of the University of Texas Medical Branch is currently leading a clinical trial involving 90 participants to determine if tirzepatide affects molecular clocks, which serve as biomarkers for biological aging. Results are expected in mid-2027. This follows a post-hoc analysis by Michael Corley\u2019s group at UC San Diego, which observed a positive shift in biological clocks among patients with HIV after 32 weeks of GLP-1 treatment. While Corley describes this as a promising signal, he warns against over-extrapolation, noting that the data cannot yet predict long-term mortality outcomes. Furthermore, the potential for these drugs to treat age-related conditions is inconsistent; for instance, recent trials testing GLP-1s for early-stage Alzheimer\u2019s disease failed to show any therapeutic effect, highlighting the complexity of applying these metabolic drugs to broader aging processes."
+   },
+   {
+    "point": "Off-label use for longevity is growing despite a lack of evidence for healthy populations.",
+    "detail": "Despite the absence of clinical consensus, some private practitioners are already prescribing GLP-1s off-label to healthy patients with family histories of chronic disease, operating under the hypothesis that the drugs target underlying biological drivers of aging. Proponents argue that because GLP-1s positively affect multiple tissues and reduce systemic inflammation, they may function as broad-spectrum agents to stave off chronic illness. However, the scientific community remains skeptical of the current hype. Experts like Blackwell emphasize that while the drugs are effective for approved indications\u2014such as obesity, Type 2 diabetes, and sleep apnea\u2014claims regarding their ability to slow biological aging in otherwise healthy individuals are currently unsupported by rigorous human data. The medical community maintains that until large-scale, peer-reviewed human trials are completed, the use of these medications for longevity remains speculative."
+   }
+  ],
+  "room_line": "While the mouse data on GLP-1s and biological clocks is intriguing, we are still waiting on human trials to see if these metabolic effects actually translate into meaningful extensions of health span.",
+  "tags": [
+   "Glucagon-like peptide-1 receptor agonist",
+   "Longevity",
+   "Geroscience",
+   "Biological clock",
+   "Tirzepatide"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 7.0,
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2F02%2F5ec5fc024039a67cfddf756dbdb5%2Fnpr-gpl1-1226.jpg",
+  "author": "Will Stone"
+ },
+ {
+  "id": "34f0eba0c600",
+  "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+  "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "headline": "President Trump refuses to sign bipartisan AI chip export control legislation",
+  "source": "BBC News",
+  "topic": "world",
+  "topic_name": "World & Politics",
+  "words": 953,
+  "minutes": 4,
+  "bullets": [
+   {
+    "point": "President Trump will allow the Export Controls Modernization Act to pass without his signature, citing concerns over US-China relations and potential economic retaliation.",
+    "detail": "Despite a unanimous, veto-proof vote in Congress, President Trump has refused to sign the Export Controls Modernization Act, which aims to restrict the sale of semiconductor manufacturing equipment to China. Trump characterized the bill as 'hostile and insulting' to Beijing, arguing it could trigger a trade war and jeopardize agricultural exports like soya beans and corn. He further claimed the legislation would force China to accelerate its own domestic chip-making capabilities, ultimately harming American workers and national security. The President also expressed concern that the policy could make a Chinese military move on Taiwan 'inevitable.' By allowing the bill to move forward without his signature, Trump avoids a formal veto while distancing himself from a policy he believes threatens his goal of securing a 'brag-worthy' trade deal with President Xi Jinping."
+   },
+   {
+    "point": "The legislation faces significant international pushback from allies and industry leaders concerned about supply chain stability and national sovereignty.",
+    "detail": "The Export Controls Modernization Act has drawn criticism from the European Union and Japan, both of which argue the US is infringing upon their sovereign rights to conduct independent export controls. European Council President Ant\u00f3nio Costa noted the legislation intrudes on autonomous decision-making regarding national security. ASML, the Dutch manufacturer of advanced lithography machines, warned that the law could further disrupt global supply chains and exacerbate chip shortages. The legislation specifically targets older semiconductor manufacturing equipment and mandates strict tracking of products to prevent smuggling. Industry groups, including the EU Chamber of Commerce in China, have raised concerns that companies may face a 'double bind'\u2014risking US penalties for non-compliance while simultaneously facing retaliatory measures from Beijing. Furthermore, experts suggest that China could respond to these restrictions by tightening its near-monopoly on the processing of rare earth minerals, which are essential for global electronics production."
+   },
+   {
+    "point": "Trump\u2019s rhetoric regarding Taiwan and the legislative intent highlight a significant shift in US foreign policy and geopolitical strategy.",
+    "detail": "In his public opposition to the bill, President Trump made comments that appeared to categorize Taiwan as part of China, stating, 'Remember, almost all Chips are made in China (Taiwan!).' This marks a notable departure from long-standing US policy, which maintains a delicate balance by recognizing the government in Beijing while acting as Taiwan's primary security partner. Taiwanese authorities quickly rejected this framing, reiterating that Taiwan and the People's Republic of China are separate entities. The legislation itself was born from bipartisan concerns regarding AI dominance and reports of illegal chip diversion, including security anxieties linked to Nvidia CEO Jensen Huang. While the bill passed with a 331-0 vote in the House and unanimous support in the Senate, the President\u2019s refusal to sign it underscores a fundamental disagreement between the White House and Congress over whether economic weaponization is a viable tool for maintaining a technological edge over China."
+   }
+  ],
+  "room_line": "Trump\u2019s refusal to sign the chip export bill highlights a growing rift between his preference for bilateral trade deals and the bipartisan consensus in Congress to treat semiconductor supply chains as a hard-power national security issue.",
+  "tags": [
+   "Donald Trump",
+   "Semiconductor industry",
+   "Export control",
+   "China\u2013United States relations",
+   "Taiwan",
+   "Xi Jinping"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 7.0,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+  "author": "Nadine Yousif; Osmond Chia"
+ },
+ {
+  "id": "4841f6c2d157",
+  "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
+  "title": "Is Michael Burry Right About the A.I. Boom?",
+  "headline": "Michael Burry\u2019s Skeptical Analysis of the AI Infrastructure Boom and Market Stability",
+  "source": "The New Yorker",
+  "topic": "longform",
+  "topic_name": "Longform & Ideas",
+  "words": 5058,
+  "minutes": 22,
+  "bullets": [
+   {
+    "point": "Burry argues the AI industry is built on unsustainable 'circular financing' and artificial demand signals.",
+    "detail": "Burry contends that the AI ecosystem, particularly Nvidia, relies on interdependent financial arrangements where major tech firms (the hyperscalers) are both customers and recipients of investment from chipmakers. He highlights that in early 2026, a single customer accounted for 30% of Nvidia\u2019s accounts receivable, with just three customers representing 60%. Furthermore, he characterizes current AI adoption as 'management-mandated overconsumption' or 'token-maxxing' rather than organic market demand. He compares this to the telecom bubble of the late 1990s, where suppliers like Cisco saw valuations surge based on overbuilt infrastructure that eventually led to bankruptcies. Burry posits that the entire supply chain is underwriting the same set of optimistic assumptions, creating a fragile system where a slowdown from a single major customer could have catastrophic consequences for the chipmakers that currently drive the market\u2019s growth."
+   },
+   {
+    "point": "Questionable accounting practices and complex securitization structures mirror previous financial bubbles.",
+    "detail": "Beyond operational concerns, Burry points to specific accounting maneuvers used by tech giants to inflate reported profits. He notes that companies like Alphabet and Microsoft have extended asset depreciation periods from three years to six, a move he claims added billions to pre-tax income\u2014a tactic he associates with the collapse of WorldCom. Additionally, Burry draws a direct parallel to the 2008 subprime mortgage crisis by highlighting how data-center operators are funding projects through special-purpose vehicles. These loans are being bundled into asset-backed securities, rated by agencies, and sold to institutional investors. Burry argues that this financial engineering, which applies Wall Street wizardry to physical data-center infrastructure, mirrors the exact securitization structures he famously shorted two decades ago, suggesting that the market is ignoring systemic risks hidden within these complex financial instruments."
+   },
+   {
+    "point": "Burry maintains his bearish thesis on AI stocks despite recent market volatility and Nvidia\u2019s leadership changes.",
+    "detail": "Despite recent market swings and the reinstatement of Jensen Huang as CEO of Nvidia, Burry insists his core thesis remains unchanged. He views the leadership transition as a sign of operational weakness rather than a recovery, noting that a company of Nvidia's size should not be so dependent on a single individual. While Burry has occasionally traded Nvidia call options to capitalize on short-term price movements, he explicitly states these trades are based on cheap valuations rather than a change in his long-term outlook. He continues to publish detailed, forensic analyses on his Substack, 'Cassandra Unchained,' which has grown into a significant media platform. Critics, however, argue that his 'permabear' stance and apocalyptic predictions are either a lucrative business model or a strategy that risks causing followers to miss substantial market gains, labeling his consistent skepticism as a predictable, if occasionally profitable, contrarian exercise."
+   }
+  ],
+  "room_line": "Burry\u2019s critique of AI isn't just about the tech itself, but the circular financing and accounting maneuvers that mirror the structural risks of the 2008 housing bubble.",
+  "tags": [
+   "Michael Burry",
+   "Nvidia",
+   "Artificial intelligence",
+   "Subprime mortgage crisis",
+   "Dot-com bubble",
+   "Securitization"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 9.0,
+  "image": "https://media.newyorker.com/photos/6b2ab70149aa947b80df17ec/16:9/w_1280,c_limit/r50886_RD.jpg",
+  "author": "John Cassidy"
+ },
+ {
+  "id": "8d7d474335ca",
+  "url": "https://www.newyorker.com/magazine/2027/01/04/the-free-exercise-clause-and-the-rights-of-conscience-donald-drakeman-book-review",
+  "title": "An Originalist Says the Supreme Court Gets Religion Wrong",
+  "headline": "New Historical Research Challenges the Supreme Court\u2019s Originalist Interpretation of Religious Liberty",
+  "source": "The New Yorker",
+  "topic": "longform",
+  "topic_name": "Longform & Ideas",
+  "words": 2815,
+  "minutes": 12,
+  "bullets": [
+   {
+    "point": "Donald Drakeman\u2019s originalist scholarship argues that 'free exercise' historically referred exclusively to public worship, not a broad right to religious exemptions from generally applicable laws.",
+    "detail": "Using digital databases to analyze 17th and 18th-century texts, Drakeman found that 'free exercise of religion' was a specific term of art distinct from 'liberty of conscience.' While liberty of conscience allowed for private belief and observance, free exercise specifically authorized public worship, such as the right to build churches or hold services. Drakeman contends that the Framers\u2019 use of this specific phrase in the First Amendment was not intended to confer a general right to religiously motivated conduct outside of public worship. This interpretation contradicts the current Supreme Court\u2019s trajectory, which has increasingly used originalist arguments to shield religious individuals and organizations from neutral, generally applicable laws, such as nondiscrimination requirements or contraceptive-coverage mandates."
+   },
+   {
+    "point": "The Supreme Court\u2019s current religious-liberty jurisprudence relies on a broad interpretation of the First Amendment that may be historically inaccurate according to new archival evidence.",
+    "detail": "Conservative Justices like Samuel Alito have argued that the original public meaning of the free-exercise clause includes the right to religious exemptions from secular laws. However, Drakeman criticizes this approach as a 'grade school oversimplification' that parses words individually rather than treating the phrase as a historical term of art. If the Court were to adopt Drakeman\u2019s narrow reading, many recent consequential decisions\u2014such as those protecting religious objectors from nondiscrimination laws or vaccination mandates\u2014would lose their constitutional basis. Drakeman suggests that if the clause is limited to public worship, the Court should return the regulation of other religious conduct to state legislatures and Congress, similar to the logic used in the Dobbs decision regarding abortion rights."
+   },
+   {
+    "point": "The conflict between historical evidence and judicial outcomes creates a significant dilemma for the Court\u2019s self-described originalist Justices.",
+    "detail": "The Court faces an awkward position: if it follows the historical evidence presented by scholars like Drakeman, it may be forced to reverse course on rulings that align with conservative political goals. Conversely, ignoring this evidence risks undermining the Court\u2019s commitment to originalism. The article notes that originalists often disagree on how to recover the Constitution\u2019s fixed meaning, and new evidence does not guarantee a consensus. While Drakeman personally favors broad religious exemptions as a matter of policy, he argues that the Constitution does not mandate them. The Court is unlikely to abandon its current path, as Justices may argue that Drakeman\u2019s findings are inconclusive or that the historical context of the First Amendment implies a broader protection of conscience than his narrow definition of public worship suggests."
+   }
+  ],
+  "room_line": "Drakeman\u2019s new archival work suggests that if the Court were truly following the original public meaning of 'free exercise,' they might actually have to stop granting so many religious exemptions.",
+  "tags": [
+   "Supreme Court of the United States",
+   "Originalism",
+   "Free Exercise Clause",
+   "Donald L. Drakeman",
+   "Samuel Alito",
+   "Religious freedom in the United States"
+  ],
+  "ai": true,
+  "date": "2026-12-28",
+  "score": 7.0,
+  "image": "https://media.newyorker.com/photos/6b2588d5082dc4b798762a45/16:9/w_1280,c_limit/r50546.jpg",
+  "author": "Jeannie Suk Gersen"
+ }
+]

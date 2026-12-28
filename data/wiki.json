@@ -104,6 +104,12 @@
 "title": "Affirmative action in the United States",
 "url": "https://en.wikipedia.org/wiki/Affirmative_action_in_the_United_States"
 },
+"affordable-care-act": {
+"desc": "U.S. federal healthcare statute",
+"extract": "The Affordable Care Act (ACA), formally the Patient Protection and Affordable Care Act (PPACA) and informally known as Obamacare, is a landmark U.S. federal statute enacted by the 111th United States Congress and signed into law by President Barack Obama on March 23, 2010. Together with amendments made to it by the Health Care and Education Reconciliation Act of 2010, it represents the U.S. healthcare system's most significant regulatory overhaul and expansion of coverage since the enactment of Medicare and Medicaid in 1965. Most of the act remains in effect.",
+"title": "Affordable Care Act",
+"url": "https://en.wikipedia.org/wiki/Affordable_Care_Act"
+},
 "agentic-ai": {
 "desc": "Autonomous artificial intelligence agent",
 "extract": "An AI agent is an artificial intelligence system that can autonomously pursue goals, make decisions and take actions. Agentic AI contrasts with tool-like AI, which performs narrow, specific tasks. Examples of tool-like AI include non-agentic question-answering chatbots, which were common in 2023, and traditional machine learning algorithms.",
@@ -181,6 +187,12 @@
 "extract": "Algorithmic bias describes the systematic and repeatable harmful tendency in a computerized sociotechnical system to create \"unfair\" outcomes, such as \"privileging\" one category over another in ways that may or may not be different from the intended function of the algorithm.",
 "title": "Algorithmic bias",
 "url": "https://en.wikipedia.org/wiki/Algorithmic_bias"
+},
+"algorithmic-curation": {
+"desc": "Algorithmic selection of online media",
+"extract": "Algorithm curation is the selection of online media by technologies such as recommender systems and personalized search. Curation entails the selective sharing of online content and recommendations based on inferred interests. Curation algorithms implement different filter approaches, such as collaborative filtering and content-based filtering. Examples include search engine and social media products such as the Twitter feed, Facebook's News Feed, and Google Personalized Search.",
+"title": "Algorithmic curation",
+"url": "https://en.wikipedia.org/wiki/Algorithmic_curation"
 },
 "ali-khamenei": {
 "desc": "Supreme Leader of Iran from 1989 to 2026",
@@ -440,6 +452,12 @@
 "title": "Artificial intelligence in healthcare",
 "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
 },
+"artificial-intelligence-policy": {
+"desc": "",
+"extract": "Regulation of artificial intelligence is the development of public-sector policies and laws to promote and regulate artificial intelligence (AI). AI regulation has become an increasingly important issue in jurisdictions worldwide, alongside guidance developed by organizations without direct enforcement power, such as the IEEE, IPIE, and OECD.",
+"title": "Regulation of artificial intelligence",
+"url": "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
+},
 "artificial-neural-network": {
 "desc": "Computational model used in machine learning",
 "extract": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks.",
@@ -457,6 +475,12 @@
 "extract": "Arvind Subramanian is an Indian economist and the former Chief Economic Advisor to the Government of India, having served from 16 October 2014 to 20 June 2018. Subramanian is currently a Senior Fellow at the Watson Institute for International and Public Affairs at Brown University. He previously served as Professor of Economics at Ashoka University and a Senior Fellow at the Peterson Institute for International Economics and Center for Global Development.",
 "title": "Arvind Subramanian",
 "url": "https://en.wikipedia.org/wiki/Arvind_Subramanian"
+},
+"asml-holding": {
+"desc": "Dutch photolithography company",
+"extract": "ASML Holding N.V. is a Dutch multinational technology company that develops and manufactures photolithography machines used to produce integrated circuits. It is the largest supplier to the semiconductor industry and, as of 2026, the world's only commercial manufacturer of extreme ultraviolet (EUV) lithography machines, which are required to manufacture the most advanced semiconductor chips. As of November\u00a02026, ASML had a market capitalization of approximately US$515 billion, making it Europe's largest technology company and one of its most valuable companies overall.",
+"title": "ASML",
+"url": "https://en.wikipedia.org/wiki/ASML"
 },
 "asp-net": {
 "desc": "Open-source web application framework",
@@ -718,6 +742,9 @@
 "extract": "Biological anthropology, also known as physical anthropology, is a natural science discipline concerned with the biological and behavioral aspects of human beings, their extinct hominin ancestors, and related non-human primates, particularly from an evolutionary perspective. This subfield of anthropology systematically studies human beings from a biological perspective.",
 "title": "Biological anthropology",
 "url": "https://en.wikipedia.org/wiki/Biological_anthropology"
+},
+"biological-clock": {
+"missing": true
 },
 "biomedical-sciences": {
 "desc": "Application of science to healthcare",
@@ -1832,6 +1859,12 @@
 "title": "Doctor of Philosophy",
 "url": "https://en.wikipedia.org/wiki/Doctor_of_Philosophy"
 },
+"donald-l-drakeman": {
+"desc": "American businessman and academic",
+"extract": "Donald Lee Drakeman is an American entrepreneur, venture capitalist, business executive, academic, and scholar based in South Carolina.",
+"title": "Donald L. Drakeman",
+"url": "https://en.wikipedia.org/wiki/Donald_L._Drakeman"
+},
 "donald-trump": {
 "desc": "President of the United States (2017\u20132021; since 2025)",
 "extract": "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.",
@@ -1849,6 +1882,12 @@
 "extract": "Donanemab, sold under the brand name Kisunla, is a monoclonal antibody used for the treatment of Alzheimer's disease. It has no clinically significant effect in the treatment of Alzheimer's disease.",
 "title": "Donanemab",
 "url": "https://en.wikipedia.org/wiki/Donanemab"
+},
+"dot-com-bubble": {
+"desc": "Tech stock speculative craze, c. 1995\u20132003",
+"extract": "The dot-com bubble was a stock market bubble that developed during the late 1990s and peaked on March\u00a010, 2000. This period of market growth coincided with the widespread adoption of the World Wide Web and the Internet, resulting in a dispensation of available venture capital and the rapid growth of valuations in new dot-com startups. Between 1995 and its peak in March 2000, investments in the Nasdaq Composite stock market index rose by 600%, only to fall 78% from its peak by October 2002, giving up all its gains during the bubble.",
+"title": "Dot-com bubble",
+"url": "https://en.wikipedia.org/wiki/Dot-com_bubble"
 },
 "double-asteroid-redirection-test": {
 "desc": "2021 NASA planetary defense mission",
@@ -2318,6 +2357,12 @@
 "title": "Exposure therapy",
 "url": "https://en.wikipedia.org/wiki/Exposure_therapy"
 },
+"extreme-ultraviolet-lithography": {
+"desc": "Lithography using 13.5 nm UV light",
+"extract": "Extreme ultraviolet lithography is a technology used in the semiconductor industry for manufacturing integrated circuits (ICs). It is a type of photolithography that uses 13.5\u00a0nm extreme ultraviolet (EUV) light to create intricate patterns on semiconductor substrates.",
+"title": "EUV lithography",
+"url": "https://en.wikipedia.org/wiki/EUV_lithography"
+},
 "ezekiel-emanuel": {
 "desc": "American oncologist and bioethicist (born 1957)",
 "extract": "Ezekiel Jonathan \"Zeke\" Emanuel is an American oncologist and bioethicist. He is a senior fellow at the Center for American Progress. He is the current Vice Provost for Global Initiatives at the University of Pennsylvania and chair of the Department of Medical Ethics and Health Policy. Previously, Emanuel served as the Diane and Robert Levy University Professor at Penn. He holds a joint appointment at the University of Pennsylvania School of Medicine and the Wharton School and was formerly an associate professor at the Harvard Medical School until 1998 when he joined the National Institutes of Health.",
@@ -2350,6 +2395,12 @@
 },
 "far-right-politics-in-europe": {
 "missing": true
+},
+"fastest-known-time": {
+"desc": "Speed record",
+"extract": "A fastest known time (FKT) is the speed record for a running, hiking, or cycling route. Unlike most endurance sports competitions such as marathon world records, FKTs are self-organized and done alone or in small groups. FKTs are most popular on long trails suitable for thru-hiking or ultramarathon trail running such as the Appalachian Trail, the Pennine Way, and the John Muir Trail.",
+"title": "Fastest known time",
+"url": "https://en.wikipedia.org/wiki/Fastest_known_time"
 },
 "fearless-fund": {
 "missing": true
@@ -2413,6 +2464,12 @@
 "extract": "\nFine motor skill or dexterity is the coordination of small muscles in movement with the eyes, hands and fingers. The complex levels of manual dexterity that humans exhibit can be related to the nervous system. Fine motor skills aid in the growth of intelligence and develop continuously throughout the stages of human development.",
 "title": "Fine motor skill",
 "url": "https://en.wikipedia.org/wiki/Fine_motor_skill"
+},
+"finland": {
+"desc": "Country in Northern Europe",
+"extract": "Finland, officially the Republic of Finland, is a Nordic country in Northern Europe. It borders Sweden to the northwest, Norway to the north, and Russia to the east, with the Gulf of Bothnia to the west and the Gulf of Finland to the south, opposite Estonia. Its capital and largest city is Helsinki. Finland has a population of 5.7 million. The official languages are Finnish and Swedish, the mother tongues of 83.5 percent and 5.0 percent of the population, respectively. Finland's climate varies from humid continental in the south to boreal in the north. Its land is predominantly covered by boreal forest, with over 180,000 recorded lakes.",
+"title": "Finland",
+"url": "https://en.wikipedia.org/wiki/Finland"
 },
 "fiscal-policy-of-the-united-states": {
 "desc": "",
@@ -2530,6 +2587,12 @@
 "extract": "Franklin Patrick Herbert Jr. was an American science fiction author, best known for his 1965 novel Dune and its five sequels. He also wrote short stories and worked as a newspaper journalist, photographer, book reviewer, ecological consultant, and lecturer.",
 "title": "Frank Herbert",
 "url": "https://en.wikipedia.org/wiki/Frank_Herbert"
+},
+"free-exercise-clause": {
+"desc": "Prohibits the U.S. Congress from prohibiting freedom of religion",
+"extract": "The Free Exercise Clause accompanies the Establishment Clause of the First Amendment to the United States Constitution. The Establishment Clause and the Free Exercise Clause together read:Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof...",
+"title": "Free Exercise Clause",
+"url": "https://en.wikipedia.org/wiki/Free_Exercise_Clause"
 },
 "free-solo-climbing": {
 "desc": "Form of climbing without protection",
@@ -2663,6 +2726,18 @@
 "title": "Generative AI",
 "url": "https://en.wikipedia.org/wiki/Generative_AI"
 },
+"genetic-information-nondiscrimination-act": {
+"desc": "Anti-discrimination act in the US",
+"extract": "The Genetic Information Nondiscrimination Act of 2008, is an Act of Congress in the United States designed to prohibit some types of genetic discrimination. The act bars the use of genetic information in health insurance and employment: it prohibits group health plans and health insurers from denying coverage to a healthy individual or charging that person higher premiums based solely on a genetic predisposition to developing a disease in the future, and it bars employers from using individuals' genetic information when making hiring, firing, job placement, or promotion decisions. Senator Ted Kennedy called it the \"first major new civil rights bill of the new century.\" The Act contains amend",
+"title": "Genetic Information Nondiscrimination Act",
+"url": "https://en.wikipedia.org/wiki/Genetic_Information_Nondiscrimination_Act"
+},
+"genetic-testing": {
+"desc": "Medical test to identify changes in DNA or chromosomes",
+"extract": "Genetic testing, also known as DNA testing, is used to identify changes in DNA sequence or chromosome structure. Genetic testing can also include measuring the results of genetic changes, such as RNA analysis as an output of gene expression, or through biochemical analysis to measure specific protein output. In a medical setting, genetic testing can be used to diagnose or rule out suspected genetic disorders, predict risks for specific conditions, or gain information that can be used to customize medical treatments based on an individual's genetic makeup. Genetic testing can also be used to determine biological relatives, such as a child's biological parentage through DNA paternity testing, ",
+"title": "Genetic testing",
+"url": "https://en.wikipedia.org/wiki/Genetic_testing"
+},
 "genetically-modified-mosquito": {
 "desc": "Insect that has been genetically modified",
 "extract": "A genetically modified (GM) insect is an insect that has been genetically modified, either through mutagenesis, or more precise processes of transgenesis, or cisgenesis. Motivations for using GM insects include biological research purposes and genetic pest management. Genetic pest management capitalizes on recent advances in biotechnology and the growing repertoire of sequenced genomes in order to control pest populations, including insects. Insect genomes can be found in genetic databases such as NCBI, and databases more specific to insects such as FlyBase, VectorBase, and BeetleBase. There is an ongoing initiative started in 2011 to sequence the genomes of 5,000 insects and other arthropod",
@@ -2717,6 +2792,12 @@
 "title": "German military administration in occupied France during World War II",
 "url": "https://en.wikipedia.org/wiki/German_military_administration_in_occupied_France_during_World_War_II"
 },
+"geroscience": {
+"desc": "",
+"extract": "Geroscience is an interdisciplinary field of biomedical research that studies the biological mechanisms of aging and their relationship to chronic disease, age-related conditions, functional decline, and healthspan.",
+"title": "Geroscience",
+"url": "https://en.wikipedia.org/wiki/Geroscience"
+},
 "glacier": {
 "desc": "Persistent body of ice that moves downhill under its own weight",
 "extract": "A glacier is a persistent body of natural ice, a form of\nrock, that is constantly moving under its own weight. A glacier forms where the accumulation of snow exceeds its ablation over many years, often centuries. It slowly flows and deforms under stresses induced by gravity, undergoing both ductile and brittle deformation, and acquiring distinguishing surface features, such as crevasses and seracs. As a glacier moves, it abrades underlying rock and debris to create glacial landforms, such as cirques, moraines, and fjords. Although a glacier may flow into a body of water, and can include ice shelves and ice tongues, it originates only on land and is distinct from the much thinner sea ice and ",
@@ -2747,6 +2828,12 @@
 "title": "GLP-1 receptor agonist",
 "url": "https://en.wikipedia.org/wiki/GLP-1_receptor_agonist"
 },
+"god-bless-america": {
+"desc": "1938 American patriotic song by Irving Berlin",
+"extract": "\"God Bless America\" is an American patriotic song written by Irving Berlin in 1918 and revised in 1938. The song is structured as a solemn prayer, asking for God's blessing and guidance for the United States. While originally written during World War I, it gained widespread popularity in 1938 when it was introduced as a \"peace song\" on an Armistice Day radio broadcast, sung by Kate Smith, who subsequently made it her signature song.",
+"title": "God Bless America",
+"url": "https://en.wikipedia.org/wiki/God_Bless_America"
+},
 "golan-heights": {
 "desc": "Syrian plateau occupied by Israel",
 "extract": "The Golan Heights, or simply the Golan, is a basaltic plateau at the southwest corner of Syria, the majority of which has been occupied and administered by Israel since the 1967 Six-Day War. It is bordered by the Yarmouk River in the south, the Sea of Galilee and Hula Valley in the west, the Anti-Lebanon Mountains with Mount Hermon in the north and Wadi Raqqad (Ruqqad) in the east, with an alternative definition having it stretch further east, up to Wadi 'Allan. It hosts vital water sources that feed the Hasbani River and the Jordan River. Two thirds of the area was depopulated following the 1967 Six-Day War and later effectively annexed in 1981. In 2019, during the first Trump administratio",
@@ -2770,6 +2857,12 @@
 "extract": "Google Research is the research division of Google, a subsidiary of Alphabet. According to its official website, Google Research publishes findings, releases open-source software, and applies research results within Google products and services as well as within the wider scientific community.",
 "title": "Google Research",
 "url": "https://en.wikipedia.org/wiki/Google_Research"
+},
+"gopro": {
+"desc": "American technology company",
+"extract": "GoPro, Inc. is an American technology company founded in 2002 by Nick Woodman that went public in 2014 on the Nasdaq stock exchange under the ticker GPRO. It manufactures action cameras and develops its own mobile apps and video-editing software. GoPro cameras are widely used for adventure sports, travel recording, and outdoor activities. Founded as Woodman Labs, Inc, the company is based in San Mateo, California.",
+"title": "GoPro",
+"url": "https://en.wikipedia.org/wiki/GoPro"
 },
 "government-pension-fund-of-norway": {
 "desc": "Norwegian sovereign-wealth fund",
@@ -2812,6 +2905,12 @@
 "extract": "Grid energy storage, also known as large-scale energy storage, is a set of technologies connected to the electrical power grid that store energy for later use. These systems help balance supply and demand by storing excess electricity from variable renewables such as solar and inflexible sources like nuclear power, releasing it when needed. They further provide essential grid services, such as helping to restart the grid after a power outage.",
 "title": "Grid energy storage",
 "url": "https://en.wikipedia.org/wiki/Grid_energy_storage"
+},
+"grief": {
+"desc": "Response to loss in humans and other animals",
+"extract": "Grief is the response to the loss of something deemed important, in particular the death of a person or animal to which a bond or affection was formed. Although conventionally focused on the emotional response to loss, grief also has physical, cognitive, behavioral, social, cultural, spiritual, political and philosophical dimensions. While the terms are often used interchangeably, bereavement refers to the state of loss, while grief is the reaction to that loss.",
+"title": "Grief",
+"url": "https://en.wikipedia.org/wiki/Grief"
 },
 "gross-domestic-product": {
 "desc": "Total market value of goods and services produced within a country",
@@ -2884,6 +2983,12 @@
 "extract": "Harold Eliot Varmus is an American Nobel Prize-winning scientist. He is currently the Lewis Thomas University Professor of Medicine at Weill Cornell Medicine and a senior associate at the New York Genome Center.",
 "title": "Harold E. Varmus",
 "url": "https://en.wikipedia.org/wiki/Harold_E._Varmus"
+},
+"hbo": {
+"desc": "American pay television network",
+"extract": " Home Box Office (HBO) is an American premium television network and service, which is the flagship property of namesake parent Home Box Office, Inc., a subsidiary of Skydance. Programming featured on the service consists primarily of theatrically released motion pictures and original television programs as well as made-for-cable movies, documentaries, occasional comedy, and concert specials, and periodic interstitial programs.",
+"title": "HBO",
+"url": "https://en.wikipedia.org/wiki/HBO"
 },
 "health-care-fraud": {
 "desc": "Defrauding of a health insurer",
