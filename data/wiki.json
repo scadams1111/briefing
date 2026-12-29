@@ -44,6 +44,12 @@
 "title": "Academic freedom",
 "url": "https://en.wikipedia.org/wiki/Academic_freedom"
 },
+"accountability": {
+"desc": "Concept of responsibility in ethics, governance and decision-making",
+"extract": "Accountability is a state of being often equated with answerability, culpability, liability, and the expectation of account-giving.",
+"title": "Accountability",
+"url": "https://en.wikipedia.org/wiki/Accountability"
+},
 "adaptation": {
 "desc": "Evolutionary process",
 "extract": "In biology, adaptation has three related meanings. Firstly, it is the dynamic evolutionary process of natural selection that fits organisms to their environment, enhancing their evolutionary fitness. Secondly, it is a state reached by the population during that process. Thirdly, it is a phenotypic trait or adaptive trait, with a functional role in each individual organism, that is maintained and has evolved through natural selection.",
@@ -88,6 +94,12 @@
 "extract": "The Advanced Research Projects Agency for Health (ARPA-H) is an agency within the United States Department of Health and Human Services. Its mission is to \"make pivotal investments in break-through technologies and broadly applicable platforms, capabilities, resources, and solutions that have the potential to transform important areas of medicine and health for the benefit of all patients and that cannot readily be accomplished through traditional research or commercial activity.\"",
 "title": "Advanced Research Projects Agency for Health",
 "url": "https://en.wikipedia.org/wiki/Advanced_Research_Projects_Agency_for_Health"
+},
+"adventure-travel": {
+"desc": "Type of tourism",
+"extract": "Adventure travel is a type of tourism, involving exploration or travel with a certain degree of risk, and which may require special skills and physical exertion. In the United States, adventure tourism has seen growth in late 20th and early 21st century as tourists seek out-of-the-ordinary or \"roads less traveled\" vacations, but lack of a clear operational definition has hampered measurement of market size and growth. According to the U.S.-based Adventure Travel Trade Association, adventure travel may be any tourist activity that includes physical activity, a cultural exchange, and connection with outdoor activities and nature.",
+"title": "Adventure travel",
+"url": "https://en.wikipedia.org/wiki/Adventure_travel"
 },
 "adversarial-legalism": {
 "missing": true
@@ -239,6 +251,12 @@
 "title": "America First Committee",
 "url": "https://en.wikipedia.org/wiki/America_First_Committee"
 },
+"american-academy-of-pediatrics": {
+"desc": "American professional association",
+"extract": "The American Academy of Pediatrics (AAP) is the largest professional association of pediatricians in the United States. It is headquartered in Itasca, Illinois, and maintains an office in Washington, D.C. The AAP has published hundreds of policy statements, ranging from advocacy issues to practice recommendations.",
+"title": "American Academy of Pediatrics",
+"url": "https://en.wikipedia.org/wiki/American_Academy_of_Pediatrics"
+},
 "american-cancer-society": {
 "desc": "Nonprofit organization",
 "extract": "The American Cancer Society (ACS) is a nationwide non-profit organization dedicated to eliminating cancer. The ACS publishes the journals Cancer, CA: A Cancer Journal for Clinicians and Cancer Cytopathology.",
@@ -265,6 +283,12 @@
 "extract": "Amusia, also called being tone-deaf, is a musical disorder that appears mainly as a defect in processing pitch but also encompasses musical memory and recognition. Two main classifications of amusia exist: acquired amusia, which occurs as a result of brain damage, and congenital amusia, which results from a music-processing anomaly present since birth.",
 "title": "Amusia",
 "url": "https://en.wikipedia.org/wiki/Amusia"
+},
+"andalusia": {
+"desc": "Autonomous community of Spain",
+"extract": "Andalusia is the southernmost autonomous community in Peninsular Spain, located in the south of the Iberian Peninsula, in southwestern Europe. With a population of 8,757,649 in an area of 87,598.86 square kilometres (33,822.11\u00a0sq\u00a0mi) as of 2026, it is the most populous and the second-largest autonomous community in the country. It is officially recognized as a historical nationality and a national reality. The territory is divided into eight provinces: Almer\u00eda, C\u00e1diz, C\u00f3rdoba, Granada, Huelva, Ja\u00e9n, M\u00e1laga, and Sevilla. Its capital city is Sevilla, while the seat of its High Court of Justice is the city of Granada.",
+"title": "Andalusia",
+"url": "https://en.wikipedia.org/wiki/Andalusia"
 },
 "andrew-wiles": {
 "desc": "British mathematician who proved Fermat's Last Theorem",
@@ -659,6 +683,9 @@
 "title": "Baltimore",
 "url": "https://en.wikipedia.org/wiki/Baltimore"
 },
+"bamboo-health": {
+"missing": true
+},
 "barack-obama": {
 "desc": "President of the United States from 2009 to 2017",
 "extract": "Barack Hussein Obama II is an American retired politician who was the 44th president of the United States from 2009 to 2017. A member of the Democratic Party, he was the first African American to serve as president. Obama served as an Illinois state senator from 1997 to 2004 and represented Illinois in the United States Senate from 2005 to 2008.",
@@ -715,6 +742,12 @@
 "extract": "Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026. Buffett personally owned 38.4% of the Class A voting shares of Berkshire Hathaway, representing a 15.1% overall economic interest in the company.",
 "title": "Berkshire Hathaway",
 "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+},
+"bernie-sanders": {
+"desc": "American politician and activist (born 1941)",
+"extract": "Bernard Sanders is an American politician and activist serving as the senior United States senator from Vermont, a seat he has held since 2007. He is the longest-serving independent in U.S. congressional history, but maintains a close relationship with the Democratic Party, having caucused with House and Senate Democrats for most of his congressional career and sought the party's presidential nomination in 2016 and 2020. Ideologically a democratic socialist, Sanders is regarded as one of the leading figures of the 21st-century American progressive movement.",
+"title": "Bernie Sanders",
+"url": "https://en.wikipedia.org/wiki/Bernie_Sanders"
 },
 "big-bend-national-park": {
 "desc": "U.S. national park located in West Texas, bordering Mexico",
@@ -944,6 +977,12 @@
 "title": "BYD Company",
 "url": "https://en.wikipedia.org/wiki/BYD_Company"
 },
+"c-thi-nguyen": {
+"desc": "American philosopher",
+"extract": "C. Thi Nguyen is an American philosopher and academic. Known for his work on the philosophy of games, he is a professor of philosophy at the University of Utah.",
+"title": "C. Thi Nguyen",
+"url": "https://en.wikipedia.org/wiki/C._Thi_Nguyen"
+},
 "cadillac-desert": {
 "desc": "1986 nonfiction book by Marc Reisner",
 "extract": "Cadillac Desert: The American West and Its Disappearing Water  is a 1986 American history book by Marc Reisner about land development and water policy in the western United States. The book largely focuses on the history of two federal agencies, the Bureau of Reclamation and the U.S. Army Corps of Engineers, and their struggles to remake the American West in ways to satisfy national settlement and energy generation goals. The book concludes that the development-driven policies, formed when settling the West was the country's main concern, have had serious long-term negative effects on the environment and water quantity.",
@@ -970,6 +1009,12 @@
 },
 "candel-therapeutics": {
 "missing": true
+},
+"capital-expenditure": {
+"desc": "Costs associated with 'fixed assets'",
+"extract": "Capital expenditure or capital expense is the money an organization or corporate entity spends to buy or improve its fixed assets, such as buildings, vehicles, equipment or land. It is considered a capital expenditure when funds are spent to purchase a new asset or to extend the useful life of existing assets, such as major structural repairs or upgrades.",
+"title": "Capital expenditure",
+"url": "https://en.wikipedia.org/wiki/Capital_expenditure"
 },
 "capitalism": {
 "desc": "Economic system based on private ownership",
@@ -1430,6 +1475,12 @@
 "title": "Consumer spending",
 "url": "https://en.wikipedia.org/wiki/Consumer_spending"
 },
+"controlled-substances-act": {
+"desc": "United States drug-regulating law",
+"extract": "The Controlled Substances Act (CSA) is the statute establishing federal U.S. drug policy under which the manufacture, importation, possession, use, and distribution of certain substances is regulated. It was passed by the 91st United States Congress as Title II of the Comprehensive Drug Abuse Prevention and Control Act of 1970 and signed into law by President Richard Nixon. The Act also served as the national implementing legislation for the Single Convention on Narcotic Drugs.",
+"title": "Controlled Substances Act",
+"url": "https://en.wikipedia.org/wiki/Controlled_Substances_Act"
+},
 "convention-on-biological-diversity": {
 "desc": "Multilateral environmental agreement",
 "extract": "The Convention on Biological Diversity (CBD), known informally as the Biodiversity Convention, is a multilateral treaty. The Convention has three main goals: the conservation of biological diversity ; the sustainable use of its components; and the fair and equitable sharing of benefits arising from genetic resources. Its objective is to develop national strategies for the conservation and sustainable use of biological diversity, and it is often seen as the key document regarding sustainable development.",
@@ -1772,6 +1823,12 @@
 "title": "Medical error",
 "url": "https://en.wikipedia.org/wiki/Medical_error"
 },
+"dietary-supplement": {
+"desc": "Product providing additional nutrients",
+"extract": "A dietary supplement is a manufactured product intended to supplement a person's diet in the form of a pill, capsule, tablet, powder, or liquid. A supplement can provide nutrients that are either extracted from food sources or are synthesized. The classes of nutrient compounds in supplements include vitamins, minerals, fiber, fatty acids, and amino acids. Dietary supplements may also contain substances that have not been confirmed as being essential to life, such as plant pigments or polyphenols, and so, by definition, are not necessarily nutrients. However, they may still be marketed as having a beneficial biological effect. Animals can also be a source of supplement ingredients; for exampl",
+"title": "Dietary supplement",
+"url": "https://en.wikipedia.org/wiki/Dietary_supplement"
+},
 "digital-detox": {
 "desc": "Process of not using digital devices",
 "extract": "A digital detox is a deliberate break from digital devices to mitigate screen overuse and promote offline activities. Emerging in response to increasing technology use, the practice addresses concerns about screen addiction's impact on health and mental well-being. Detox approaches range from setting limits on device usage to complete abstinence, sometimes supported by dedicated retreats or travel packages. Though digital detoxes have shown positive effects on focus, relationships, and overall well-being, they may also raise social pressures and fear of missing out (FOMO).",
@@ -2077,6 +2134,12 @@
 "extract": "Effective altruism (EA) is a 21st-century philosophical and social movement that advocates impartially calculating benefits and prioritizing causes to provide the greatest good. Proponents describe the movement as \"using evidence and reason to figure out how to benefit others as much as possible, and taking action on that basis\".\nPeople who pursue the goals of effective altruism, who are sometimes called effective altruists, follow a variety of approaches, such as donating to charities and choosing careers, with the goal of maximising positive impact. The movement has spurred the creation of research centers, advisory organizations, and charities, which have collectively directed billions of",
 "title": "Effective altruism",
 "url": "https://en.wikipedia.org/wiki/Effective_altruism"
+},
+"egypt": {
+"desc": "Country in North Africa",
+"extract": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula. It is bordered by the Mediterranean Sea to the north, Palestine and Israel to the northeast, the Red Sea to the east, Sudan and the Sahara to the south, and Libya to the west. The Gulf of Aqaba in the northeast separates Egypt from Jordan and Saudi Arabia. Cairo is the capital, largest city, and leading cultural centre, while Alexandria is the second-largest city and an important hub of industry and tourism. With over 107 million inhabitants, Egypt is the most populous country in the Arab world, third-most populous country in Africa, and 15t",
+"title": "Egypt",
+"url": "https://en.wikipedia.org/wiki/Egypt"
 },
 "el-capitan": {
 "desc": "Vertical rock formation in Yosemite National Park, California, US",
