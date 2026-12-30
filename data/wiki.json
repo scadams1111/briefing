@@ -245,6 +245,12 @@
 "title": "Alzheimer's disease",
 "url": "https://en.wikipedia.org/wiki/Alzheimer's_disease"
 },
+"amasa-stone": {
+"desc": "American industrialist",
+"extract": "Amasa Stone, Jr. was an American industrialist who is best remembered for having created a regional railroad empire centered in the U.S. state of Ohio from 1860 to 1883. He gained fame in New England in the 1840s for building hundreds of bridges, most of them Howe truss bridges. After moving into railroad construction in 1848, Stone moved to Cleveland, Ohio, in 1850. Within four years he was a director of the Cleveland, Columbus and Cincinnati Railroad and the Cleveland, Painesville and Ashtabula Railroad. The latter merged with the Lake Shore and Michigan Southern Railway, of which Stone was appointed director. Stone was also a director or president of numerous railroads in Ohio, New York, ",
+"title": "Amasa Stone",
+"url": "https://en.wikipedia.org/wiki/Amasa_Stone"
+},
 "america-first-committee": {
 "desc": "American isolationist group prior to World War II",
 "extract": "The America First Committee (AFC) was an American isolationist pressure group against the United States' entry into World War II. Launched in September 1940, it surpassed 800,000 members in 450 chapters at its peak. The AFC principally supported isolationism for its own sake, and its varied coalition included Republicans, Democrats, Progressives, farmers, industrialists, communists, anti-communists, students, and journalists \u2013 however, it was controversial for the antisemitic and pro-fascist views of some of its most prominent speakers, leaders, and members.",
@@ -401,6 +407,12 @@
 "title": "Apple silicon",
 "url": "https://en.wikipedia.org/wiki/Apple_silicon"
 },
+"application-programming-interface": {
+"desc": "Connection between computers or programs",
+"extract": "An application programming interface (API) is a connection between computers or between computer programs. It is a type of software interface, offering a service to other pieces of software. A document or standard that describes how to build such a connection or interface is called an API specification. A computer system that meets this standard is said to implement or expose an API. The term API may refer either to the specification or to the implementation.",
+"title": "API",
+"url": "https://en.wikipedia.org/wiki/API"
+},
 "aral-sea": {
 "desc": "Lake in Kazakhstan and Uzbekistan",
 "extract": "The Aral Sea was an endorheic salt lake lying between Kazakhstan to its north and Uzbekistan to its south, which began shrinking in the 1950s and had largely dried up into desert by 2007. It was in the Aktobe and Kyzylorda regions of Kazakhstan and the Karakalpakstan autonomous region of Uzbekistan. The name roughly translates from Mongolic and Turkic languages to \"Sea of Islands\", a reference to the large number of islands that once dotted its waters. The Aral Sea drainage basin encompasses Uzbekistan and parts of Afghanistan, Iran, Kazakhstan, Kyrgyzstan, Tajikistan, and Turkmenistan.",
@@ -499,6 +511,12 @@
 "extract": "Arvind Subramanian is an Indian economist and the former Chief Economic Advisor to the Government of India, having served from 16 October 2014 to 20 June 2018. Subramanian is currently a Senior Fellow at the Watson Institute for International and Public Affairs at Brown University. He previously served as Professor of Economics at Ashoka University and a Senior Fellow at the Peterson Institute for International Economics and Center for Global Development.",
 "title": "Arvind Subramanian",
 "url": "https://en.wikipedia.org/wiki/Arvind_Subramanian"
+},
+"ashtabula-river-railroad-disaster": {
+"desc": "1876 railroad bridge collapse in Ohio",
+"extract": "The Ashtabula River railroad disaster was caused by the collapse of a bridge over the Ashtabula River near the town of Ashtabula, Ohio, in the United States on Friday, December 29, 1876. The Pacific Express, a train of the Lake Shore and Michigan Southern Railway, was passing over the bridge as it collapsed, falling into the icy river. All but the lead locomotive plunged into the river. The train's oil lanterns and coal-fired heating stoves set the wooden cars alight. Firefighters declined to extinguish the flames, leaving individuals to try to pull survivors from the wreck. Many who survived the crash burned to death in the wreckage. The accident killed approximately 92 of the 160 people ab",
+"title": "Ashtabula River railroad disaster",
+"url": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster"
 },
 "asml-holding": {
 "desc": "Dutch photolithography company",
@@ -652,6 +670,18 @@
 "extract": "Automation describes a wide range of technologies that reduce human intervention in processes, mainly by predetermining decision criteria, subprocess relationships, and related actions, as well as embodying those predeterminations in machines. Automation has been achieved by various means including mechanical, hydraulic, pneumatic, electrical, electronic devices, and computers, usually in combination. Complicated systems, such as modern factories, airplanes, and ships typically use combinations of all of these techniques. The benefits of automation includes labor savings, reducing waste, savings in electricity costs, savings in material costs, and improvements to quality, accuracy, and preci",
 "title": "Automation",
 "url": "https://en.wikipedia.org/wiki/Automation"
+},
+"automation-bias": {
+"desc": "Propensity for humans to favor suggestions from automated decision-making systems",
+"extract": "Automation bias is the propensity for humans to favor suggestions from automated decision-making systems and to ignore contradictory information made without automation, even if it is correct. Automation bias stems from the social psychology literature that found a bias in human-human interaction that showed that people assign more positive evaluations to decisions made by humans than to a neutral object. The same type of positivity bias has been found for human-automation interaction, where the automated decisions are rated more positively than neutral.",
+"title": "Automation bias",
+"url": "https://en.wikipedia.org/wiki/Automation_bias"
+},
+"autonomous-vehicle": {
+"desc": "Vehicle operated with reduced or no human input on public roads",
+"extract": "A self-driving car, also known as an autonomous car, driverless car, robotic car, or robo-car, is a car that is capable of operating with reduced or no human input. They are sometimes called robotaxis, though this term refers specifically to self-driving cars operated for a ridesharing company. As of 2026, the term \"self-driving\" lacks an agreed standard definition and is also subject to commercial advertising and branding considerations.",
+"title": "Self-driving car",
+"url": "https://en.wikipedia.org/wiki/Self-driving_car"
 },
 "autonomous-weapon": {
 "desc": "Autonomous military technology system",
@@ -923,6 +953,9 @@
 "title": "Brexit",
 "url": "https://en.wikipedia.org/wiki/Brexit"
 },
+"broken-object-level-authorization": {
+"missing": true
+},
 "bronze-age": {
 "desc": "Historical period (c. 3300\u20131200 BCE)",
 "extract": "The Bronze Age is an archaeological and anthropological term defining a phase in the development of material culture among ancient societies in Asia, the Near East and Europe. An ancient civilisation or culture is deemed part of the Bronze Age if it either produced bronze by smelting its own copper and alloying it with tin, arsenic, or other metals, or traded other items for bronze from producing areas elsewhere. The Bronze Age is the middle principal period of the three-age system, following the Stone Age and preceding the Iron Age. Conceived as a global era, the Bronze Age follows the Neolithic period, with a transition period between the two known as the Chalcolithic (\"Copper-Stone\") Age.",
@@ -1136,11 +1169,23 @@
 "title": "Child development",
 "url": "https://en.wikipedia.org/wiki/Child_development"
 },
+"child-safety": {
+"desc": "Protecting children from harm and neglect",
+"extract": "Child protection is the safeguarding of children from violence, exploitation, abuse, abandonment, and neglect. It involves identifying signs of potential harm. This includes responding to allegations or suspicions of abuse, providing support and services to protect children, and holding those who have harmed them accountable.",
+"title": "Child protection",
+"url": "https://en.wikipedia.org/wiki/Child_protection"
+},
 "china": {
 "desc": "Country in East Asia",
 "extract": "China, officially the People's Republic of China (PRC), is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions. Beijing is the capital, while Shanghai is the most populous city by urban area. Its geography features the Central Plain, major rivers such as the Yangtze and Yellow River, deserts, subtropical and temperate forests, plateaus, and mountain ranges such as the Himalayas. It is the world's second-most populous country after India, with a population exceeding 1.4\u00a0billion. Covering 9.6\u00a0million square kilometers (3,700,000\u00a0sq\u00a0mi), it is the third largest country by area.",
 "title": "China",
 "url": "https://en.wikipedia.org/wiki/China"
+},
+"china-latin-america-relations": {
+"desc": "Bilateral relations",
+"extract": "China\u2013Latin America relations are relations between China and the countries of Latin America. Such relations have become increasingly important between the region and Latin America.",
+"title": "China\u2013Latin America relations",
+"url": "https://en.wikipedia.org/wiki/China%E2%80%93Latin_America_relations"
 },
 "china-united-states-relations": {
 "desc": "Bilateral relations",
@@ -1184,6 +1229,12 @@
 "title": "Civil Rights Act of 1866",
 "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866"
 },
+"claudia-sheinbaum": {
+"desc": "President of Mexico since 2024",
+"extract": "Claudia Sheinbaum Pardo is a Mexican politician, energy and climate change scientist, and academic who has been serving as the 66th president of Mexico since 2024. She is the first woman and the first person of Jewish heritage to hold the office. A member of the National Regeneration Movement (Morena), she previously served as Head of Government of Mexico City from 2018 to 2023. In 2026, Forbes ranked Sheinbaum as the fourth most powerful woman in the world.",
+"title": "Claudia Sheinbaum",
+"url": "https://en.wikipedia.org/wiki/Claudia_Sheinbaum"
+},
 "clean-water-act": {
 "desc": "1972 U.S. federal law regulating water pollution",
 "extract": "The Clean Water Act (CWA) is the primary federal law in the United States governing water pollution. Its objective is to restore and maintain the chemical, physical, and biological integrity of the nation's waters; recognizing the primary responsibilities of the states in addressing pollution and providing assistance to states to do so, including funding for publicly owned treatment works for the improvement of wastewater treatment; and maintaining the integrity of wetlands.",
@@ -1216,6 +1267,9 @@
 "extract": "Clinical governance is a systematic approach to maintaining and improving the quality of patient care within the National Health Service (NHS) and private sector health care. Clinical governance became important in health care after the Bristol heart scandal in 1995, during which an anaesthetist, Dr Stephen Bolsin, exposed the high mortality rate for paediatric cardiac surgery at the Bristol Royal Infirmary. It was originally elaborated within the United Kingdom National Health Service (NHS), and its most widely cited formal definition describes it as:A framework through which NHS organisations are accountable for continually improving the quality of their services and safeguarding high stan",
 "title": "Clinical governance",
 "url": "https://en.wikipedia.org/wiki/Clinical_governance"
+},
+"clinical-reasoning": {
+"missing": true
 },
 "clinical-trial": {
 "desc": "Phase of clinical research in medicine",
