@@ -608,6 +608,12 @@
 "title": "Attention economy",
 "url": "https://en.wikipedia.org/wiki/Attention_economy"
 },
+"attention-machine-learning": {
+"desc": "Machine learning technique",
+"extract": "In machine learning, attention is a method that determines the importance of, or \"attends to\", each component in a sequence relative to the other components in that sequence. In natural language processing, importance is represented by weights assigned to each word in a sentence. More generally, attention encodes vectors called token embeddings across a fixed-width sequence that can range from tens to millions of tokens in size.",
+"title": "Attention (machine learning)",
+"url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+},
 "atul-gawande": {
 "desc": "American surgeon (born 1965)",
 "extract": "Atul Atmaram Gawande is an American surgeon, writer, and public health researcher. He practices general and endocrine surgery at Brigham and Women's Hospital in Boston, Massachusetts. He is a professor in the Department of Health Policy and Management at the Harvard T.H. Chan School of Public Health and the Samuel O. Thier Professor of Surgery at Harvard Medical School.",
@@ -688,6 +694,9 @@
 "extract": "In general terms, lethal autonomous weapons systems (LAWS), also known as autonomous weapons systems (AWS), are types of military drones or military robots, that can independently search for and engage targets based on programmed constraints and descriptions. AWS can take several forms, such as Unmanned Aerial Vehicles (UAV), Unmanned Underwater Vehicles (UUV) and Unmanned Ground Vehicles (UGV). However, the majority of alleged AWS are, at the moment, UAVs.",
 "title": "Lethal autonomous weapon",
 "url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
+},
+"axios": {
+"missing": true
 },
 "axios-website": {
 "desc": "American news website",
@@ -877,6 +886,12 @@
 "extract": "Blindsight is the ability of people who are cortically blind to respond to visual stimuli that they do not consciously see due to lesions in the primary visual cortex, also known as the striate cortex or Brodmann Area 17. The term was coined by Lawrence Weiskrantz and his colleagues in a paper published in a 1974 issue of Brain. A previous paper studying the discriminatory capacity of a cortically blind patient was published in Nature in 1973.",
 "title": "Blindsight",
 "url": "https://en.wikipedia.org/wiki/Blindsight"
+},
+"blood-quantum-laws": {
+"desc": "Laws on Native American status",
+"extract": "Blood quantum laws or Indian blood laws are laws that define Native Americans in the United States status by fractions of Native American ancestry. These laws were enacted by the federal government and state governments as a way to establish legally defined racial population groups. By contrast, many tribes do not include blood quantum as part of their own enrollment criteria. Blood quantum laws were first imposed by white settlers in the 18th century. Blood quantum (BQ) continues to be a controversial topic.",
+"title": "Blood quantum laws",
+"url": "https://en.wikipedia.org/wiki/Blood_quantum_laws"
 },
 "blue-cross-blue-shield-association": {
 "desc": "Federation of 36 separate United States health insurance organizations and companies",
@@ -1229,6 +1244,15 @@
 "title": "Civil Rights Act of 1866",
 "url": "https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1866"
 },
+"claude-language-model": {
+"desc": "Large language models by Anthropic",
+"extract": "Claude is a series of large language models (LLMs) developed by the American software company Anthropic. It is also the name of Anthropic's generative AI chatbot launched in March 2023. Claude-based agentic tools include Claude Code, which is widely used in software development, Claude Design for creating visual content, and Claude Duet for proactive assistance.",
+"title": "Claude (AI)",
+"url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+},
+"claude-software": {
+"missing": true
+},
 "claudia-sheinbaum": {
 "desc": "President of Mexico since 2024",
 "extract": "Claudia Sheinbaum Pardo is a Mexican politician, energy and climate change scientist, and academic who has been serving as the 66th president of Mexico since 2024. She is the first woman and the first person of Jewish heritage to hold the office. A member of the National Regeneration Movement (Morena), she previously served as Head of Government of Mexico City from 2018 to 2023. In 2026, Forbes ranked Sheinbaum as the fourth most powerful woman in the world.",
@@ -1343,6 +1367,12 @@
 "title": "Cold War",
 "url": "https://en.wikipedia.org/wiki/Cold_War"
 },
+"collapse-how-societies-choose-to-fail-or-succeed": {
+"desc": "2005 book by Jared Diamond",
+"extract": "Collapse: How Societies Choose to Fail or Succeed is a 2005 book by academic and popular science author Jared Diamond, in which the author first defines collapse: \"a drastic decrease in human population size and/or political/economic/social complexity, over a considerable area, for an extended time.\" He then reviews the causes of historical and pre-historical instances of societal collapse\u2014particularly those involving significant influences from environmental changes, the effects of climate change, hostile neighbors, trade partners, and the society's response to the foregoing four challenges. It also considers why societies might not perceive a problem, might not decide to attempt a solution",
+"title": "Collapse: How Societies Choose to Fail or Succeed",
+"url": "https://en.wikipedia.org/wiki/Collapse%3A_How_Societies_Choose_to_Fail_or_Succeed"
+},
 "colonialism": {
 "desc": "Control by distant groups",
 "extract": "Colonialism is the practice of extending and maintaining political, social, economic, and cultural domination over a territory and its people by another people in pursuit of interests defined in an often distant metropole, who also claim superiority. While frequently an imperialist project, colonialism functions through differentiating between the targeted land and people, and that of the colonizers. Rather than annexation, this typically culminates in organizing the colonized into colonies separate to the colonizers' metropole. Colonialism sometimes deepens by developing settler colonialism, whereby settlers from one or multiple colonizing metropoles occupy a territory with the intention of",
@@ -1390,6 +1420,12 @@
 "extract": "A coma is a prolonged state of deep unconsciousness in which a person cannot be awakened, fails to respond normally to stimuli, lacks a normal sleep-wake cycle and does not initiate voluntary actions. The person may experience respiratory and circulatory problems due to the body's inability to maintain normal bodily functions. People in a coma often require extensive medical care to maintain their health and prevent complications such as pneumonia or blood clots. Coma patients exhibit a complete absence of wakefulness and are unable to consciously feel, speak or move. Comas can be the result of natural causes, or can be medically induced; for example, during general anesthesia.",
 "title": "Coma",
 "url": "https://en.wikipedia.org/wiki/Coma"
+},
+"comma-ai": {
+"desc": "American software engineer",
+"extract": "George Francis Hotz, known online by geohot, is an American security hacker, entrepreneur, and software engineer. He is known for developing iOS jailbreaks, reverse engineering the PlayStation 3, and the subsequent lawsuit brought against him by Sony. From September 2015 until November 2025, he worked on his vehicle automation machine learning company comma.ai. Since November 2022, Hotz has been working on tinygrad, a deep learning framework.",
+"title": "George Hotz",
+"url": "https://en.wikipedia.org/wiki/George_Hotz"
 },
 "common-cause": {
 "desc": "American watchdog group advocating government reform",
@@ -1561,6 +1597,12 @@
 "extract": "A coronagraph is a telescopic attachment designed to block out the direct light from a star or other bright object so that nearby objects \u2013 which otherwise would be hidden in the object's bright glare \u2013 can be resolved. Most coronagraphs are intended to view the corona of the Sun, but a new class of conceptually similar instruments are being used to find extrasolar planets and circumstellar disks around nearby stars as well as host galaxies in quasars and other similar objects with active galactic nuclei (AGN).",
 "title": "Coronagraph",
 "url": "https://en.wikipedia.org/wiki/Coronagraph"
+},
+"corporate-governance": {
+"desc": "Mechanisms, processes and relations by which corporations are controlled and operated",
+"extract": "Corporate governance refers to the mechanisms, processes, practices, and relations by which corporations are controlled and operated by their boards of directors, managers, shareholders, and stakeholders. It defines how power and responsibilities are distributed within a company, how decisions are made and how performance is monitored. Effective corporate governance is essential for ensuring accountability, transparency and long-term sustainability of organizations which is seen especially in publicly traded companies.",
+"title": "Corporate governance",
+"url": "https://en.wikipedia.org/wiki/Corporate_governance"
 },
 "cosmology": {
 "desc": "Study of the universe",
@@ -1759,6 +1801,12 @@
 "extract": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks.",
 "title": "Adversarial machine learning",
 "url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning"
+},
+"data-privacy": {
+"desc": "Legal issues regarding the collection and dissemination of data",
+"extract": "Information privacy, also known as data privacy or data protection, is the relationship between the collection and dissemination of data, technology, the public expectation of privacy, contextual information norms, and the legal and political issues surrounding them.",
+"title": "Information privacy",
+"url": "https://en.wikipedia.org/wiki/Information_privacy"
 },
 "dave-kerner": {
 "desc": "American politician",
@@ -2081,6 +2129,12 @@
 "title": "Utopian and dystopian fiction",
 "url": "https://en.wikipedia.org/wiki/Utopian_and_dystopian_fiction"
 },
+"easter-island": {
+"desc": "Island in the southeastern Pacific",
+"extract": "Easter Island is an island and special territory of Chile in the southeastern Pacific Ocean, at the southeasternmost point of the Polynesian Triangle in Oceania. The island is renowned for its nearly 1,000 extant monumental statues, called moai, which were created by the early Rapa Nui people. In 1995, UNESCO named Easter Island a World Heritage Site, with much of the island protected within Rapa Nui National Park. Easter Island is also the only territory in Polynesia where Spanish is an official language.",
+"title": "Easter Island",
+"url": "https://en.wikipedia.org/wiki/Easter_Island"
+},
 "eating-disorder": {
 "desc": "Mental illness",
 "extract": "An eating disorder (ED) is a mental disorder defined by abnormal eating behaviors that adversely affect a person's physical or mental health. These behaviors may include eating too much food or too little food, as well as body image issues. Types of eating disorders include anorexia, where the person has an intense fear of gaining weight, thus restricts food and/or over exercises to manage this fear; bulimia, where individuals eat a large quantity (binging) then try to rid themselves of the food (purging), in an attempt to not gain any weight; binge eating disorder, where the person suffering keeps eating large amounts in a short period of time typically while not being hungry, often leading",
@@ -2201,6 +2255,12 @@
 "title": "El Capitan",
 "url": "https://en.wikipedia.org/wiki/El_Capitan"
 },
+"el-ni-o": {
+"desc": "Global climate phenomenon",
+"extract": "El Ni\u00f1o\u2013Southern Oscillation (ENSO) is a global climate phenomenon that manifests as fluctuations in sea surface temperatures over the tropical Pacific Ocean. The warming phase of the sea surface temperature is known as \"El Ni\u00f1o\" and the cooling phase as \"La Ni\u00f1a\". It affects the climate of much of the tropics and subtropics, and has links (teleconnections) to higher-latitude regions of the world. The Southern Oscillation is the accompanying atmospheric oscillation, which is coupled with the sea temperature change. Numerous atmospheric characteristics respond to the oscillation including wind, surface air pressure and cloudiness.",
+"title": "El Ni\u00f1o\u2013Southern Oscillation",
+"url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
+},
 "el-ni-o-southern-oscillation": {
 "desc": "Global climate phenomenon",
 "extract": "El Ni\u00f1o\u2013Southern Oscillation (ENSO) is a global climate phenomenon that manifests as fluctuations in sea surface temperatures over the tropical Pacific Ocean. The warming phase of the sea surface temperature is known as \"El Ni\u00f1o\" and the cooling phase as \"La Ni\u00f1a\". It affects the climate of much of the tropics and subtropics, and has links (teleconnections) to higher-latitude regions of the world. The Southern Oscillation is the accompanying atmospheric oscillation, which is coupled with the sea temperature change. Numerous atmospheric characteristics respond to the oscillation including wind, surface air pressure and cloudiness.",
@@ -2303,6 +2363,12 @@
 "title": "Employee stock ownership plan",
 "url": "https://en.wikipedia.org/wiki/Employee_stock_ownership_plan"
 },
+"end-to-end-encryption": {
+"desc": "Secure communications method",
+"extract": "End-to-end encryption (E2EE) is a method of implementing a secure communication system where only the sender and intended recipients can read the messages. No one else, including the system provider, telecom providers, Internet providers or malicious actors, can access the cryptographic keys needed to read or send messages.",
+"title": "End-to-end encryption",
+"url": "https://en.wikipedia.org/wiki/End-to-end_encryption"
+},
 "endotoxin": {
 "desc": "Class of molecules found in the outer membrane of gram-negative bacteria",
 "extract": "Lipopolysaccharide (LPS), now more commonly known as endotoxin, is a collective term for components of the outermost membrane of the cell envelope of gram-negative bacteria, such as E. coli and Salmonella with a common structural architecture. Lipopolysaccharides are large molecules consisting of three parts: an outer core polysaccharide termed the O-antigen, an inner core oligosaccharide and lipid A, all covalently linked. In current terminology, the term endotoxin is often used synonymously with LPS, although there are a few endotoxins that are not related to LPS, such as the so-called delta endotoxin proteins produced by Bacillus thuringiensis.",
@@ -2320,6 +2386,12 @@
 "extract": "An energy drink is a type of non-alcoholic psychoactive functional beverage containing stimulant compounds, usually caffeine and taurine, which is marketed as reducing tiredness and improving performance and concentration. They may or may not be carbonated and may also contain sugar, as well as other sweeteners, or herbal extracts, among numerous other possible ingredients. Energy drinks are different from sugar-sweetened beverages. While both energy drinks and sugar-sweetened beverages typically contain high levels of sugar, energy drinks include stimulants like caffeine and taurine and are marketed for energy, and sugar-sweetened beverages like sodas and fruit juices usually are not.",
 "title": "Energy drink",
 "url": "https://en.wikipedia.org/wiki/Energy_drink"
+},
+"engineering-ethics": {
+"desc": "Moral principles within the field of engineering",
+"extract": "Engineering ethics is the field concerned with the system of moral principles that apply to the practice of engineering. The field examines and sets the obligations of engineers to society, to their clients, and to the profession. As a scholarly discipline, it is closely related to subjects such as the philosophy of science, the philosophy of engineering, and the ethics of technology. The field of business ethics often overlaps with, and informs, ethical decision-making by engineers.",
+"title": "Engineering ethics",
+"url": "https://en.wikipedia.org/wiki/Engineering_ethics"
 },
 "entrepreneurship": {
 "desc": "Taking financial risks in the hope of profit",
@@ -2410,6 +2482,12 @@
 "extract": "In cognitive science and neuropsychology, executive functions are a set of cognitive processes that support goal-directed behavior, by regulating thoughts and actions through cognitive control, selecting and successfully monitoring actions that facilitate the attainment of chosen objectives. Executive functions include basic cognitive processes such as attentional control, cognitive inhibition, inhibitory control, working memory, and cognitive flexibility. Higher-order executive functions require the simultaneous use of multiple basic executive functions and include planning and fluid intelligence.",
 "title": "Executive functions",
 "url": "https://en.wikipedia.org/wiki/Executive_functions"
+},
+"executive-power": {
+"desc": "Branch overseeing administration of the state",
+"extract": "The executive is the part of the government that executes and enforces law and policy. The powers of the executive may vary depending on the specific government office. All political systems have an executive, from democratic regimes to dictatorial ones.",
+"title": "Executive (government)",
+"url": "https://en.wikipedia.org/wiki/Executive_(government)"
 },
 "existential-risk": {
 "desc": "Hypothetical global-scale disaster risk",
@@ -2535,6 +2613,12 @@
 "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Prisons"
 },
 "federal-reserve": {
+"desc": "Central banking system of the US",
+"extract": "The Federal Reserve System is the central banking system of the United States. It was created on December 23, 1913, with the enactment of the Federal Reserve Act, after a series of financial panics led to the desire for central control of the American monetary system. Although an instrument of the U.S. government, the Federal Reserve System is considered an independent central bank due to its structural insulation from political interference. Over the years, events such as the Great Depression in the 1930s and the Great Recession during the 2000s have led to the expansion of central bank's remit.",
+"title": "Federal Reserve",
+"url": "https://en.wikipedia.org/wiki/Federal_Reserve"
+},
+"federal-reserve-system": {
 "desc": "Central banking system of the US",
 "extract": "The Federal Reserve System is the central banking system of the United States. It was created on December 23, 1913, with the enactment of the Federal Reserve Act, after a series of financial panics led to the desire for central control of the American monetary system. Although an instrument of the U.S. government, the Federal Reserve System is considered an independent central bank due to its structural insulation from political interference. Over the years, events such as the Great Depression in the 1930s and the Great Recession during the 2000s have led to the expansion of central bank's remit.",
 "title": "Federal Reserve",
@@ -2704,6 +2788,12 @@
 "extract": "Franklin Patrick Herbert Jr. was an American science fiction author, best known for his 1965 novel Dune and its five sequels. He also wrote short stories and worked as a newspaper journalist, photographer, book reviewer, ecological consultant, and lecturer.",
 "title": "Frank Herbert",
 "url": "https://en.wikipedia.org/wiki/Frank_Herbert"
+},
+"free-cash-flow": {
+"desc": "Financial accounting term",
+"extract": "In financial accounting, free cash flow (FCF) or \nfree cash flow to firm (FCFF) is the amount by which a business's operating cash flow exceeds its working capital needs and expenditures on fixed assets. It is that portion of cash flow that can be extracted from a company and distributed to creditors and securities holders without causing issues in its operations. As such, it is an indicator of a company's financial flexibility and is of interest to holders of the company's equity, debt, preferred stock and convertible securities, as well as potential lenders and investors.",
+"title": "Free cash flow",
+"url": "https://en.wikipedia.org/wiki/Free_cash_flow"
 },
 "free-exercise-clause": {
 "desc": "Prohibits the U.S. Congress from prohibiting freedom of religion",
@@ -2879,6 +2969,12 @@
 "title": "Geoengineering",
 "url": "https://en.wikipedia.org/wiki/Geoengineering"
 },
+"geology": {
+"desc": "Scientific study of Earth's physical composition",
+"extract": "Geology is a branch of natural science concerned with the Earth and other astronomical bodies, the rocks of which they are composed, and the processes by which they change over time. The name comes from Ancient Greek  \u03b3\u1fc6 (g\u00ea)\u00a0'earth' and  \u03bbo\u03b3\u03af\u03b1 (-log\u00eda)\u00a0'study of, discourse'. Modern geology significantly overlaps all other Earth sciences, including hydrology. It is integrated with Earth system science and planetary science.",
+"title": "Geology",
+"url": "https://en.wikipedia.org/wiki/Geology"
+},
 "geopolitics": {
 "desc": "Study of geography's effects on politics",
 "extract": "Geopolitics is the study of the effects of Earth's geography on politics and international relations. Geopolitics usually refers to countries and relations between them; it may also focus on two other kinds of states: de facto independent states with limited international recognition and relations between sub-national geopolitical entities, such as the federated states that make up a federation, confederation, or a quasi-federal system.",
@@ -2915,6 +3011,12 @@
 "title": "Geroscience",
 "url": "https://en.wikipedia.org/wiki/Geroscience"
 },
+"gilded-age": {
+"desc": "Era of US history from the 1870s to the late 1890s",
+"extract": "In United States history, the Gilded Age is the period from about the late 1870s to the late 1890s, which occurred between the Reconstruction era and the Progressive Era. It was named by 1920s historians after Mark Twain's 1873 novel The Gilded Age: A Tale of Today.",
+"title": "Gilded Age",
+"url": "https://en.wikipedia.org/wiki/Gilded_Age"
+},
 "glacier": {
 "desc": "Persistent body of ice that moves downhill under its own weight",
 "extract": "A glacier is a persistent body of natural ice, a form of\nrock, that is constantly moving under its own weight. A glacier forms where the accumulation of snow exceeds its ablation over many years, often centuries. It slowly flows and deforms under stresses induced by gravity, undergoing both ductile and brittle deformation, and acquiring distinguishing surface features, such as crevasses and seracs. As a glacier moves, it abrades underlying rock and debris to create glacial landforms, such as cirques, moraines, and fjords. Although a glacier may flow into a body of water, and can include ice shelves and ice tongues, it originates only on land and is distinct from the much thinner sea ice and ",
@@ -2932,6 +3034,12 @@
 "extract": "Global governance comprises institutions that coordinate the behavior of transnational actors, facilitate cooperation, resolve disputes, and alleviate collective-action problems. Global governance entails making, monitoring, and enforcing rules. Within global governance, a variety of types of actors \u2013 not just states \u2013 exercise power.",
 "title": "Global governance",
 "url": "https://en.wikipedia.org/wiki/Global_governance"
+},
+"global-warming": {
+"desc": "Human-caused changes to climate on Earth",
+"extract": "Present-day climate change includes both global warming\u2014the ongoing increase in global average temperature\u2014and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate. The modern-day rise in global temperatures is driven by human activities, especially fossil fuel burning since the Industrial Revolution. Fossil fuel use, deforestation, and some modern agricultural and industrial practices release greenhouse gases. These gases absorb some of the heat that the Earth radiates after it warms from sunlight, warming the lower atmosphere. Earth's atmosphere now has roughly 50% more carbon dioxide, the main gas drivi",
+"title": "Climate change",
+"url": "https://en.wikipedia.org/wiki/Climate_change"
 },
 "globalization": {
 "desc": "Increasing worldwide interdependence",
@@ -2992,6 +3100,12 @@
 "extract": "A government shutdown occurs when the legislative branch does not pass key bills which fund or authorize the operations of the executive branch, resulting in the cessation of some or all operations of a government. Government shutdowns can reduce public trust in politics.",
 "title": "Government shutdown",
 "url": "https://en.wikipedia.org/wiki/Government_shutdown"
+},
+"grand-canyon": {
+"desc": "Steep-sided canyon in Arizona, US",
+"extract": "The Grand Canyon is a steep-sided canyon carved by the Colorado River in Arizona, United States. The Grand Canyon is 277 miles (446\u00a0km) long, up to 18 miles (29\u00a0km) wide, and up to 6,093 feet deep.",
+"title": "Grand Canyon",
+"url": "https://en.wikipedia.org/wiki/Grand_Canyon"
 },
 "grand-staircase-escalante-national-monument": {
 "desc": "National monument in Utah, United States",
@@ -3095,6 +3209,12 @@
 "title": "Hannah Arendt",
 "url": "https://en.wikipedia.org/wiki/Hannah_Arendt"
 },
+"harm-reduction": {
+"desc": "Public health policies which lessen negative aspects of problematic activities",
+"extract": "Harm reduction, or harm minimization, includes a range of intentional practices and public health policies designed to lessen the negative social and/or physical consequences associated with various human behaviors, both legal and illegal. Harm reduction is used to encourage healthy behaviors that can decrease the negative consequences for those facing life challenges like homelessness and food insecurity, or engaging in harm-prone behaviors such as recreational drug use and high-risk sexual activity. Harm reduction initiatives recognize that people can make positive changes to protect themselves and others, without requiring abstinence.",
+"title": "Harm reduction",
+"url": "https://en.wikipedia.org/wiki/Harm_reduction"
+},
 "harold-varmus": {
 "desc": "American scientist (born 1939)",
 "extract": "Harold Eliot Varmus is an American Nobel Prize-winning scientist. He is currently the Lewis Thomas University Professor of Medicine at Weill Cornell Medicine and a senior associate at the New York Genome Center.",
@@ -3155,11 +3275,23 @@
 "title": "Health Insurance Portability and Accountability Act",
 "url": "https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act"
 },
+"health-technology": {
+"desc": "Application of organized knowledge and skills to solve health problems",
+"extract": "Health technology is defined by the World Health Organization as the \"application of organized knowledge and skills in the form of devices, medicines, vaccines, procedures, and systems developed to solve a health problem and improve quality of lives\". This includes pharmaceuticals, devices, procedures, and organizational systems used in the healthcare industry, as well as computer-supported information systems. In the United States, these technologies involve standardized physical objects, as well as traditional and designed social means and methods to treat or care for patients.",
+"title": "Health technology",
+"url": "https://en.wikipedia.org/wiki/Health_technology"
+},
 "heaven-s-gate-religious-group": {
 "desc": "American UFO religion (1974\u20131997)",
 "extract": "Heaven's Gate was an American new religious movement primarily known for the mass suicide of its members in 1997. Often described as a cult, it was founded in 1974 and led by Marshall Applewhite (1931\u20131997) and Bonnie Nettles (1927\u20131985), known within the movement as Do and Ti, respectively. Nettles and Applewhite first met in 1972 and went on a journey of spiritual discovery, identifying themselves as the two witnesses of the Book of Revelation, attracting a following of several hundred people in the mid-1970s. In 1976, a core group of a few dozen members stopped recruiting and instituted a monastic lifestyle.",
 "title": "Heaven's Gate (religious group)",
 "url": "https://en.wikipedia.org/wiki/Heaven's_Gate_(religious_group)"
+},
+"hekla": {
+"desc": "Stratovolcano in South of Iceland",
+"extract": "Hekla, or Hecla, is an active stratovolcano in the south of Iceland with a height of 1,491\u00a0m (4,892\u00a0ft). Hekla is one of Iceland's most active volcanoes; over 20 eruptions have occurred in and around the volcano since the year 1210. During the Middle Ages, the Icelandic Norse called the volcano the \"Gateway to Hell\" and the idea spread over much of Europe.",
+"title": "Hekla",
+"url": "https://en.wikipedia.org/wiki/Hekla"
 },
 "henri-poincar": {
 "desc": "French mathematician, physicist and engineer (1854\u20131912)",
@@ -3190,6 +3322,12 @@
 "extract": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament. Its armed strength was assessed to be equivalent to that of a medium-sized army in 2016.",
 "title": "Hezbollah",
 "url": "https://en.wikipedia.org/wiki/Hezbollah"
+},
+"high-bandwidth-memory": {
+"desc": "Type of memory used on processors that require high transfer rate memory",
+"extract": "High Bandwidth Memory (HBM) is a computer memory interface for 3D-stacked synchronous dynamic random-access memory (SDRAM), initially developed by Samsung, AMD and SK Hynix. It is often used in conjunction with performance-oriented graphics accelerators, network devices, FPGAs and ASICs; some CPUs use HBM as on-package cache or RAM, such as the NEC SX-Aurora TSUBASA and Fujitsu A64FX. The first HBM memory chip was produced by SK Hynix in 2013, and the first devices shipped with HBM were the AMD\u00a0Fiji GPUs in 2015.",
+"title": "High Bandwidth Memory",
+"url": "https://en.wikipedia.org/wiki/High_Bandwidth_Memory"
 },
 "higher-education-in-the-united-states": {
 "desc": "Tertiary education in the United States",
@@ -3290,6 +3428,12 @@
 "title": "Ian Hacking",
 "url": "https://en.wikipedia.org/wiki/Ian_Hacking"
 },
+"iceland": {
+"desc": "Island country in the Atlantic Ocean",
+"extract": "Iceland is a Nordic island country between the Arctic Ocean and the North Atlantic Ocean, located on the Mid-Atlantic Ridge between Europe and North America. It is Europe's westernmost and most sparsely populated country. Its capital and largest city is Reykjav\u00edk, which is home to about 35% of the country's roughly 395,000 residents. The official language of the country is Icelandic. Iceland is on a rift between tectonic plates, and its geologic activity includes geysers and frequent volcanic eruptions. The interior consists of a volcanic plateau with sand and lava fields, mountains and glaciers, and many glacial rivers flow to the sea through the lowlands. Iceland is warmed by the Gulf Stre",
+"title": "Iceland",
+"url": "https://en.wikipedia.org/wiki/Iceland"
+},
 "identity-management": {
 "desc": "Systems to give users appropriate access",
 "extract": "Identity and access management or Identity management (IdM) is a framework of policies and technologies to ensure that the right users have the appropriate access to technology resources. IAM systems fall under the overarching umbrellas of IT security and data management. Identity and access management systems not only identify, authenticate, and control access for individuals who will be utilizing IT resources but also the hardware and applications employees need to access.",
@@ -3364,6 +3508,12 @@
 "extract": "The Indian Council of Medical Research (ICMR), the apex body in India for the formulation, coordination and promotion of biomedical research, is one of the oldest and largest medical research bodies in the world.",
 "title": "Indian Council of Medical Research",
 "url": "https://en.wikipedia.org/wiki/Indian_Council_of_Medical_Research"
+},
+"indigenous-peoples-of-the-americas": {
+"desc": "",
+"extract": "The Indigenous peoples of the Americas are the first inhabitants of the Americas or the Western Hemisphere. Their ancestors are among the pre-Columbian population of South or North America, including Central America and the Caribbean. Indigenous peoples live throughout the Americas.",
+"title": "Indigenous peoples of the Americas",
+"url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Americas"
 },
 "individualism": {
 "desc": "Political and social philosophy emphasizing the individual",
@@ -3491,6 +3641,12 @@
 "title": "Intensive care unit",
 "url": "https://en.wikipedia.org/wiki/Intensive_care_unit"
 },
+"intergovernmental-panel-on-climate-change": {
+"desc": "Scientific intergovernmental body",
+"extract": "The Intergovernmental Panel on Climate Change (IPCC) is an intergovernmental body of the United Nations (UN) responsible for \"provid[ing] governments at all levels with scientific information that they can use to develop climate policies\". It was established in 1988 by World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP) and endorsed by the UN later that year. Governed by 195 member states, the IPCC is administered by a secretariat in Geneva, Switzerland hosted by the WMO. Member states elect a bureau of scientists to serve through an assessment cycle, which is usually six to seven years. The bureau selects experts in their fields to prepare IPCC report",
+"title": "Intergovernmental Panel on Climate Change",
+"url": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change"
+},
 "international-criminal-court": {
 "desc": "International tribunal organisation",
 "extract": "The International Criminal Court (ICC) is an intergovernmental organisation and international tribunal seated in The Hague, Netherlands. Established in 2002 under the multilateral Rome Statute, the ICC is the first and only permanent international court with jurisdiction to prosecute individuals for the international crimes of genocide, crimes against humanity, war crimes, and the crime of aggression. The ICC is intended to complement, not replace, national judicial systems; it can exercise its jurisdiction only when national courts are unwilling or unable to prosecute criminals. It is distinct from the International Court of Justice, an organ of the United Nations that hears disputes betwee",
@@ -3532,6 +3688,12 @@
 "extract": "The internet is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.",
 "title": "Internet",
 "url": "https://en.wikipedia.org/wiki/Internet"
+},
+"interpersonal-relationship": {
+"desc": "Acquaintance between people",
+"extract": "In social psychology, an interpersonal relation describes a social association, connection, or affiliation between two or more people. It overlaps significantly with the concept of social relations, which are the fundamental unit of analysis within the social sciences. Relations vary in degrees of intimacy, self-disclosure, duration, reciprocity, and power distribution. The main themes or trends of the interpersonal relations are: family, kinship, friendship, love, marriage, business, employment, clubs, neighborhoods, ethical values, support, and solidarity. Interpersonal relations may be regulated by law, custom, or mutual agreement, and form the basis of social groups and societies. They a",
+"title": "Interpersonal relationship",
+"url": "https://en.wikipedia.org/wiki/Interpersonal_relationship"
 },
 "interpretability-ai": {
 "missing": true
