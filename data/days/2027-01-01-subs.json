@@ -1,0 +1,93 @@
+[
+ {
+  "id": "3ef4e8610f86",
+  "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+  "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+  "headline": "The Cognitive Risks of Offloading Mental Tasks to Artificial Intelligence",
+  "takeaway": "This piece examines the potential for AI to diminish human cognitive engagement, highlighting the long-term consequences of relying on machines for complex intellectual work.",
+  "source": "The New York Times",
+  "topic_name": "Science",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 8.0
+ },
+ {
+  "id": "b5db9b58e819",
+  "url": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+  "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the \u2018South Park\u2019 Creators and Others",
+  "headline": "Industry Perspectives on How AI Is Transforming Film and Television Production",
+  "takeaway": "Prominent filmmakers and executives discuss the rapid integration of AI in entertainment, offering insight into how these technologies are reshaping creative processes and industry standards.",
+  "source": "The New York Times",
+  "topic_name": "Technology",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 7.0
+ },
+ {
+  "id": "08457bd0c659",
+  "url": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+  "title": "Banning Chinese E.V.s Won\u2019t Help U.S. Automakers",
+  "headline": "Why Banning Chinese Electric Vehicles Could Hinder U.S. Automotive Competitiveness",
+  "takeaway": "The author argues that protectionist bans on Chinese EVs may inadvertently leave American manufacturers less prepared to compete in the evolving global automotive market.",
+  "source": "The New York Times",
+  "topic_name": "Opinion",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 6.0
+ },
+ {
+  "id": "097a1d68049c",
+  "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+  "title": "Trump\u2019s Ban on Payments to Somalia May Backfire",
+  "headline": "The Potential Negative Consequences of Restricting Financial Transfers to Somalia",
+  "takeaway": "This analysis explores the geopolitical and humanitarian risks of the U.S. government's decision to prohibit money transfers to Somalia, questioning the efficacy of such policy measures.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 6.0
+ },
+ {
+  "id": "053d84c9387a",
+  "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+  "title": "The Coming Collision Between Congress\u2019s Wish List and Social Security",
+  "headline": "The Fiscal Conflict Between Expanding Healthcare and Protecting Social Security",
+  "takeaway": "The article highlights the difficult trade-offs lawmakers face when balancing ambitious healthcare expansion goals against the financial sustainability of existing Social Security obligations.",
+  "source": "The New York Times",
+  "topic_name": "Top Stories",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "nyt",
+  "score": 6.0
+ },
+ {
+  "id": "eb655ab80807",
+  "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+  "title": "STAT+: Inside one doctor\u2019s efforts to preserve the lost art of breech births",
+  "headline": "One Doctor\u2019s Mission to Preserve the Lost Art of Breech Births",
+  "takeaway": "This piece examines the decline of vaginal breech delivery skills in obstetrics and one physician's efforts to maintain this practice as an alternative to routine cesarean sections.",
+  "source": "STAT",
+  "topic_name": "Science & Medicine",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "premium",
+  "score": 6.0
+ },
+ {
+  "id": "2c99a4f37435",
+  "url": "https://www.newyorker.com/podcast/fiction/donald-antrim-reads-v-s-pritchett",
+  "title": "Donald Antrim Reads V. S. Pritchett",
+  "headline": "Donald Antrim Discusses V. S. Pritchett\u2019s Short Story 'The Fall'",
+  "takeaway": "Author Donald Antrim joins a literary discussion to analyze V. S. Pritchett\u2019s 1970 New Yorker story, offering insight into the craft and themes of this classic work.",
+  "source": "The New Yorker",
+  "topic_name": "Longform & Ideas",
+  "date": "2027-01-01",
+  "subscriber": true,
+  "section": "premium",
+  "score": 3.0
+ }
+]

@@ -1,4 +1,10 @@
 {
+"1-4-dioxane": {
+"desc": "Chemical compound",
+"extract": "1,4-Dioxane is a heterocyclic organic compound, classified as an ether. It is a colorless liquid with a faint sweet odor similar to that of diethyl ether. The compound is often called simply dioxane because the other dioxane isomers are rarely encountered.",
+"title": "1,4-Dioxane",
+"url": "https://en.wikipedia.org/wiki/1%2C4-Dioxane"
+},
 "1973-chilean-coup-d-tat": {
 "desc": "Overthrow of President Salvador Allende",
 "extract": "The 1973 Chilean coup d'\u00e9tat was a military overthrow of the socialist president of Chile Salvador Allende and his Popular Unity coalition government. Allende, who was the first Marxist to be democratically elected president in a Latin American liberal democracy, faced significant social unrest and political tension with the opposition-controlled National Congress of Chile. On 11 September 1973, a group of military officers, led by General Augusto Pinochet, seized power in a coup, ending civilian rule.",
@@ -146,6 +152,9 @@
 "title": "AirDrop",
 "url": "https://en.wikipedia.org/wiki/AirDrop"
 },
+"al-shabaab": {
+"missing": true
+},
 "alan-guth": {
 "desc": "American theoretical physicist and cosmologist",
 "extract": "Alan Harvey Guth is an American theoretical physicist and cosmologist who is the Victor Weisskopf Professor of Physics at the Massachusetts Institute of Technology. Along with Alexei Starobinsky and Andrei Linde, he won the 2014 Kavli Prize \"for pioneering the theory of cosmic inflation.\" Guth's research focuses on elementary particle theory and how particle theory is applicable to the early universe.",
@@ -262,6 +271,9 @@
 "extract": "The American Academy of Pediatrics (AAP) is the largest professional association of pediatricians in the United States. It is headquartered in Itasca, Illinois, and maintains an office in Washington, D.C. The AAP has published hundreds of policy statements, ranging from advocacy issues to practice recommendations.",
 "title": "American Academy of Pediatrics",
 "url": "https://en.wikipedia.org/wiki/American_Academy_of_Pediatrics"
+},
+"american-avalanche-association": {
+"missing": true
 },
 "american-cancer-society": {
 "desc": "Nonprofit organization",
@@ -695,6 +707,12 @@
 "title": "Lethal autonomous weapon",
 "url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 },
+"avalanche": {
+"desc": "Rapid flow of a mass of snow down a slope",
+"extract": "An avalanche is a rapid flow of snow down a slope, such as a hill or mountain. Avalanches can be triggered spontaneously, by factors such as increased precipitation or snowpack weakening, or by external means such as human activity, activity of other animals, and earthquakes. Primarily composed of flowing snow and air, large avalanches have the capability to capture and move ice, rocks, and trees.",
+"title": "Avalanche",
+"url": "https://en.wikipedia.org/wiki/Avalanche"
+},
 "axios": {
 "missing": true
 },
@@ -808,6 +826,12 @@
 },
 "biohacking": {
 "missing": true
+},
+"biological-age": {
+"desc": "Type of biomarkers",
+"extract": "Biomarkers of aging are biomarkers that could predict functional capacity at some later age better than chronological age. Stated another way, biomarkers of aging would give the true \"biological age\", which may be different from the chronological age.",
+"title": "Biomarkers of aging",
+"url": "https://en.wikipedia.org/wiki/Biomarkers_of_aging"
 },
 "biological-anthropology": {
 "desc": "Branch of anthropology that studies the physical development of the human species",
@@ -956,6 +980,12 @@
 "title": "Brain",
 "url": "https://en.wikipedia.org/wiki/Brain"
 },
+"brazil": {
+"desc": "Country in South America",
+"extract": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Bras\u00edlia. Its most populous city is S\u00e3o Paulo, followed by Rio de Janeiro. Brazil has the largest Lusophone population in the world and is the only Portuguese-speaking country in the Americas, where it is the official language.",
+"title": "Brazil",
+"url": "https://en.wikipedia.org/wiki/Brazil"
+},
 "breastfeeding": {
 "desc": "Feeding of infants with breast milk",
 "extract": "Breastfeeding is the feeding of breast milk to an infant. Infants may suckle directly from the breast, or milk may be extracted with a breast pump and then fed to the infant. The World Health Organization (WHO) recommends that breastfeeding begin within the first hour of a newborn's birth and continue as the baby wants. Health organizations including the WHO recommend exclusively breastfeeding for six months; this means that no other foods or drinks\u2014other than vitamin\u00a0D supplement\u2014are typically given. The WHO recommends then continuing breastfeeding with appropriate complementary foods for up to 2 years, and beyond. Exclusive breastfeeding rose from 37.0% to 47.4% between 2012 and 2024.",
@@ -1054,6 +1084,12 @@
 "extract": "A camera lens, photographic lens or photographic objective is an optical lens or assembly of lenses used in conjunction with a camera body and mechanism to make images of objects either on photographic film or on other media capable of storing an image chemically or electronically.",
 "title": "Camera lens",
 "url": "https://en.wikipedia.org/wiki/Camera_lens"
+},
+"cancer-alley": {
+"desc": "Area in Louisiana with larger than usual clusters of cancer patients",
+"extract": "Cancer Alley is the regional nickname given to an 184-mile (296\u00a0km) stretch of land along the Mississippi River between the Baton Rouge metropolitan area and the Gulf of Mexico, in the River Parishes of Louisiana, which contains over 350 industrial facilities that emit significant amounts of air pollution. Cancer Alley houses the largest concentration of fossil fuel and petrochemical plants and refineries in the Western Hemisphere. As of 2025, this area accounted for 25% of the petrochemical production in the United States.",
+"title": "Cancer Alley",
+"url": "https://en.wikipedia.org/wiki/Cancer_Alley"
 },
 "candel-therapeutics": {
 "missing": true
@@ -1184,6 +1220,12 @@
 "title": "Child development",
 "url": "https://en.wikipedia.org/wiki/Child_development"
 },
+"child-neglect": {
+"desc": "Form of child abuse",
+"extract": "Child neglect is an act of caregivers that results in depriving a child of their basic needs, such as the failure to provide adequate nutrition, supervision, health care, clothing, or housing, as well as other physical, emotional, social, educational, and safety needs. All societies have established that there are necessary behaviours a caregiver must provide for a child to develop physically, socially, and emotionally. Causes of neglect may result from several parenting problems including mental disorders, unplanned pregnancy, substance use disorder, unemployment, overemployment, domestic violence, and, in special cases, poverty.",
+"title": "Child neglect",
+"url": "https://en.wikipedia.org/wiki/Child_neglect"
+},
 "child-safety": {
 "desc": "Protecting children from harm and neglect",
 "extract": "Child protection is the safeguarding of children from violence, exploitation, abuse, abandonment, and neglect. It involves identifying signs of potential harm. This includes responding to allegations or suspicions of abuse, providing support and services to protect children, and holding those who have harmed them accountable.",
@@ -1237,6 +1279,12 @@
 "extract": "Citizen science is research conducted with the participation of the general public, amateur or nonprofessional researchers, or participants from the fields of science, social science, and many other disciplines. The exact definition of \"citizen science\" varies, with different individuals and organizations having their own specific interpretations of its scope. Citizen science is employed in a wide range of areas of study, including ecology, biology, conservation, health and medical research, astronomy, media and communications, and information science.",
 "title": "Citizen science",
 "url": "https://en.wikipedia.org/wiki/Citizen_science"
+},
+"city-lights": {
+"desc": "1931 American silent film",
+"extract": "City Lights is a 1931 American synchronized sound romantic comedy-drama film written, produced, directed by, and starring Charlie Chaplin. While the film has no audible dialog, it was released with a synchronized musical score with sound effects. The story follows the misadventures of Chaplin's Tramp as he falls in love with a blind woman and develops a turbulent friendship with an alcoholic millionaire.",
+"title": "City Lights",
+"url": "https://en.wikipedia.org/wiki/City_Lights"
 },
 "civil-rights-act-of-1866": {
 "desc": "U.S. law defining citizenship and equal protection",
@@ -1691,6 +1739,12 @@
 "title": "Cryptography",
 "url": "https://en.wikipedia.org/wiki/Cryptography"
 },
+"cuba": {
+"desc": "Country in the Caribbean",
+"extract": "Cuba, officially known as the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucat\u00e1n Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.",
+"title": "Cuba",
+"url": "https://en.wikipedia.org/wiki/Cuba"
+},
 "cuda": {
 "desc": "Parallel computing platform and programming model",
 "extract": "CUDA is a proprietary parallel computing platform and application programming interface (API) developed by Nvidia that allows software to use certain types of graphics processing units (GPUs) for accelerated general-purpose processing, significantly broadening their utility in artificial intelligence, scientific and high-performance computing. CUDA was created in 2004 and was officially released in 2007.",
@@ -2053,6 +2107,12 @@
 "extract": "The Double Asteroid Redirection Test (DART) was a NASA space mission to test a method of planetary defense against near-Earth objects (NEOs). It was designed to assess how much a spacecraft impact can deflect an asteroid by hitting it head-on. The target asteroid, Dimorphos, is a 525 feet (160\u00a0m) wide moonlet of the asteroid Didymos; neither asteroid poses an impact threat to Earth, but their joint characteristics made them an ideal target.",
 "title": "Double Asteroid Redirection Test",
 "url": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"
+},
+"dow-inc": {
+"desc": "American chemical company",
+"extract": "The Dow Chemical Company is an American multinational corporation headquartered in Midland, Michigan, United States. The company was among the three largest chemical producers in the world in 2021. It is the operating subsidiary of Dow Inc., a publicly traded holding company incorporated under Delaware law.",
+"title": "Dow Chemical Company",
+"url": "https://en.wikipedia.org/wiki/Dow_Chemical_Company"
 },
 "down-syndrome": {
 "desc": "Genetic disorder",
@@ -2576,6 +2636,12 @@
 "title": "Fair division",
 "url": "https://en.wikipedia.org/wiki/Fair_division"
 },
+"faith-healing": {
+"desc": "Prayer and gestures perceived to bring divine intervention in physical healing",
+"extract": "Faith healing is the superstitious practice of prayer and gestures that are believed by some to elicit divine intervention in spiritual and physical healing, especially the Christian practice. Believers assert that the healing of disease and disability can be brought about by religious faith through prayer or other rituals that, according to adherents, can stimulate a divine presence and power. Religious belief in divine intervention does not depend on empirical evidence of an evidence-based outcome achieved via faith healing. Virtually all scientists and philosophers dismiss faith healing as pseudoscience.",
+"title": "Faith healing",
+"url": "https://en.wikipedia.org/wiki/Faith_healing"
+},
 "false-confession": {
 "desc": "Admission of guilt for a crime one did not commit",
 "extract": "\nA false confession is an admission of guilt for a crime which the individual did not commit. Although such confessions seem counterintuitive, they can be made voluntarily, perhaps to protect a third party, or induced through coercive interrogation techniques. When some degree of coercion is involved, studies have found that subjects with low intelligence or with mental disorders are more likely to make such confessions. Young people are particularly vulnerable to confessing, especially when stressed, tired, or traumatized, and have a significantly higher rate of false confessions than adults. Many people have been convicted and punished for crimes they did not commit.",
@@ -2690,6 +2756,12 @@
 "title": "Florida Highway Patrol",
 "url": "https://en.wikipedia.org/wiki/Florida_Highway_Patrol"
 },
+"followers-of-christ": {
+"desc": "Christian denomination in the United States",
+"extract": "The Followers of Christ is a small Christian denomination based in the U.S. states of Oklahoma, Oregon, Idaho, formerly California, and was founded in Kansas.",
+"title": "Followers of Christ",
+"url": "https://en.wikipedia.org/wiki/Followers_of_Christ"
+},
 "food-and-drug-administration": {
 "desc": "Federal agency of the United States Department of Health and Human Services",
 "extract": "The Food and Drug Administration (FDA) is a federal agency of the United States Department of Health and Human Services (HHS). The FDA is responsible for protecting and promoting public health through the control and supervision of food safety, tobacco products, caffeine products, dietary supplements, prescription and over-the-counter pharmaceutical drugs (medications), vaccines, biopharmaceuticals, blood transfusions, medical devices, electromagnetic radiation emitting devices (ERED), cosmetics, animal foods & feed, and veterinary products.",
@@ -2788,6 +2860,12 @@
 "extract": "Franklin Patrick Herbert Jr. was an American science fiction author, best known for his 1965 novel Dune and its five sequels. He also wrote short stories and worked as a newspaper journalist, photographer, book reviewer, ecological consultant, and lecturer.",
 "title": "Frank Herbert",
 "url": "https://en.wikipedia.org/wiki/Frank_Herbert"
+},
+"frankenstein-1931-film": {
+"desc": "1931 film by James Whale",
+"extract": "Frankenstein is a 1931 American pre-Code horror film directed by James Whale and produced by Carl Laemmle Jr.. It is adapted from the 1927 play Frankenstein: An Adventure in the Macabre by Peggy Webling, which in turn was based on Mary Shelley's 1818 novel Frankenstein; or, The Modern Prometheus. The Webling play was adapted by John L. Balderston, while the screenplay was written by Garrett Fort and Francis Edward Faragoh, with uncredited contributions from Robert Florey and John Russell.",
+"title": "Frankenstein (1931 film)",
+"url": "https://en.wikipedia.org/wiki/Frankenstein_(1931_film)"
 },
 "free-cash-flow": {
 "desc": "Financial accounting term",

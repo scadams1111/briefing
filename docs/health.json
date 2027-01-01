@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "llm": false,
- "candidates": 229,
+ "candidates": 179,
  "picked": 10,
  "feeds": {
   "https://www.technologyreview.com/feed/": "ok (10)",
@@ -25,7 +25,7 @@
   "https://www.economist.com/finance-and-economics/rss.xml": "ok (40)",
   "https://www.theatlantic.com/feed/channel/business/": "ok (25)",
   "https://feeds.npr.org/1001/rss.xml": "ok (10)",
-  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (31)",
+  "https://feeds.bbci.co.uk/news/world/rss.xml": "ok (37)",
   "https://www.economist.com/international/rss.xml": "ok (40)",
   "https://www.foreignaffairs.com/rss.xml": "ok (20)",
   "https://www.propublica.org/feeds/propublica/main": "ok (20)",
@@ -34,18 +34,18 @@
   "https://www.fiercebiotech.com/rss/xml": "error: HTTPError: 403 Client Error: Forbidden for url: https://www.fiercebiotech.com/rss/xml",
   "https://endpts.com/feed/": "ok (24)",
   "https://www.biopharmadive.com/feeds/news/": "ok (10)",
-  "https://www.bing.com/news/search?q=San+Diego+biotech&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=San+Diego+biotech&format=rss": "ok (12)",
   "https://speakingofresearch.com/feed/": "ok (10)",
-  "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (10)",
+  "https://www.bing.com/news/search?q=animal+research+NIH+policy&format=rss": "ok (6)",
   "https://www.bing.com/news/search?q=new+approach+methodologies+animal+testing&format=rss": "ok (9)",
-  "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (11)",
-  "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (7)",
+  "https://www.bing.com/news/search?q=FDA+animal+testing&format=rss": "ok (12)",
+  "https://www.bing.com/news/search?q=laboratory+animal+welfare&format=rss": "ok (8)",
   "http://www.aaronsw.com/2002/feeds/pgessays.rss": "ok (40)",
   "https://www.lennysnewsletter.com/feed": "ok (20)",
   "https://www.bing.com/news/search?q=solo+consulting+business&format=rss": "ok (3)",
   "https://lethain.com/feeds.xml": "ok (11)",
   "https://charity.wtf/feed/": "ok (20)",
-  "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=management+leadership+lessons&format=rss": "ok (8)",
   "https://www.outsideonline.com/feed/": "ok (10)",
   "https://www.adventure-journal.com/feed/": "ok (10)",
   "https://www.backpacker.com/feed/": "ok (10)",
@@ -64,15 +64,15 @@
   "https://www.smithsonianmag.com/rss/history/": "ok (22)",
   "https://daily.jstor.org/feed/": "ok (10)",
   "https://publicdomainreview.org/rss.xml": "ok (40)",
-  "https://www.bing.com/news/search?q=historians+discover&format=rss": "ok (10)",
-  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=historians+discover&format=rss": "ok (3)",
+  "https://www.bing.com/news/search?q=archaeologists+find&format=rss": "ok (9)",
   "https://www.bing.com/news/search?q=history+mystery+solved&format=rss": "ok (0)",
   "https://magazine.atavist.com/feed": "ok (10)",
   "https://crimereads.com/feed/": "ok (10)",
-  "https://www.bing.com/news/search?q=cold+case+solved&format=rss": "ok (12)",
+  "https://www.bing.com/news/search?q=cold+case+solved&format=rss": "ok (10)",
   "https://www.bing.com/news/search?q=true+crime+longread&format=rss": "ok (4)",
   "https://www.bing.com/news/search?q=infamous+heist&format=rss": "ok (4)",
-  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (11)",
+  "https://www.bing.com/news/search?q=wrongful+conviction+exonerated&format=rss": "ok (12)",
   "https://parentdata.org/feed/": "ok (16)",
   "https://www.afterbabel.com/feed": "ok (20)",
   "https://www.theatlantic.com/feed/channel/family/": "ok (25)",
@@ -87,43 +87,39 @@
  },
  "sources": {
   "Adafruit Industries \u2013 Makers, hackers, artists, designers and engineers!": {
-   "fetched": 10,
-   "full_text": 0
-  },
-  "After Babel": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "Axios": {
-   "fetched": 11,
-   "full_text": 2
-  },
-  "BBC News": {
-   "fetched": 8,
-   "full_text": 5
-  },
-  "Backpacker": {
-   "fetched": 3,
-   "full_text": 3
-  },
-  "Blog \u2013 Hackaday": {
    "fetched": 5,
    "full_text": 0
   },
+  "Axios": {
+   "fetched": 10,
+   "full_text": 1
+  },
+  "BBC News": {
+   "fetched": 9,
+   "full_text": 5
+  },
+  "Backpacker": {
+   "fetched": 2,
+   "full_text": 2
+  },
+  "Blog \u2013 Hackaday": {
+   "fetched": 7,
+   "full_text": 0
+  },
   "Endpoints News": {
-   "fetched": 1,
+   "fetched": 2,
    "full_text": 0
   },
   "Foreign Affairs": {
-   "fetched": 2,
-   "full_text": 2
+   "fetched": 1,
+   "full_text": 1
   },
   "JSTOR Daily": {
    "fetched": 1,
    "full_text": 1
   },
   "Longreads": {
-   "fetched": 1,
+   "fetched": 3,
    "full_text": 0
   },
   "MIT Technology Review": {
@@ -131,122 +127,90 @@
    "full_text": 1
   },
   "NPR Topics: News": {
-   "fetched": 4,
-   "full_text": 1
+   "fetched": 5,
+   "full_text": 2
   },
   "Nautilus": {
-   "fetched": 2,
-   "full_text": 1
-  },
-  "Noahpinion": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   },
   "Outside Online": {
-   "fetched": 9,
-   "full_text": 9
-  },
-  "ParentData by Emily Oster": {
-   "fetched": 2,
-   "full_text": 0
+   "fetched": 8,
+   "full_text": 8
   },
   "Paul Graham: Essays": {
    "fetched": 18,
    "full_text": 0
   },
   "PetaPixel": {
-   "fetched": 3,
-   "full_text": 1
+   "fetched": 6,
+   "full_text": 3
   },
   "ProPublica": {
    "fetched": 2,
    "full_text": 2
   },
   "STAT": {
-   "fetched": 5,
-   "full_text": 1
-  },
-  "Science": {
    "fetched": 2,
    "full_text": 0
   },
   "Techmeme": {
-   "fetched": 5,
+   "fetched": 7,
    "full_text": 0
   },
   "The Atlantic": {
-   "fetched": 9,
-   "full_text": 9
+   "fetched": 7,
+   "full_text": 7
   },
-  "The Conversation": {
-   "fetched": 3,
-   "full_text": 3
-  },
-  "The Economist": {
-   "fetched": 5,
-   "full_text": 0
+  "The Marginalian": {
+   "fetched": 1,
+   "full_text": 1
   },
   "The New Yorker": {
-   "fetched": 7,
-   "full_text": 4
+   "fetched": 5,
+   "full_text": 1
   },
-  "blog.ofdisorder.de": {
+  "The Public Domain Review": {
    "fetched": 1,
    "full_text": 1
   },
-  "chrs.wales": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "chuck.is": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "computerplease.dev": {
+  "dr-knz.net": {
    "fetched": 1,
    "full_text": 0
   },
-  "csrc.nist.gov": {
+  "f-droid.org": {
    "fetched": 1,
    "full_text": 0
+  },
+  "floodlightnews.org": {
+   "fetched": 1,
+   "full_text": 1
   },
   "github.com": {
    "fetched": 2,
    "full_text": 0
   },
-  "independent.co.uk": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "jonathanlhuang.com": {
-   "fetched": 1,
-   "full_text": 1
-  },
-  "ladybird.org": {
-   "fetched": 1,
-   "full_text": 0
-  },
-  "law.nd.edu": {
+  "historyproblems.com": {
    "fetched": 1,
    "full_text": 0
   },
   "msn.com": {
-   "fetched": 5,
+   "fetched": 2,
    "full_text": 0
   },
-  "nickdrozd.github.io": {
+  "river.ai": {
    "fetched": 1,
    "full_text": 1
   },
-  "soapoperaspy.com": {
+  "spacexsi.com": {
    "fetched": 1,
    "full_text": 1
   },
-  "symbolic.software": {
+  "thelastshelf.org": {
    "fetched": 1,
-   "full_text": 1
+   "full_text": 0
   },
-  "tennessean.com": {
+  "youtube.com": {
    "fetched": 1,
    "full_text": 0
   }
