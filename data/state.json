@@ -1,26 +1,5 @@
 {
  "seen": {
-  "https://foreignaffairs.com/united-states/after-american-primacy": "2026-12-02",
-  "https://nature.com/articles/d41586-026-03881-8": "2026-12-02",
-  "https://statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions": "2026-12-02",
-  "https://propublica.org/article/kratom-lobbying-autopsy-state-laws": "2026-12-02",
-  "https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": "2026-12-02",
-  "https://axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea": "2026-12-02",
-  "https://theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590": "2026-12-02",
-  "https://outsideonline.com/outdoor-adventure/exploration-survival/treasure-hunting": "2026-12-02",
-  "https://afterbabel.com/p/social-media-car-safety": "2026-12-02",
-  "https://newyorker.com/news/global-notes/jensen-huang-and-the-risks-of-american-chips-reaching-china": "2026-12-02",
-  "https://nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html": "2026-12-02",
-  "https://nytimes.com/video/opinion/100000011314602/every-nation-has-buried-giants.html": "2026-12-02",
-  "https://nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html": "2026-12-02",
-  "https://nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html": "2026-12-02",
-  "https://nytimes.com/2026/12/02/opinion/filibuster-democrats-schumer-blue-wave.html": "2026-12-02",
-  "https://newyorker.com/culture/the-new-yorker-documentary/a-century-of-women-drawing-in-women-laughing": "2026-12-02",
-  "https://statnews.com/2026/12/02/argenx-empasiprubart-multifocal-motor-neuropathy-phase-3-study": "2026-12-02",
-  "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india": "2026-12-02",
-  "https://theatlantic.com/photography/2026/12/2026-space-telescope-advent-calendar/689604": "2026-12-02",
-  "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees": "2026-12-02",
-  "https://nautil.us/the-rise-of-the-fire-creatures-1287034": "2026-12-02",
   "https://foreignaffairs.com/united-states/how-slow-ai-race": "2026-12-03",
   "https://quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202": "2026-12-03",
   "https://dwarkesh.com/p/no-internal-external-gap": "2026-12-03",
@@ -628,7 +607,24 @@
   "https://statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story": "2027-01-01",
   "https://newyorker.com/podcast/fiction/donald-antrim-reads-v-s-pritchett": "2027-01-01",
   "https://bigthink.com/science-tech/68-ways-to-define-life": "2027-01-01",
-  "https://publicdomainreview.org/essay/soldiers-of-misfortune": "2027-01-01"
+  "https://publicdomainreview.org/essay/soldiers-of-misfortune": "2027-01-01",
+  "https://noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan": "2027-01-02",
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": "2027-01-02",
+  "https://bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss": "2027-01-02",
+  "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1": "2027-01-02",
+  "https://axios.com/2027/01/01/medicaid-work-rules-illness-stress-test": "2027-01-02",
+  "https://theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958": "2027-01-02",
+  "https://newyorker.com/news/the-weekend-essay/getting-back-what-the-nazis-stole": "2027-01-02",
+  "https://theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927": "2027-01-02",
+  "https://hackaday.com/2027/01/01/this-week-in-security-anacron-backdoor-ansible-galaxy-breach-german-root-shells-mrbeast-spies": "2027-01-02",
+  "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space": "2027-01-02",
+  "https://nytimes.com/live/2027/01/02/world/iran-war-trump-strikes": "2027-01-02",
+  "https://nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html": "2027-01-02",
+  "https://nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html": "2027-01-02",
+  "https://nytimes.com/2027/01/02/climate/plug-in-solar-kits-safety-new-york.html": "2027-01-02",
+  "https://nytimes.com/2027/01/02/us/politics/congress-key-democrats.html": "2027-01-02",
+  "https://themarginalian.org/2026/11/19/the-art-of-conversation-martine-etiquette-1866": "2027-01-02",
+  "https://smithsonianmag.com/smart-news/cut-marks-on-neanderthal-bones-hinted-to-scientists-that-our-extinct-cousins-practiced-cannibalism-was-that-interpretation-wrong-180990074": "2027-01-02"
  },
  "saved": [],
  "smarter_topics": [
@@ -672,6 +668,7 @@
   "Ramsey Theory",
   "The Jevons Paradox",
   "The Neolithic Revolution",
-  "The Chandrasekhar Limit"
+  "The Chandrasekhar Limit",
+  "The Median Voter Theorem"
  ]
 }

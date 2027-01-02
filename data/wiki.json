@@ -11,6 +11,12 @@
 "title": "1973 Chilean coup d'\u00e9tat",
 "url": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d'%C3%A9tat"
 },
+"2028-united-states-presidential-election": {
+"desc": "",
+"extract": "A presidential election is scheduled to be held in the United States in 2028, to elect the president and vice president to a four-year term. Elections in the 50 states and the District of Columbia to elect members of the Electoral College will be held on November 7, 2028, and the election of the president and vice president by the Electoral College will be held on December 19, 2028. The winners are scheduled to be inaugurated on January 20, 2029.",
+"title": "2028 United States presidential election",
+"url": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election"
+},
 "21st-century-cures-act": {
 "desc": "Bill enacted by the 114th United States Congress",
 "extract": "The 21st Century Cures Act is a United States law enacted by the 114th United States Congress in December 2016 and then signed into law on December 13, 2016. It authorized $6.3 billion in funding, mostly for the National Institutes of Health. The act was supported especially by large pharmaceutical manufacturers and was opposed especially by some consumer organizations.",
@@ -350,6 +356,12 @@
 "title": "Anorexia",
 "url": "https://en.wikipedia.org/wiki/Anorexia"
 },
+"ansible-software": {
+"desc": "Open-source software platform for remote configuring and managing computers",
+"extract": "Ansible is a suite of software tools that enables infrastructure as code. It is open-source and the suite includes software provisioning, configuration management, and application deployment functionality.",
+"title": "Ansible (software)",
+"url": "https://en.wikipedia.org/wiki/Ansible_(software)"
+},
 "ant-nio-guterres": {
 "desc": "Secretary-General of the United Nations since 2017",
 "extract": "Ant\u00f3nio Manuel de Oliveira Guterres is a Portuguese politician and diplomat who, since 2017, has served as the ninth secretary-general of the United Nations. A member of the Portuguese Socialist Party, Guterres served as the prime minister of Portugal from 1995 to 2002.",
@@ -466,6 +478,12 @@
 "extract": "Arlene Blum is an American mountaineer, writer, and environmental health scientist. She is best known for leading the first successful American ascent of Annapurna (I), a climb that was also an all-woman ascent. She led the first all-woman ascent of Denali, and was the first American woman to attempt Mount Everest. She is executive director of the Green Science Policy Institute, an organization of scientists who develop and communicate peer-reviewed research to develop innovative solutions to reduce the use of toxic chemicals.",
 "title": "Arlene Blum",
 "url": "https://en.wikipedia.org/wiki/Arlene_Blum"
+},
+"arolsen-archives": {
+"desc": "German centre for research on Nazis and the Holocaust",
+"extract": "The Arolsen Archives: International Center on Nazi Persecution in Bad Arolsen, Germany, is an internationally governed centre for documentation, information and research on Nazi persecution, forced labour and the Holocaust in Nazi Germany and its occupied regions. The archive contains about 30 million documents from concentration camps, details of forced labour, and files on displaced persons. ITS preserves the original documents and clarifies the fate of those persecuted by the Nazis. The archives have been accessible to researchers since 2007. In May 2019 the Center uploaded around 13 million documents and made it available online to the public. The archives are currently being digitised a",
+"title": "Arolsen Archives",
+"url": "https://en.wikipedia.org/wiki/Arolsen_Archives"
 },
 "artemis-ii": {
 "desc": "2026 crewed flyby of the Moon",
@@ -602,6 +620,9 @@
 "title": "Athens County, Ohio",
 "url": "https://en.wikipedia.org/wiki/Athens_County%2C_Ohio"
 },
+"atmospheric-chemistry-experiment": {
+"missing": true
+},
 "atom-interferometer": {
 "desc": "Interferometer which uses the wave-like nature of atoms",
 "extract": "An atom interferometer is a type of interferometer that uses the wave-like nature of atoms in order to produce interference. In atom interferometers, the roles of matter and light are reversed compared to the laser based interferometers, i.e. the beam splitter and mirrors are lasers while the source emits matter waves rather than light. In this sense, atom interferometers are the matter wave analog of double-slit, Michelson-Morley, or Mach-Zehnder interferometers typically used for light. Atom interferometers measure the difference in phase acquired by atomic matter waves traversing different paths. Matter waves may be controlled and manipulated using systems of lasers. Atom interferometers ",
@@ -646,6 +667,12 @@
 },
 "augustus-doricko": {
 "missing": true
+},
+"auschwitz-concentration-camp": {
+"desc": "Nazi concentration camp in Poland (1940\u20131945)",
+"extract": "Auschwitz, also known as O\u015bwi\u0119cim, was a complex of over 40 concentration and extermination camps operated by Nazi Germany in occupied Poland during World War II and the Holocaust. It consisted of Auschwitz I, the main camp (Stammlager) in O\u015bwi\u0119cim; Auschwitz II-Birkenau, a concentration and extermination camp with gas chambers, Auschwitz III-Monowitz, a labour camp for the chemical conglomerate IG Farben, and dozens of subcamps.",
+"title": "Auschwitz concentration camp",
+"url": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp"
 },
 "austin-texas": {
 "desc": "Capital city of Texas, United States",
@@ -782,6 +809,9 @@
 "title": "Benchmarking",
 "url": "https://en.wikipedia.org/wiki/Benchmarking"
 },
+"benchmarking-computing": {
+"missing": true
+},
 "benjamin-netanyahu": {
 "desc": "Prime Minister of Israel (1996\u20131999; 2009\u20132021; 2022\u2013present)",
 "extract": "Benjamin \"Bibi\" Netanyahu is an Israeli politician and diplomat who has served as prime minister of Israel since 2022. Having previously held office from 1996 to 1999 and from 2009 to 2021, Netanyahu is Israel's longest-serving prime minister.",
@@ -874,6 +904,12 @@
 "extract": "Biotechnology is a multidisciplinary field that involves the integration of natural sciences and engineering sciences to achieve the application of organisms and parts thereof for products and services.",
 "title": "Biotechnology",
 "url": "https://en.wikipedia.org/wiki/Biotechnology"
+},
+"bipartisanship": {
+"desc": "Collaboration between political parties",
+"extract": "Bipartisanship is a political situation, sometimes referred to as nonpartisanship and usually in the context of a two-party system, in which opposing political parties find common ground through compromise. In multi-partisan electoral systems or in situations where multiple parties work together, it is called multipartisanship. Partisanship is the antonym, where an individual or political party adheres only to its interests without compromise.",
+"title": "Bipartisanship",
+"url": "https://en.wikipedia.org/wiki/Bipartisanship"
 },
 "birch-and-swinnerton-dyer-conjecture": {
 "desc": "Conjecture about rational solutions to elliptic curves",
@@ -1085,6 +1121,18 @@
 "title": "Camera lens",
 "url": "https://en.wikipedia.org/wiki/Camera_lens"
 },
+"canada-united-states-relations": {
+"desc": "Bilateral relations",
+"extract": "Canada and the United States have had a long and complex relationship that has had a significant impact on each other's history, economy, and culture. Since the mid-20th century, the two countries have considered themselves among the \"closest allies\". They share the longest border between any two sovereign states, and are one of the largest bilateral trading partnerships in the world. Americans rank Canada as one of their respective most favoured nations and historically, a majority of Canadians have held mostly favorable views of the United States. Despite both countries continuing to be close security and strategic partners, political and economic relations rapidly deteriorated during Pres",
+"title": "Canada\u2013United States relations",
+"url": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_relations"
+},
+"canadian-space-agency": {
+"desc": "Government agency",
+"extract": "The Canadian Space Agency is the national space agency of Canada, established in 1990 by the Canadian Space Agency Act.",
+"title": "Canadian Space Agency",
+"url": "https://en.wikipedia.org/wiki/Canadian_Space_Agency"
+},
 "cancer-alley": {
 "desc": "Area in Louisiana with larger than usual clusters of cancer patients",
 "extract": "Cancer Alley is the regional nickname given to an 184-mile (296\u00a0km) stretch of land along the Mississippi River between the Baton Rouge metropolitan area and the Gulf of Mexico, in the River Parishes of Louisiana, which contains over 350 industrial facilities that emit significant amounts of air pollution. Cancer Alley houses the largest concentration of fossil fuel and petrochemical plants and refineries in the Western Hemisphere. As of 2025, this area accounted for 25% of the petrochemical production in the United States.",
@@ -1093,6 +1141,12 @@
 },
 "candel-therapeutics": {
 "missing": true
+},
+"cap-arcona": {
+"desc": "German ship of the 1930s and 40s",
+"extract": "SS Cap Arcona, named after Cape Arkona on the island of R\u00fcgen, was a large German ocean liner, later a requisitioned auxiliary ship of the Kriegsmarine, and finally a prison ship in the later months of World War II (1939\u20131945). A flagship of the Hamburg S\u00fcdamerikanische Dampfschifffahrts-Gesellschaft, she made her maiden voyage on 29 October 1927, carrying passengers and cargo between Germany and the east coast of South America, and for a brief period of time she was the largest and fastest ship on the route, until one month later she was surpassed on the same Europe-South America route by the Italian liner MS\u00a0Augustus.",
+"title": "SS Cap Arcona",
+"url": "https://en.wikipedia.org/wiki/SS_Cap_Arcona"
 },
 "capital-expenditure": {
 "desc": "Costs associated with 'fixed assets'",
@@ -1267,6 +1321,12 @@
 "extract": "Sir Christopher Edward Nolan is a British and American filmmaker. Known for his Hollywood blockbusters with complex storytelling, Nolan is considered a leading filmmaker of the 21st century. His films have earned over $8\u00a0billion worldwide, making him the third-highest-grossing film director of all time. Nolan's accolades include two Academy Awards, a Golden Globe Award, and two British Academy Film Awards. He was also appointed a Commander of the British Empire (CBE) in 2019 and was knighted in 2024 for his contributions to film.",
 "title": "Christopher Nolan",
 "url": "https://en.wikipedia.org/wiki/Christopher_Nolan"
+},
+"chuck-schumer": {
+"desc": "American politician (born 1950)",
+"extract": "Charles Ellis Schumer is an American politician serving as the senior United States senator from New York, a seat he has held since 1999. A member of the Democratic Party, he has led the Senate Democratic Caucus since 2017. He has served as Senate majority leader from 2021 to 2025 and as Senate minority leader from 2017 to 2021 and since 2025. Schumer has been reelected majority leader for the 120th Congress. In December 2026, Schumer announced that he would not seek reelection in 2028.",
+"title": "Chuck Schumer",
+"url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
 },
 "cinematography": {
 "desc": "Art of motion picture photography",
@@ -1991,6 +2051,12 @@
 "title": "Digital detox",
 "url": "https://en.wikipedia.org/wiki/Digital_detox"
 },
+"digital-photography": {
+"desc": "Photography with a digital camera",
+"extract": "Digital photography uses cameras containing arrays of electronic photodetectors interfaced to an analog-to-digital converter (ADC) to produce images focused by a lens, as opposed to an exposure on photographic film. The digitized image is stored as a computer file ready for further digital processing, viewing, electronic publishing, or digital printing. It is a form of digital imaging based on gathering visible light.",
+"title": "Digital photography",
+"url": "https://en.wikipedia.org/wiki/Digital_photography"
+},
 "digital-sovereignty": {
 "desc": "Ability of a state to control digital technologies",
 "extract": "Digital sovereignty is the concept that a state, organisation, or individual should possess meaningful control over the digital infrastructure, data, hardware, and software upon which it depends. It encompasses the capacity to regulate digital markets, protect citizens' data, ensure cybersecurity resilience, and reduce structural dependence on foreign technology providers, particularly from dominant US and Chinese multinational technology companies.",
@@ -2008,6 +2074,12 @@
 "extract": "Diplomacy is the communication by representatives of state, intergovernmental, or non-governmental institutions intended to influence events in the international system.",
 "title": "Diplomacy",
 "url": "https://en.wikipedia.org/wiki/Diplomacy"
+},
+"disability": {
+"desc": "Impairments, activity limitations, and participation restrictions",
+"extract": "Disability is the experience of any condition that makes it more difficult for a person to do certain activities or have equitable access within a given society. Disabilities may be cognitive, developmental, intellectual, mental, physical, sensory, or a combination of multiple factors. Disabilities can be present from birth or can be acquired during a person's lifetime. Historically, disabilities have only been recognized based on a narrow set of criteria\u2014however, disabilities are not binary and can present uniquely depending on the individual. A disability may be easily visible, or invisible in nature. The United Nations Convention on the Rights of Persons with Disabilities defines disabili",
+"title": "Disability",
+"url": "https://en.wikipedia.org/wiki/Disability"
 },
 "disability-adjusted-life-year": {
 "desc": "Measure of disease burden",
